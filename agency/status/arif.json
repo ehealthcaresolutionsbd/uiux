@@ -1,0 +1,58 @@
+{
+ "id": "arif",
+ "log": [
+  {
+   "t": "2026-12-05T06:08:14.760Z",
+   "msg": "Joined the studio"
+  },
+  {
+   "t": "2026-12-05T06:28:43.844Z",
+   "msg": "Started: reviewing Rafi and Tania data plus client screenshots"
+  },
+  {
+   "t": "2026-12-05T06:56:25.232Z",
+   "msg": "Back at my desk, checking what is already built for the 12 category pages"
+  },
+  {
+   "t": "2026-12-05T07:00:46.965Z",
+   "msg": "Moved the category code into my own files, wrote the category styles and put all 12 departments in the category bar"
+  },
+  {
+   "t": "2026-12-05T07:32:06.284Z",
+   "msg": "Medicine and pet care look right; removed 4 promo photos that carried another shop's logo or a Bangla sticker"
+  },
+  {
+   "t": "2026-12-05T07:33:13.135Z",
+   "msg": "Medicine, healthcare, beauty, sexual wellness, baby & mom and herbal checked at 1440; fixed empty discount badges and a narrow tile row"
+  },
+  {
+   "t": "2026-12-05T07:42:13.355Z",
+   "msg": "All 12 departments checked at 1440: brand panels, tiles, shelves and Add to cart all work; fixed a stray 999 price"
+  },
+  {
+   "t": "2026-12-05T07:53:10.631Z",
+   "msg": "Phone boards for medicine, healthcare, beauty and food checked; the 390 frame now fits each department's own length"
+  },
+  {
+   "t": "2026-12-05T07:54:06.028Z",
+   "msg": "Desktop board checked at 360, 768, 1024, 1440 and 1920; slider, Add, Select quantity and Load more all work"
+  },
+  {
+   "t": "2026-12-05T08:11:39.924Z",
+   "msg": "Finished; PM ran final build (all checks clean)"
+  }
+ ],
+ "deliverables": [
+  "Category.dc.html?c=medicine",
+  "Category.dc.html?c=beauty",
+  "Category.dc.html?c=food",
+  "MCategory.dc.html?c=beauty",
+  "MCategory.dc.html?c=food"
+ ],
+ "state": "done",
+ "progress": 100,
+ "task": "12 category homes",
+ "updated": "2026-12-05T08:11:39.924Z",
+ "started": "2026-12-05T06:28:43.844Z",
+ "finished": "2026-12-05T08:11:39.924Z"
+}

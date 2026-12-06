@@ -1,0 +1,1638 @@
+{
+ "key": "food",
+ "title": "Food & Nutrition",
+ "banner": {
+  "headline": "Tasty picks for every day",
+  "sub": "Breakfast, snacks, drinks and pantry staples with daily deals.",
+  "tone": "peach"
+ },
+ "catTiles": [
+  {
+   "name": "Chocolates",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5Njk2LzY5Njk2LUtpdGthdC0yLWZpbmdlci1jb3B5LWZrdjhhMS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Syrups and Powder Drinks",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3OTIvOTc5Mi1Bcm9nZ2EtSW1hZ2UtMjEtYTB0ZmU1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Dairy And Dessert",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU0NDU1LzU0NDU1LWFhcm9uZy1kYWlyeS11aHQtbWlsay01MDAtbWwtMS1wZTJtYWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Nuts And Dried Fruits",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYwMzk0LzYwMzk0LVJvYXN0ZWQtUGVhbnV0LWNvcHktaGNqdnhuLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Pickels",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU1NjYxLzU1NjYxLU1hbGloYS02NC1uaGNpYjkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Juice",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYyMTA0LzYyMTA0LVRhaXNpci04MDA4MDBweC1ocmMwdDkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Biscuits",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njc5LzY4Njc5LURpZ2VzdGl2ZS0zNWctY29weS1nY2QwN2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Noodles",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjM3LzY4NjM3LURvb2RsZXMtU3RpY2stbm9vZGxlcy0xNTBnbS10c21haXYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Crave Cart",
+   "tint": false,
+   "products": [
+    {
+     "id": "86943",
+     "name": "Quaker Oats 450g +Jar – Premium Whole Grain Oats for Healthy Lifestyle, High Fiber & Sustained Energy",
+     "pack": "1's Pack",
+     "price": 345,
+     "mrp": 350,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Njk0M1wvODY5NDMtVGFpc2lyLTgwMDgwMHB4LXFicWtzZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Quaker",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 17
+    },
+    {
+     "id": "93614",
+     "name": "Ahmed Meat Masala 100g",
+     "pack": "100g",
+     "price": 90,
+     "mrp": 95,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzYxNFwvOTM2MTQtMWF2Ym13UDh0QmZWdUhwZzN0ZkZ5VGRwb3hZVlBCanVDbHBxT0EzQi1rb3F1dGgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ahmed",
+     "rx": false
+    },
+    {
+     "id": "76498",
+     "name": "Maggi 2 Minutes Masala Noodles 16 Packs 992g",
+     "pack": "992g",
+     "price": 355,
+     "mrp": 360,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjQ5OFwvNzY0OTgtMi0yMDI2LTEwLTA2VDE2NTI0MC0wNDVuMm0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 10
+    },
+    {
+     "id": "86047",
+     "name": "Shoplee Organic Chocolate Peanut Butter 500g",
+     "pack": "Jar",
+     "price": 560.5,
+     "mrp": 590,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjA0N1wvODYwNDctQXJvZ2dhLVByb2R1Y3QtMS1nYW8zenIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Shoplee Organic",
+     "rx": false,
+     "rating": 4,
+     "reviews": 2
+    },
+    {
+     "id": "93753",
+     "name": "Farm Fresh Full Cream Milk Powder 500g (Free Dessert Bowl)",
+     "pack": "500g",
+     "price": 450,
+     "mrp": 475,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85Mzc1M1wvOTM3NTMtRmFybS1GcmVzaC1GdWxsLUNyZWFtLU1pbGstUG93ZGVyLTUwMGctRnJlZS1EZXNzZXJ0LUJvd2wteDl3eHYyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farm Fresh (Akij Dairy)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "97660",
+     "name": "Lotte Xylitol Fresh Mint Handy Bottle 55.1g",
+     "pack": "55.1g",
+     "price": 290,
+     "mrp": 330,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NzY2MFwvOTc2NjAtMi0yMDI2LTEwLTI4VDEzMzE0Ni16Mmx6MGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Lotte",
+     "rx": false
+    },
+    {
+     "id": "94948",
+     "name": "Seylon Family Bland 500g",
+     "pack": "500g",
+     "price": 257,
+     "mrp": 282,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDk0OFwvOTQ5NDgtVC1ucW1pdjcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Seylon",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "90421",
+     "name": "Ashol Cane sugar 1kg",
+     "pack": "1kg",
+     "price": 158,
+     "mrp": 160,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDQyMVwvOTA0MjEtQXJvZ2dhLUltYWdlLTItZGk5ZTBvLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 12
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Daily Groceries",
+   "tint": false,
+   "products": [
+    {
+     "id": "58621",
+     "name": "Ashol Brown Amon 1kg",
+     "pack": "1kg Poly Pack",
+     "price": 98,
+     "mrp": 100,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODYyMVwvNTg2MjEtV2hhdHNBcHAtSW1hZ2UtMjAyNC0xMS0xNC1hdC0xLWNsY2d3ZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 26
+    },
+    {
+     "id": "73018",
+     "name": "EC Organic Sunflower Oil 1000ml (Pet)",
+     "pack": "1000ml",
+     "price": 390.5,
+     "mrp": 455,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzAxOFwvNzMwMTgtVC1wbnIxMXUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "EC Organic",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "55706",
+     "name": "Khaas Food Turmeric Powder",
+     "pack": "100gm Bottle",
+     "price": 70.95,
+     "mrp": 75,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NTcwNlwvNTU3MDYtVW50aXRsZWQtRGVzaWduLTIwMjYtMTAtMjdUMTExNDIyLXN2YnE2cy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Khaas Food",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "58627",
+     "name": "Ashol Cinnamon",
+     "pack": "100gm Jar",
+     "price": 75,
+     "mrp": 80,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODYyN1wvNTg2MjctQXNob2wtQ2lubmFtb24tY29weS10aDZzaTAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 5,
+     "reviews": 16
+    },
+    {
+     "id": "58032",
+     "name": "Acure Mustard Oil",
+     "pack": "1ltr Bottle",
+     "price": 350,
+     "mrp": 370,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODAzMlwvNTgwMzItQWN1cmUtTXVzdGFyZC1PaWwtMWx0ci14cmp6Zmsud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "78271",
+     "name": "Chef's Choice Chili Powder-200gm",
+     "pack": "1's Pack",
+     "price": 133,
+     "mrp": 140,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODI3MVwvNzgyNzEtQ2hlZi1zLUNob2ljZS1DaGlsaS1Qb3dkZXItMjAwZ20tY29weS0yNHQ1bDAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Chef’s Choice",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "58037",
+     "name": "Acure Ghee",
+     "pack": "200gm Jar",
+     "price": 306,
+     "mrp": 330,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4MDM3LUFjdXJlLUdoZWUtMjAwZ20tcWZmdS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 10
+    },
+    {
+     "id": "58391",
+     "name": "Acure Ginger Powder",
+     "pack": "40gm Jar",
+     "price": 76.5,
+     "mrp": 85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODM5MVwvNTgzOTEtYWRhLWd1cmEtbTFwYWUxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 7
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Sip & Savor",
+   "tint": true,
+   "products": [
+    {
+     "id": "90909",
+     "name": "SMC Plus Orange Flavor Electrolyte Drink 200ml (8pcs Combo Pack)",
+     "pack": "1's Pack",
+     "price": 259,
+     "mrp": 280,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDkwOVwvOTA5MDktQXJvZ2dhLUltYWdlLTktczdiNnFyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "90526",
+     "name": "Tang Orange Naranja Powdered Drink Mix 2.04kg (USA)",
+     "pack": "2kg",
+     "price": 2550,
+     "mrp": 2850,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDUyNlwvOTA1MjYtQXJvZ2dhLUltYWdlLTMteGNjdmI1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tang",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "90770",
+     "name": "Foster Clark's Mango Flavoured Instant Drink Powder – 500g",
+     "pack": "500gm Pack",
+     "price": 450,
+     "mrp": 465,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDc3MFwvOTA3NzAtRm9zdGVyLUNsYXJrLXMtTWFuZ28tRmxhdm91cmVkLUluc3RhbnQtRHJpbmstUG93ZGVyLTUwMGctZzloM3g5LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Foster Clarks Products Ltd",
+     "rx": false
+    },
+    {
+     "id": "89885",
+     "name": "SMC Taste Me Orange Flavored Soft Drink Powder 500g",
+     "pack": "500g",
+     "price": 285,
+     "mrp": 300,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTg4NVwvODk4ODUtMS0yMDI2LTAxLTIwVDE2NTAxNi1rN3RtOHUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "69729",
+     "name": "Nutrilife Cranberry 1Litre",
+     "pack": "1's Pack",
+     "price": 399,
+     "mrp": 410,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTcyOVwvNjk3MjktTnV0cmlsaWZlLUNyYW5iZXJyeS0xTGl0cmUtY29weS1zbWlzNXouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nutrilife (Bhutan)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 18
+    },
+    {
+     "id": "9792",
+     "name": "Taste Me Drink (Orange) 16g",
+     "pack": "16gm Packet",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NzkyXC85NzkyLUFyb2dnYS1JbWFnZS0yMS1hMHRmZTUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 101
+    },
+    {
+     "id": "89884",
+     "name": "SMC Taste Me Mango Flavored Soft Drink Powder 500g",
+     "pack": "500g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTg4NFwvODk4ODQtMS0yMDI2LTAxLTIwVDE2NDY1MC0xZmk1emouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "85458",
+     "name": "Dekko Fruit Funda Mango Soft Drinks Powder 250g",
+     "pack": "1's Pack",
+     "price": 130,
+     "mrp": 150,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTQ1OFwvODU0NTgtTWFsaWhhLTEyLXFoamU2MS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Dekko",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Nutri Crunch-Healthy Choice",
+   "tint": false,
+   "products": [
+    {
+     "id": "58815",
+     "name": "Food Care Oats 100% Australian Grown (High FIber) - 1kg",
+     "pack": "1kg Jar",
+     "price": 650,
+     "mrp": 720,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODgxNVwvNTg4MTUtQXJvZ2dhLUltYWdlLTI2LWRqMXR2ZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Food Care",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 63
+    },
+    {
+     "id": "89367",
+     "name": "Algrano Instant Whole Grain Oats 900g",
+     "pack": "900gm Jar",
+     "price": 670,
+     "mrp": 720,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTM2N1wvODkzNjctQXJvZ2dhLUltYWdlLTYzLTlrcml6bi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Algrano",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "58816",
+     "name": "Ausimex Baby Oats 500g",
+     "pack": "500gm Pack",
+     "price": 630,
+     "mrp": 645,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODgxNlwvNTg4MTYtQXJvZ2dhLUltYWdlLTEyLTgyZGF2dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Health Paradise",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "82239",
+     "name": "Quaker Oats 450g Packet",
+     "pack": "1's Pack",
+     "price": 330,
+     "mrp": 350,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjIzOVwvODIyMzktVW50aXRsZWQtZGVzaWduLTY0LWgyN21zdy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Quaker",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 11
+    },
+    {
+     "id": "74255",
+     "name": "Food Care Oats & Chia 500g",
+     "pack": "500gm",
+     "price": 350,
+     "mrp": 395,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzc0MzgxXC83NDM4MS1mb29kLWNhcmUtb2F0cy1hbmQtY2hpYS1xYmRqOG0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Food Care",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 25
+    },
+    {
+     "id": "86943",
+     "name": "Quaker Oats 450g +Jar – Premium Whole Grain Oats for Healthy Lifestyle, High Fiber & Sustained Energy",
+     "pack": "1's Pack",
+     "price": 345,
+     "mrp": 350,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Njk0M1wvODY5NDMtVGFpc2lyLTgwMDgwMHB4LXFicWtzZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Quaker",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 17
+    },
+    {
+     "id": "87131",
+     "name": "Oateo Instant Oats 1kg",
+     "pack": "1's Pack",
+     "price": 700,
+     "mrp": 750,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NzEzMVwvODcxMzEtMS0yMDI1LTExLTEwVDExMTUzNi02ZnQ2MnEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Oateo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Diabetes-Friendly",
+   "tint": true,
+   "products": [
+    {
+     "id": "40358",
+     "name": "Marks Milk Based Diabetic Diet 400g",
+     "pack": "400gm Tin",
+     "price": 1390,
+     "mrp": 1400,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDM1OFwvNDAzNTgtSW1hZ2UtMWZiMThrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Marks",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 11
+    },
+    {
+     "id": "61096",
+     "name": "Ama Sugar Free Coffee 15g Pack",
+     "pack": "1's Pack",
+     "price": 12,
+     "mrp": 15,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTA5NlwvNjEwOTYtQW1hLVN1Z2FyLUZyZWUtQ29mZmVlLTE1Z20tUGFjay1nNXh1dnMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 88
+    },
+    {
+     "id": "73671",
+     "name": "SMC Lexus Biscuit 216g",
+     "pack": "216gm Pack",
+     "price": 70,
+     "mrp": 100,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzY3MVwvNzM2NzEtU01DLUxleHVzLWJpZXNrZXQtMjE2LWdybS16OHFvOHAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 50
+    },
+    {
+     "id": "70476",
+     "name": "AMA Sugar Free Premium Coffee 10 Stick Packs",
+     "pack": "1's Pack",
+     "price": 145,
+     "mrp": 150,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDQ3NlwvNzA0NzYtMi00Mi1vd2R1ODEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 5,
+     "reviews": 44
+    },
+    {
+     "id": "72592",
+     "name": "PRAN Flattened Rice (Chira) 500g",
+     "pack": "1's Pack",
+     "price": 61.6,
+     "mrp": 70,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzcyNzEyXC83MjcxMi1QcmFuLUNoaXJhLTUwMC1nbS1tMHltdjQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pran",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 5
+    },
+    {
+     "id": "53338",
+     "name": "Dr. H&H Tea Pure Amloki Tea 40's Pack",
+     "pack": "40's Tea Bag",
+     "price": 150,
+     "mrp": 210,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzMzOFwvNTMzMzgtRHItMXIxdTA3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "41618",
+     "name": "Kazi & Kazi Orthodox Green Tea",
+     "pack": "100gm Pack",
+     "price": 222.31,
+     "mrp": 235,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDFcLzQxNjE4LU9ydG9kb3gtR3JlZW4tVGVhLTEwMGdtLXFoMXEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kazi & Kazi Tea",
+     "rx": false,
+     "rating": 5,
+     "reviews": 19
+    },
+    {
+     "id": "40359",
+     "name": "Marks Diet Non-Fat Milk Powder 400gm",
+     "pack": "400gm Pack",
+     "price": 415,
+     "mrp": 425,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDM1OVwvNDAzNTktUGhvdG8tMi01eWI3eXIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Marks",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 12
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Your Daily Caffeine Picks",
+   "tint": true,
+   "products": [
+    {
+     "id": "65960",
+     "name": "AMA 3-in-1 coffee 1kg",
+     "pack": "1kg Pack",
+     "price": 500,
+     "mrp": 550,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk2MFwvNjU5NjAtQU1BLTMtaW4tMS1jb2ZmZWUtMWtnLWNvcHktYXlnMzU4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 92
+    },
+    {
+     "id": "61092",
+     "name": "Seylon Instant Milk Tea 15g Pack",
+     "pack": "1's Pack",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjFcLzYxMDkyLVNleWxvbi1pbnN0YW50LU1pbGstVGVhLTE1Z20tcGFjay0xLTFrZnphMy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Seylon",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 89
+    },
+    {
+     "id": "86031",
+     "name": "Tora Bika Cappuccino Rich Foam Coffee With Extra Choco Granule 25g",
+     "pack": "1's Pack Sachet",
+     "price": 71.25,
+     "mrp": 75,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjAzMVwvODYwMzEtSXNwYWhhbmktYmxlbmRlcnMtY2hvaWNlLXByZW1pdW0tZ3JlZW4tdGVhLTM1Zy01OC11ZXA5enguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Tora Bika",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 19
+    },
+    {
+     "id": "70476",
+     "name": "AMA Sugar Free Premium Coffee 10 Stick Packs",
+     "pack": "1's Pack",
+     "price": 145,
+     "mrp": 150,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDQ3NlwvNzA0NzYtMi00Mi1vd2R1ODEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 5,
+     "reviews": 44
+    },
+    {
+     "id": "65958",
+     "name": "Seylon Instant Milk Tea 1kg",
+     "pack": "1 kg Pack",
+     "price": 450,
+     "mrp": 470,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk1OFwvNjU5NTgtUGhvdG8tMy01bHIwa2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Seylon",
+     "rx": false,
+     "rating": 5,
+     "reviews": 77
+    },
+    {
+     "id": "47578",
+     "name": "Nestlé Coffee Mate 450gm",
+     "pack": "450gm Pack",
+     "price": 380,
+     "mrp": 380,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzU3OFwvNDc1NzgtTmVzdGxlLUNvZmZlZS1NYXRlLUNvZmZlZS1DcmVhbWVyLUJveC1jb3B5LXBmYnZ1MS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 27
+    },
+    {
+     "id": "47582",
+     "name": "Nestlé Nescafé Classic Instant Coffee 24g",
+     "pack": "25gm Jar",
+     "price": 192.5,
+     "mrp": 195,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzU4MlwvNDc1ODItTmVzdGwtTmVzY2FmLUNsYXNzaWMtSW5zdGFudC1Db2ZmZWUtMjRnLXJkMmdrai53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 15
+    },
+    {
+     "id": "41618",
+     "name": "Kazi & Kazi Orthodox Green Tea",
+     "pack": "100gm Pack",
+     "price": 222.31,
+     "mrp": 235,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDFcLzQxNjE4LU9ydG9kb3gtR3JlZW4tVGVhLTEwMGdtLXFoMXEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kazi & Kazi Tea",
+     "rx": false,
+     "rating": 5,
+     "reviews": 19
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Pusti",
+     "tagline": "Cooking oils and staples",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MDA3Lzc3MDA3LXB1c3RpLW9pbC01LWxpdHRlci1jdDNwb3AuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MDA0Lzc3MDA0LXB1c3RpLW9pbC0xLWxpdHRlci1hY295ZnguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MDA1Lzc3MDA1LXB1c3RpLW9pbC0yLWxpdHRlci1ydjJzcTAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Algrano",
+     "tagline": "Oats for the whole family",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5MzY3Lzg5MzY3LUFyb2dnYS1JbWFnZS02My05a3Jpem4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5MzY5Lzg5MzY5LTEtNTMtODNyODd5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5MzY2Lzg5MzY2LTEtMjAyNi0wNy0xNFQxNjEzNTctcGdkc3JkLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "MARKS",
+     "tagline": "Milk and milk shakes",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU2MzcxLzU2MzcxLU1hcmtzLUFjdGl2ZS1TY2hvb2wtQ29va2llLUNyZWFtLUZsYXZvdXItTWlsay1TaGFrZS0xMjVtbC05Zm82cWUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU2MzcwLzU2MzcwLU1hcmtzLUFjdGl2ZS1TY2hvb2wtU3RyYXdiZXJyeS1JY2UtQ3JlYW0tRmxhdm91ci1NaWxrLVNoYWtlLTEyNW1sLXByZGphai53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU2MzczLzU2MzczLU1hcmtzLUFjdGl2ZS1TY2hvb2wtQmVsZ2lhbi1DaG9jb2xhdGUtRmxhdm91ci1NaWxrLVNoYWtlLTEyNW1sLXY4cG4zeC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Ceylon Naturals",
+     "tagline": "Organic coconut oil",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwNjI5LzgwNjI5LUNleWxvbi1OYXR1cmFscy1PcmdhbmljLUV4dHJhLVZpcmdpbi1Db2NvbnV0LU9pbC0yMDBtbC10cWY2MXcud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwNjI4LzgwNjI4LUNleWxvbi1OYXR1cmFscy1PcmdhbmljLUV4dHJhLVZpcmdpbi1Db2NvbnV0LU9pbC0zMDBtbC1iemR1ZjMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwNjI3LzgwNjI3LUNleWxvbi1OYXR1cmFscy1PcmdhbmljLUV4dHJhLVZpcmdpbi1Db2NvbnV0LU9pbC01MDBtbC1jb3B5LXRkN21idy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Haque",
+     "tagline": "Biscuits and snacks",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MDQyLzc2MDQyLVVudGl0bGVkLTItMS1nNGNkZnAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MDUwLzc2MDUwLVVudGl0bGVkLTItNzAtYWg3NDQ4LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxODA0LzgxODA0LVVudGl0bGVkLTItNy0yMXd2eGkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "BelleAme",
+     "tagline": "Biscuits and toast",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njc5LzY4Njc5LURpZ2VzdGl2ZS0zNWctY29weS1nY2QwN2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njg3LzY4Njg3LUJlbGxlLWFtZS1Ub2FzdC0yNTBnLWNvcHktemg2c2JlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njc3LzY4Njc3LUJlbGxlQW1lLURpZ2VzdGl2ZS1CaXNjdWl0LTIxNGdtLTVocXYwei53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Sip Strong Daily",
+   "tint": false,
+   "products": [
+    {
+     "id": "61055",
+     "name": "Starship Condensed Milk (Tin) 400g",
+     "pack": "400gm Tin",
+     "price": 103,
+     "mrp": 105,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTA1NVwvNjEwNTUtMS0yMDI1LTExLTIwVDExNDM1OS1qdGtwOGkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Starship",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 34
+    },
+    {
+     "id": "77069",
+     "name": "Pusti Plus Instant Full Cream Milk Powder 1kg",
+     "pack": "1's Pack",
+     "price": 900,
+     "mrp": 950,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzA2OVwvNzcwNjktUFVTVEktUExVUy1JTlNUQU5ULUZVTEwtQ1JFQU0tTUlMSy1QT1dERVItMTAwMC1HTS01amtxMncuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Pusti",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "40358",
+     "name": "Marks Milk Based Diabetic Diet 400g",
+     "pack": "400gm Tin",
+     "price": 1390,
+     "mrp": 1400,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDM1OFwvNDAzNTgtSW1hZ2UtMWZiMThrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Marks",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 11
+    },
+    {
+     "id": "79727",
+     "name": "Farm Fresh Powder Milk 500g",
+     "pack": "1's Pack",
+     "price": 445,
+     "mrp": 475,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTcyN1wvNzk3MjctZmFybS1mcmVzaC1mdWxsLWNyZWFtLW1pbGstcG93ZGVyLTUwMC1nbS0xZm92eTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farm Fresh (Akij Dairy)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "81845",
+     "name": "AURA Milk Pushti 1000gm",
+     "pack": "1000gm Pack",
+     "price": 730,
+     "mrp": 765,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTg0NVwvODE4NDUtQVVSQS1NaWxrLVB1c2h0aS0xMDAwZ20tNS14MTB4aGYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Aura",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "47572",
+     "name": "Nestlé Nido Fortigrow Full Cream Milk Powder (Tin) 2.5kg",
+     "pack": "2.5kg Tin",
+     "price": 3500,
+     "mrp": 3500,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzU3MlwvNDc1NzItMS0yMDI2LTExLTA5VDExMTUwNC1udTQ4MHYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "69112",
+     "name": "Farmland Full Cream Milk Powder 1kg",
+     "pack": "1kg Packet",
+     "price": 760,
+     "mrp": 790,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzY5MjA5XC82OTIwOS1mYXJtbGFuZC0xa2ctOGg4c2VhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farmland",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "67439",
+     "name": "Diploma Instant Full Cream Milk Powder 100g",
+     "pack": "1's Pack",
+     "price": 110,
+     "mrp": 110,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzQzOVwvNjc0MzktRGlwbG9tYS1JbnN0YW50LUZ1bGwtQ3JlYW0tTWlsay1Qb3dkZXItMTAwZ20tcGFjay12OWRxNmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Diploma",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Special Cooking Ingredients",
+   "tint": true,
+   "products": [
+    {
+     "id": "89481",
+     "name": "Sunmoon Black Garlic 500g",
+     "pack": "500g",
+     "price": 1390,
+     "mrp": 1490,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTQ4MVwvODk0ODEtU3VubW9vbi1CbGFjay1HYXJsaWMtNTAwZy0xLWxjYWFtcy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sunmoon",
+     "rx": false
+    },
+    {
+     "id": "58391",
+     "name": "Acure Ginger Powder",
+     "pack": "40gm Jar",
+     "price": 76.5,
+     "mrp": 85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODM5MVwvNTgzOTEtYWRhLWd1cmEtbTFwYWUxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 7
+    },
+    {
+     "id": "58628",
+     "name": "Ashol Cinnamon Powder",
+     "pack": "100gm Jar",
+     "price": 86,
+     "mrp": 90,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NjI4LUNpbm5hbW9uLVBvd2Rlci0xMDBnbS1ybDZqLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "89482",
+     "name": "Sunmoon Black Garlic 250g",
+     "pack": "250g",
+     "price": 700,
+     "mrp": 780,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTQ4MlwvODk0ODItVGFpc2lyLTgwMDgwMHB4LXNoaHZ5di5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sunmoon",
+     "rx": false
+    },
+    {
+     "id": "60603",
+     "name": "Garlic Powder 100g",
+     "pack": "100g Jar",
+     "price": 99,
+     "mrp": 120,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwNjAzLUdhcmxpYy1Qb3dkZXItMTAwZ20tczYzby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 11
+    },
+    {
+     "id": "78295",
+     "name": "Farmland Maida -1kg",
+     "pack": "1's Pack",
+     "price": 80,
+     "mrp": 90,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODI5NVwvNzgyOTUtRmFybWxhbmQtTWFpZGEtMWtnLWNvcHktZ3djNWR5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farmland",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "60608",
+     "name": "Himalayan Pink Salt",
+     "pack": "250gm pack",
+     "price": 154,
+     "mrp": 180,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwNjA4LVdoYXRzQXBwLUltYWdlLTIwMjQtMDItMDgtYXQtNy12MjBhbnguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 12
+    },
+    {
+     "id": "58627",
+     "name": "Ashol Cinnamon",
+     "pack": "100gm Jar",
+     "price": 75,
+     "mrp": 80,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODYyN1wvNTg2MjctQXNob2wtQ2lubmFtb24tY29weS10aDZzaTAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 5,
+     "reviews": 16
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Taste the Twist!",
+   "tint": false,
+   "products": [
+    {
+     "id": "74749",
+     "name": "Nestle Maggi 2-Minute Masala Instant Noodles 496gm",
+     "pack": "1's Pack",
+     "price": 178,
+     "mrp": 180,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDc0OVwvNzQ3NDktZG93bmxvYWQtcmVzaXplaG9vZC15c3QzZ2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "88186",
+     "name": "Mr. Noodles Ramen Carbonara Flavor 85gm",
+     "pack": "85gm",
+     "price": 46,
+     "mrp": 50,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODE4NlwvODgxODYtTWFsaWhhLTgtZGdhdjVoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pran",
+     "rx": false,
+     "rating": 5,
+     "reviews": 16
+    },
+    {
+     "id": "85450",
+     "name": "Dekko Pasta Screw 200g",
+     "pack": "1's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTQ1MFwvODU0NTAtODVhZmVmMGJkZWNjYjhhZjY5ZjBmMGRhYTFlMzY4YjUtbjd6cHJpLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dekko",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    },
+    {
+     "id": "87831",
+     "name": "Mr. Noodles Ramen Cheese Flavor 85gm",
+     "pack": "85g",
+     "price": 49,
+     "mrp": 50,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NzgzMVwvODc4MzEtMS0yZDQ1NmQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Pran",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 14
+    },
+    {
+     "id": "68589",
+     "name": "Doodles Chowmein Noodles 300gm",
+     "pack": "300gm Pack",
+     "price": 50,
+     "mrp": 60,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODU4OVwvNjg1ODktRG9vZGxlcy1DaG93LU1laW4tY29weS14cTByYm0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Doodles",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 52
+    },
+    {
+     "id": "53367",
+     "name": "Mama Oriental Style Instant Noodles Chicken Flavour 496g",
+     "pack": "496g Pack",
+     "price": 165,
+     "mrp": 175,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM2N1wvNTMzNjctTWFtYS1PcmllbnRhbC1TdHlsZS1JbnN0YW50LU5vb2RsZXMtSG90LVNwaWN5LUZsYXZvdXItOC1QYWNrcy00OTZnLWNvcHktbjBjcmYzLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Mama Noodles by Kallol Group",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 13
+    },
+    {
+     "id": "68638",
+     "name": "Doodles Chicken Delight Noodles 150gm",
+     "pack": "150gm Pack",
+     "price": 24,
+     "mrp": 25,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODYzOFwvNjg2MzgtRG9vZGxlcy1DaGlrZW4tRGVsaWdodC1jb3B5LXF4MXZscC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Doodles",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 24
+    },
+    {
+     "id": "72593",
+     "name": "Mr.Noodles Magic Masala Easy Instant 496gm 8pc",
+     "pack": "1's Pack",
+     "price": 160.6,
+     "mrp": 180,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU5M1wvNzI1OTMtbXItbm9vZGxlcy04LXBhY2tzLTQ5NmdtLWNvcHktYTVhMHJkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pran",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 9
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Joy of chocolate",
+   "tint": false,
+   "products": [
+    {
+     "id": "72027",
+     "name": "Kopiko Cappuccino Candy 40Pices",
+     "pack": "40's Pack",
+     "price": 225,
+     "mrp": 250,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjAyN1wvNzIwMjctS29waWtvLUNhcHB1Y2Npbm8tQ2FuZHktNDBQaWNlcy0zLXJ4Y2l4MS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "KOPIKO",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 18
+    },
+    {
+     "id": "69698",
+     "name": "KitKat 3 Finger",
+     "pack": "1's Pack",
+     "price": 57.2,
+     "mrp": 65,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTY5OFwvNjk2OTgtTmVzdGxlLUtpdGthdC1jaG9jb2xhdGUtMy1maW5nZXItZ2NqeTdsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 45
+    },
+    {
+     "id": "69708",
+     "name": "KitKat 4 Finger",
+     "pack": "1's Pack",
+     "price": 77,
+     "mrp": 85,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTcwOFwvNjk3MDgtS2l0S2F0LTQtRmluZ2VyLXRtbG92NS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 102
+    },
+    {
+     "id": "69696",
+     "name": "KitKat 2 Finger 19g",
+     "pack": "1's Pack",
+     "price": 48,
+     "mrp": 50,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTY5NlwvNjk2OTYtS2l0a2F0LTItZmluZ2VyLWNvcHktZmt2OGExLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 71
+    },
+    {
+     "id": "30654",
+     "name": "Dabur Hajmola Borhani 90 Tablets",
+     "pack": "Bottle",
+     "price": 119.7,
+     "mrp": 119.7,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzMwNjU0XC8zMDY1NC03Zjc1MTAyYmJjNmQ0ZGRiNjMzZDViOWUxNDRkZjMxZi02NjdlenAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dabur",
+     "rx": false,
+     "rating": 5,
+     "reviews": 25
+    },
+    {
+     "id": "31778",
+     "name": "Vicks Cough Drops Chocolate 1's Pcs",
+     "pack": "Chocolate",
+     "price": 5.1,
+     "mrp": 6,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzMxNzc4XC8zMTc3OC1VbnRpdGxlZC1kZXNpZ24tMjAyNC0xMC0wOFQxODMyMjMtMGxjdHU5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 264
+    },
+    {
+     "id": "87921",
+     "name": "Cadbury Dairy Milk Silk Hazelnut Chocolate Bar 54g",
+     "pack": "54g",
+     "price": 238,
+     "mrp": 250,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NzkyMVwvODc5MjEtMS0za2cxamguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Cadbury",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "70914",
+     "name": "Monissa Milky Compound Banana Flavoured Bar 20g",
+     "pack": "20g Pack",
+     "price": 48,
+     "mrp": 50,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDkxNFwvNzA5MTQtTW9uaXNzYS1NaWxreS1Db21wb3VuZC1CYW5hbmEtRmxhdm91cmVkLUJhci0yMGdtLWNvcHktYzdoamIwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Monissa",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Jams & Jellies",
+   "tint": true,
+   "products": [
+    {
+     "id": "79403",
+     "name": "Kazifarms Orange Jelly 500g",
+     "pack": "500g Bottle",
+     "price": 167.2,
+     "mrp": 190,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTQwM1wvNzk0MDMtS0F6aWZhcm1zLWtpdGNoZW4tT3JhbmdlLUplbGx5LWNvcHktM2QzZHc0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kazifarms Kitchen",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 6
+    },
+    {
+     "id": "83557",
+     "name": "Karkuma Veg Spread with Cocoa Beans 400g",
+     "pack": "400g",
+     "price": 1092,
+     "mrp": 1150,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MzU1N1wvODM1NTctTWFsaWhhLTEwLWI2OWwweS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Karkuma",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 3
+    },
+    {
+     "id": "79402",
+     "name": "Kazifarms Strawberry Jam 500g",
+     "pack": "500gm Bottle",
+     "price": 290.4,
+     "mrp": 330,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTQwMlwvNzk0MDItS0F6aWZhcm1zLWtpdGNoZW4tU3RyYXdiZXJyeS1KYW0tY29weS04a2RtdWouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kazifarms Kitchen",
+     "rx": false
+    },
+    {
+     "id": "80558",
+     "name": "Pran Orange Jelly 350g Mug",
+     "pack": "1's Pack",
+     "price": 270,
+     "mrp": 305,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDU1OFwvODA1NTgtVW50aXRsZWQtZGVzaWduLTE2LTl2MTE1YS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pran",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "93623",
+     "name": "Ahmed Sugar Free Orange Jelly 500g",
+     "pack": "500g",
+     "price": 251,
+     "mrp": 265,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzYyM1wvOTM2MjMtMS03MC1rcXNpZTEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ahmed",
+     "rx": false
+    },
+    {
+     "id": "93618",
+     "name": "Ahmed Mixed Fruit Jam 500g",
+     "pack": "500g",
+     "price": 185,
+     "mrp": 195,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzYxOFwvOTM2MTgtQWhtZWQtTWl4ZWQtRnJ1aXQtSmFtLTUwMGctY29weS12ZnRwaXMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Ahmed",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "93612",
+     "name": "Ahmed Mixed Fruit Jelly 500g",
+     "pack": "500g",
+     "price": 170,
+     "mrp": 180,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzYxMlwvOTM2MTItMS02NS0yd2hpZWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ahmed",
+     "rx": false
+    },
+    {
+     "id": "79703",
+     "name": "Happy Times Strawberry Jam 450g",
+     "pack": "450g Jar",
+     "price": 300,
+     "mrp": 320,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTcwM1wvNzk3MDMtMTcxODIxODgxNzA1NV9IYXBweVRpbWVzX1N0cmF3YmVycnktNDUwZy1vczZkYjcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Happy Times",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "31778",
+     "name": "Vicks Cough Drops Chocolate 1's Pcs",
+     "pack": "Chocolate",
+     "price": 5.1,
+     "mrp": 6,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzE3NzgvMzE3NzgtVW50aXRsZWQtZGVzaWduLTIwMjQtMTAtMDhUMTgzMjIzLTBsY3R1OS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 264
+    },
+    {
+     "id": "27870",
+     "name": "ENO Lemon Flavor",
+     "pack": "1's Pack",
+     "price": 13.38,
+     "mrp": 15,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI3ODcwLzI3ODcwLVVudGl0bGVkLTItNTQtaGQzb25nLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Glaxo SmithKline Pharmaceuticals Ltd",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 118
+    },
+    {
+     "id": "69696",
+     "name": "KitKat 2 Finger 19g",
+     "pack": "1's Pack",
+     "price": 48,
+     "mrp": 50,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5Njk2LzY5Njk2LUtpdGthdC0yLWZpbmdlci1jb3B5LWZrdjhhMS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 71
+    },
+    {
+     "id": "9792",
+     "name": "Taste Me Drink (Orange) 16g",
+     "pack": "16gm Packet",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3OTIvOTc5Mi1Bcm9nZ2EtSW1hZ2UtMjEtYTB0ZmU1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 101
+    },
+    {
+     "id": "61092",
+     "name": "Seylon Instant Milk Tea 15g Pack",
+     "pack": "1's Pack",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS82MS82MTA5Mi1TZXlsb24taW5zdGFudC1NaWxrLVRlYS0xNWdtLXBhY2stMS0xa2Z6YTMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Seylon",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 89
+    },
+    {
+     "id": "61096",
+     "name": "Ama Sugar Free Coffee 15g Pack",
+     "pack": "1's Pack",
+     "price": 12,
+     "mrp": 15,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYxMDk2LzYxMDk2LUFtYS1TdWdhci1GcmVlLUNvZmZlZS0xNWdtLVBhY2stZzV4dXZzLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 88
+    },
+    {
+     "id": "65246",
+     "name": "Ama 3in1 Authentic Brazilian Coffee 14gm Pack",
+     "pack": "14gm Pack",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1MjQ2LzY1MjQ2LVBob3RvLTQtcThnYzdtLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 77
+    },
+    {
+     "id": "69708",
+     "name": "KitKat 4 Finger",
+     "pack": "1's Pack",
+     "price": 77,
+     "mrp": 85,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NzA4LzY5NzA4LUtpdEthdC00LUZpbmdlci10bWxvdjUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 102
+    },
+    {
+     "id": "68679",
+     "name": "Belleame Digestive Biscuit 34(±)1gm",
+     "pack": "35gm Pack",
+     "price": 10,
+     "mrp": 10,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njc5LzY4Njc5LURpZ2VzdGl2ZS0zNWctY29weS1nY2QwN2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "BelleAme",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 68
+    },
+    {
+     "id": "68637",
+     "name": "Doodles Stick Noodles 150gm",
+     "pack": "150gm Pack",
+     "price": 19,
+     "mrp": 20,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjM3LzY4NjM3LURvb2RsZXMtU3RpY2stbm9vZGxlcy0xNTBnbS10c21haXYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Doodles",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 49
+    },
+    {
+     "id": "30680",
+     "name": "ENO Orange Flavour",
+     "pack": "1's Pack",
+     "price": 13.38,
+     "mrp": 15,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8zMC8zMDY4MC1Fbm8tU2FjaGV0LTVnLVBhY2stb2YtT3JhbmdlLUZMQVZPVVItMzBQQ1MtNHExNi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Glaxo SmithKline Pharmaceuticals Ltd",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 79
+    },
+    {
+     "id": "65960",
+     "name": "AMA 3-in-1 coffee 1kg",
+     "pack": "1kg Pack",
+     "price": 500,
+     "mrp": 550,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1OTYwLzY1OTYwLUFNQS0zLWluLTEtY29mZmVlLTFrZy1jb3B5LWF5ZzM1OC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 92
+    },
+    {
+     "id": "68640",
+     "name": "Doodles Stick Noodles Chicken Delight 300gm",
+     "pack": "300gm Pack",
+     "price": 47.3,
+     "mrp": 50,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjQwLzY4NjQwLVVudGl0bGVkLWRlc2lnbi0yMDI0LTEyLTI5VDIyNTQ0Mi1jYWIybGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Doodles",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 59
+    },
+    {
+     "id": "2039",
+     "name": "SMC BOLT Glucose Powder 25g",
+     "pack": "25gm Packet",
+     "price": 9,
+     "mrp": 10,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzIwMzkvMjAzOS1TTUMtQk9MVC1HbHVjb3NlLVBvd2Rlci0yNWdtLWNvcHktY3AybnpzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 59
+    },
+    {
+     "id": "68687",
+     "name": "BelleAme Toast Biscuit 250g",
+     "pack": "250gm Pack",
+     "price": 57,
+     "mrp": 60,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Njg3LzY4Njg3LUJlbGxlLWFtZS1Ub2FzdC0yNTBnLWNvcHktemg2c2JlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "BelleAme",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 63
+    },
+    {
+     "id": "68589",
+     "name": "Doodles Chowmein Noodles 300gm",
+     "pack": "300gm Pack",
+     "price": 50,
+     "mrp": 60,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NTg5LzY4NTg5LURvb2RsZXMtQ2hvdy1NZWluLWNvcHkteHEwcmJtLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Doodles",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 52
+    },
+    {
+     "id": "58010",
+     "name": "Acure Bit salt powder (Black)",
+     "pack": "100gm Jar",
+     "price": 38,
+     "mrp": 40,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4MDEwLzU4MDEwLUFjdXJlLUJpdC1zYWx0LXBvd2Rlci1CbGFjay1heGo3c2Iud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 72
+    },
+    {
+     "id": "69698",
+     "name": "KitKat 3 Finger",
+     "pack": "1's Pack",
+     "price": 57.2,
+     "mrp": 65,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5Njk4LzY5Njk4LU5lc3RsZS1LaXRrYXQtY2hvY29sYXRlLTMtZmluZ2VyLWdjank3bC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestle (India)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 45
+    },
+    {
+     "id": "70476",
+     "name": "AMA Sugar Free Premium Coffee 10 Stick Packs",
+     "pack": "1's Pack",
+     "price": 145,
+     "mrp": 150,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwNDc2LzcwNDc2LTItNDItb3dkdTgxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 5,
+     "reviews": 44
+    },
+    {
+     "id": "58815",
+     "name": "Food Care Oats 100% Australian Grown (High FIber) - 1kg",
+     "pack": "1kg Jar",
+     "price": 650,
+     "mrp": 720,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4ODE1LzU4ODE1LUFyb2dnYS1JbWFnZS0yNi1kajF0dmQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Food Care",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 63
+    },
+    {
+     "id": "96238",
+     "name": "Rupchanda Soyabean oil 5 Ltr Pet",
+     "pack": "5000",
+     "price": 960,
+     "mrp": 1000,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk2MjM4Lzk2MjM4LTEtbWZiZnFiLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rupchanda",
+     "rx": false,
+     "rating": 5,
+     "reviews": 29
+    },
+    {
+     "id": "76217",
+     "name": "Moni Biscuit 120g",
+     "pack": "1's Pack",
+     "price": 81,
+     "mrp": 90,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MjE3Lzc2MjE3LVNNQy1Nb25pLUJpc2N1aXQtMTIwZ20tcWtzbHQ1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 46
+    },
+    {
+     "id": "65958",
+     "name": "Seylon Instant Milk Tea 1kg",
+     "pack": "1 kg Pack",
+     "price": 450,
+     "mrp": 470,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1OTU4LzY1OTU4LVBob3RvLTMtNWxyMGtpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Seylon",
+     "rx": false,
+     "rating": 5,
+     "reviews": 77
+    },
+    {
+     "id": "61101",
+     "name": "AMA 3-in-1 coffee 140g (10 Stick in per box)",
+     "pack": "10 Pack",
+     "price": 95,
+     "mrp": 100,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYxMTAxLzYxMTAxLUFNQS0zLWluLTEtY29mZmVlLTE0MGctMTAtU3RpY2staW4tcGVyLWJveC1kOTJsanAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "AMA",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 49
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Food & Nutrition",
+   "paragraphs": [
+    "From breakfast cereals and milk to snacks, chocolates, tea, coffee and cooking ingredients, shop your everyday food needs together with your medicines.",
+    "Look for diabetes-friendly and healthy-choice rows when you want lighter options for the family."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do you keep food fresh?",
+     "a": "Items are stored in clean, dry conditions and checked for expiry dates before they are packed."
+    },
+    {
+     "q": "Can I see the expiry date before buying?",
+     "a": "Every product is checked before dispatch, and you can reject any item close to expiry at delivery."
+    },
+    {
+     "q": "Are there diabetes-friendly options?",
+     "a": "Yes. Browse the Diabetes-Friendly row for low-sugar and sugar-free choices."
+    },
+    {
+     "q": "Can I order food and medicine together?",
+     "a": "Yes. Everything goes in one Store cart and arrives in one delivery."
+    }
+   ]
+  }
+ ]
+}

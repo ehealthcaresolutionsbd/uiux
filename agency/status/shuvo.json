@@ -1,0 +1,27 @@
+{
+ "id": "shuvo",
+ "log": [
+  {
+   "t": "2026-12-05T07:06:49.083Z",
+   "msg": "Joined to speed up delivery before the 3 PM meeting"
+  },
+  {
+   "t": "2026-12-05T07:07:35.823Z",
+   "msg": "Starting: grepping Farazy/default centre across boards and generator"
+  },
+  {
+   "t": "2026-12-05T07:09:25.832Z",
+   "msg": "Found Farazy as default centre in shared shop logic (all boards), Cart, LabTestDetail. Replacing with neutral labs, no default."
+  },
+  {
+   "t": "2026-12-05T07:09:37.261Z",
+   "msg": "Boss priority: medicine and product pages first. Lab neutrality fixes saved for the next round"
+  }
+ ],
+ "deliverables": [],
+ "state": "waiting",
+ "progress": 10,
+ "task": "Paused: lab fixes after the meeting",
+ "updated": "2026-12-05T07:09:37.261Z",
+ "started": "2026-12-05T07:07:35.823Z"
+}

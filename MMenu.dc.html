@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Connect Mobile Menu</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Hind+Siliguri:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F7F7F4;font-family:'Inter','Hind Siliguri',system-ui,sans-serif;color:#14231B}
+a{color:#1E6B43;text-decoration:none}a:hover{color:#123A29}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #1E6B43;outline-offset:2px}
+
+/* hc-mroot: below the 390px board width the page grows with its content instead of clipping */
+@media (max-width: 389px){ .hc-mroot{height:auto !important;min-height:2428px} }
+
+
+/* a11y-touch:start (mobile hit area >= 44px for text links; layout neutral) */
+@media (max-width: 767px){a:is(:not([class]),.hc-desk):not(:has(*)):not([style*="display"]):not([style^="height"]):not([style*=" height:"]):not([style*="min-height"]):not([style*="padding"]):not([style*="background"]):not([style*="border"]){padding-top:14px;padding-bottom:14px;margin-top:-14px;margin-bottom:-14px}}
+/* a11y-touch:end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* hc-shell:start */
+.hc-burger{display:none}
+.hc-bottom{display:none}
+.hc-show-sm{display:none !important}
+img{max-width:100%}
+.hc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hc-header{background:#FFFFFF;border-bottom:1px solid #E9ECE7;position:sticky;top:0;z-index:40;box-shadow:0 2px 10px rgba(20,35,27,0.04)}
+.hc-header a:hover{color:inherit}
+.hc-hrow{max-width:1280px;margin:0 auto;padding:12px 24px;display:flex;gap:10px 18px;align-items:center;box-sizing:border-box}
+.hc-burger{width:44px;height:44px;border-radius:12px;border:1px solid #E6E8E2;align-items:center;justify-content:center;color:#14231B;flex:none}
+.hc-logo{display:flex;align-items:center;flex:none}
+.hc-logo img{height:44px;width:auto;display:block}
+.hc-loc{display:flex;align-items:center;gap:8px;background:transparent;border:none;padding:4px 8px;min-height:48px;text-align:left;flex:none;border-radius:12px;cursor:pointer;font:inherit;color:#14231B}
+.hc-loc:hover{background:#F4F7F4}
+.hc-loc small,.hc-act small{display:block;font-size:12px;line-height:1.2;color:#636F68}
+.hc-loc b{display:flex;align-items:center;gap:2px;font-size:14px;line-height:1.3;color:#14231B}
+.hc-search{flex:1 1 360px;min-width:0;display:flex;align-items:center;background:#F5F7F5;border:1px solid #DCE3DD;border-radius:14px;height:50px;box-sizing:border-box;position:relative}
+.hc-search input:focus-visible{outline:none}
+.hc-search:focus-within{border-color:#2E7D55;background:#FFFFFF;box-shadow:0 0 0 3px rgba(30,107,67,0.12)}
+.hc-s-ic{display:flex;margin-left:14px;color:#636F68;flex:none}
+.hc-search input{flex:1;border:none;background:transparent;padding:0 10px;font-size:15px;color:#14231B;min-width:0;height:100%;outline:none}
+.hc-search button{border:none;background:#2E7D55;color:#FFFFFF;height:40px;margin:0 4px;padding:0 20px;border-radius:10px;font-weight:700;font-size:15px;flex:none;cursor:pointer}
+.hc-act{display:flex;align-items:center;gap:8px;color:#14231B;min-height:48px;min-width:44px;flex:none;border-radius:12px}
+.hc-act-ic{width:38px;height:38px;border-radius:12px;background:#EEF6F0;color:#2E7D55;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-act b{display:block;font-size:14px;font-weight:700;line-height:1.25}
+.hc-cart{display:flex;align-items:flex-end;gap:2px;color:#14231B;min-height:48px;min-width:48px;flex:none;padding:0 2px 4px;box-sizing:border-box}
+.hc-cart-i{position:relative;display:block;width:44px;height:34px;flex:none}
+.hc-cart-i svg{position:absolute;left:0;bottom:0}
+.hc-cart-n{position:absolute;left:26px;top:-1px;transform:translateX(-50%);min-width:18px;text-align:center;font-size:17px;font-weight:800;line-height:1;color:#E3262B}
+.hc-cart-t{font-size:15px;font-weight:700;line-height:1;padding-bottom:4px}
+.hc-tabs{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;box-sizing:border-box}
+.hc-tabs-c{display:flex;gap:4px;justify-content:center}
+.hc-tab{display:flex;align-items:center;gap:8px;height:52px;padding:0 18px;font-size:15px;font-weight:600;color:#3F4D45;position:relative;white-space:nowrap}
+.hc-tab-ic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#F2F5F2;color:#3F4D45;flex:none}
+.hc-tab:hover{color:#2E7D55}
+.hc-tab[aria-current]{color:#2E7D55;font-weight:700}
+.hc-tab[aria-current] .hc-tab-ic{background:#E1F1E6;color:#2E7D55}
+.hc-tab[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-offer{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#3F4D45;justify-self:start;min-height:44px;min-width:0}
+.hc-offer-ic{width:28px;height:28px;border-radius:14px;background:#FFF4DC;color:#A66A00;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-tabs-r{display:flex;justify-content:flex-end;gap:20px;min-width:0}
+.hc-tabs-r a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#3F4D45;min-height:44px;white-space:nowrap}
+.hc-tabs-r a:hover,.hc-offer:hover{color:#2E7D55}
+.hc-cats{border-top:1px solid #EEF0EB;position:relative}
+.hc-cats-in{max-width:1280px;margin:0 auto;padding:0 14px;display:flex;align-items:center;gap:4px;height:48px;box-sizing:border-box}
+.hc-cats-sc{flex:1 1 auto;min-width:0;height:48px;display:flex;align-items:center;gap:2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-behavior:smooth}
+.hc-cats-sc::-webkit-scrollbar{display:none}
+.hc-cats-arr{flex:none;width:44px;height:44px;border-radius:22px;border:1px solid #E6E8E2;background:#FFFFFF;color:#14231B;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;font:inherit}
+.hc-cats-arr:hover{background:#F2F8F4;color:#1F6B45}
+.hc-cat{display:inline-flex;align-items:center;gap:4px;height:48px;padding:0 10px;font-size:14px;font-weight:500;color:#3F4D45;white-space:nowrap;position:relative;flex:none;box-sizing:border-box}
+.hc-cat:hover,.hc-mm:hover > .hc-cat,.hc-mm:focus-within > .hc-cat{color:#1F6B45}
+.hc-cat[aria-current]{color:#1F6B45;font-weight:700}
+.hc-cat[aria-current]::after,.hc-mm:hover > .hc-cat::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-mm{position:static;flex:none;display:flex;height:48px}
+.hc-mm-p{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(1160px, calc(100% - 32px));max-height:calc(100vh - 200px);overflow-y:auto;background:#FFFFFF;border:1px solid #E6E8E2;border-radius:0 0 16px 16px;box-shadow:0 18px 40px rgba(20,35,27,0.12);padding:8px;z-index:60;box-sizing:border-box;text-align:left}
+.hc-mm:hover > .hc-mm-p,.hc-mm:focus-within > .hc-mm-p{display:block}
+.hc-mm-p a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;border-radius:10px;font-size:14px;color:#14231B}
+.hc-mm-p a:hover,.hc-mm-p a:focus-visible{background:#F2F8F4;color:#1F6B45}
+.hc-mm-p a svg:last-child{margin-left:auto}
+.hc-mm-med{left:max(16px, calc(50% - 626px));transform:none;width:min(780px, calc(100% - 32px));min-height:420px;padding:8px}
+.hc-mm-med > .hc-mm-i > a,.hc-mm-med > .hc-hc-all{width:300px;box-sizing:border-box}
+.hc-mm-i{position:static}
+.hc-mm-s{display:none;position:absolute;left:316px;top:8px;right:8px;bottom:8px;padding:4px 16px 8px;border-left:1px solid #EEF0EB;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:0 16px;box-sizing:border-box}
+.hc-mm-st{grid-column:1 / -1;display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;color:#14231B;padding:0 10px}
+.hc-mm-i:hover > .hc-mm-s,.hc-mm-i:focus-within > .hc-mm-s{display:grid}
+.hc-mm-med:not(:has(.hc-mm-i:hover, .hc-mm-i:focus-within)) > .hc-mm-i:first-child > .hc-mm-s{display:grid}
+.hc-mm-med:not(:has(.hc-mm-i:hover, .hc-mm-i:focus-within)) > .hc-mm-i:first-child > a,.hc-mm-i:hover > a,.hc-mm-i:focus-within > a{background:#F2F8F4;color:#1F6B45;font-weight:700}
+.hc-hc-p{padding:18px 20px 12px}
+.hc-hc-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px 18px}
+.hc-hc-c{display:flex;flex-direction:column}
+.hc-hc-p .hc-hc-c a{min-height:40px;padding:0 6px;font-size:14px;color:#3F4D45}
+.hc-hc-p .hc-hc-c a.hc-hc-h{min-height:44px;font-weight:700;color:#14231B;font-size:15px}
+.hc-mm-p .hc-hc-all{margin-top:8px;border-top:1px solid #EEF0EB;border-radius:0;padding-top:4px;justify-content:flex-start;gap:8px;font-weight:700;color:#1F6B45}
+.hc-mm-p .hc-hc-all svg:last-child{margin-left:0}
+.hc-act[aria-current]{color:#1F6B45}
+.hc-act[aria-current] .hc-act-ic{background:#E1F1E6}
+.hc-act-o b{color:#14231B}
+.hc-cat-sep{width:1px;height:22px;background:#DCE3DD;margin:0 8px;flex:none}
+.hc-cat-q{display:inline-flex;align-items:center;gap:6px}
+.hc-cat-qi{color:#2E7D55;display:inline-flex}
+.hc-actb{background:none;border:none;font-family:inherit;cursor:pointer;padding:0;text-align:left}
+.hc-qsel{position:relative;flex:none}
+.hc-qsel-b{display:flex;align-items:center;gap:10px;height:54px;min-width:220px;padding:0 12px 0 14px;border:1px solid #DCE3DD;border-radius:14px;background:#FFFFFF;font-family:inherit;color:#14231B;cursor:pointer;text-align:left;box-sizing:border-box}
+.hc-qsel-b span{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.2}
+.hc-qsel-b small{font-size:12px;color:#636F68;font-weight:600}
+.hc-qsel-b b{font-size:15px;white-space:nowrap}
+.hc-qsel-b:hover{border-color:#B9C2BC}
+.hc-qsel-l{position:absolute;left:0;bottom:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px;width:100%;min-width:240px;max-height:300px;overflow-y:auto;background:#FFFFFF;border:1px solid #E6E8E2;border-radius:14px;box-shadow:0 18px 40px rgba(20,35,27,0.16);box-sizing:border-box}
+.hc-qsel-l button{width:100%;min-height:44px;text-align:left;padding:0 12px;border:none;border-radius:10px;background:none;font-family:inherit;font-size:14px;color:#14231B;cursor:pointer}
+.hc-qsel-l button:hover{background:#F4F7F4}
+.hc-qsel-l button[aria-selected="true"]{background:#F1F4F2;font-weight:700}
+.hc-qsel-m{flex:1;min-width:0}
+@media (max-width: 767px){ .hc-buybar .hc-qsel{flex:1 1 0;min-width:0} .hc-buybar .hc-qsel-b{min-width:0;width:100%;padding:0 8px 0 10px} .hc-buybar .hc-qsel-b b{font-size:13px;overflow:hidden;text-overflow:ellipsis} }
+.hc-qsel-m .hc-qsel-b{min-width:0;width:100%;height:48px;padding:0 8px 0 10px;gap:4px}
+.hc-qsel-m .hc-qsel-b b{font-size:13px;overflow:hidden;text-overflow:ellipsis}
+.hc-cart{background:transparent;border:none;font:inherit;cursor:pointer}
+.hc-sd{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);background:#FFFFFF;border:1px solid #E6E8E2;border-radius:16px;box-shadow:0 18px 40px rgba(20,35,27,0.14);padding:12px 16px 14px;z-index:70;max-height:70vh;overflow-y:auto;box-sizing:border-box}
+.hc-search:focus-within .hc-sd{display:block}
+.hc-sd-tabs{display:flex;gap:4px;border-bottom:1px solid #EEF0EB;margin-bottom:10px}
+.hc-sd-tabs a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;font-size:14px;font-weight:600;color:#3F4D45;position:relative}
+.hc-sd-tabs a[aria-current]{color:#2E7D55;font-weight:700}
+.hc-sd-tabs a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-sd-h{display:flex;justify-content:space-between;align-items:center}
+.hc-sd-h b,.hc-sd-t{font-size:13px;font-weight:700;color:#636F68}
+.hc-sd-h a{font-size:13px;font-weight:600;color:#2E7D55;min-height:44px;display:inline-flex;align-items:center}
+.hc-sd-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.hc-sd-chips a{height:36px;padding:0 14px;border-radius:18px;background:#F2F5F2;display:inline-flex;align-items:center;font-size:14px;color:#14231B}
+.hc-sd-t{display:block;margin:8px 0 2px}
+.hc-sd ul{list-style:none;margin:0 0 4px;padding:0}
+.hc-sd li a{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;color:#14231B;border-radius:8px;padding:0 6px}
+.hc-sd li a:hover{background:#F4F7F4}
+.hc-sd li a svg:last-child{margin-left:auto}
+.hc-mm-ic{width:28px;height:28px;border-radius:8px;background:#EEF6F0;color:#2E7D55;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-bn{background:none;border:none;font-family:inherit;cursor:pointer;padding:0;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;font-size:12px;font-weight:600;color:#636F68}
+.hc-bn[aria-current]{color:#2E7D55;font-weight:700}
+.hc-bn-i{position:relative;display:flex}
+.hc-bn-n{position:absolute;left:14px;top:-6px;min-width:18px;height:18px;border-radius:9px;background:#E3262B;color:#FFFFFF;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px;box-sizing:border-box}
+.hc-mtabs{display:flex;background:#FFFFFF;border-bottom:1px solid #E9ECE7;padding:0 8px}
+.hc-mtabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0 10px;font-size:13px;font-weight:600;color:#3F4D45;position:relative;min-height:44px}
+.hc-mtabs a .hc-tab-ic{width:36px;height:36px;border-radius:12px}
+.hc-mtabs a[aria-current]{color:#2E7D55;font-weight:700}
+.hc-mtabs a[aria-current] .hc-tab-ic{background:#E1F1E6;color:#2E7D55}
+.hc-mtabs a[aria-current]::after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-mcats{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;background:#FFFFFF;border-bottom:1px solid #E9ECE7;scrollbar-width:none}
+.hc-mcats::-webkit-scrollbar{display:none}
+.hc-mcats{align-items:center}
+.hc-mcats a{flex:none;display:inline-flex;align-items:center;height:44px !important;min-height:44px !important;padding:0 16px !important;border-radius:22px;box-sizing:border-box;line-height:1;background:#F2F5F2;color:#3F4D45;font-size:13px;font-weight:600;white-space:nowrap}
+.hc-mcats a[aria-current]{background:#2E7D55;color:#FFFFFF}
+@media (max-width: 1279px){
+  .hc-tabs-r a[href^="tel"]{display:none}
+  .hc-hrow{gap:10px 12px}
+  .hc-act-o .hc-act-tx,.hc-hrow > a[href="Prescription.dc.html"] > span:last-child{display:none}
+  .hc-loc b{font-size:13px}
+}
+@media (max-width: 1023px){
+  .hc-header .hc-desk{display:none !important}
+  .hc-tabs{display:flex;justify-content:center}
+  .hc-mm-p{display:none !important}
+  .hc-cat::after{display:none}
+  .hc-cat[aria-current]::after{display:block}
+}
+@media (max-width: 767px){
+  .hc-act-o{display:none !important}
+  .hc-cats-arr{display:none}
+}
+@media (max-width: 767px){
+  body:has(.hc-bottom){padding-bottom:72px}
+  .hc-header{position:relative}
+  .hc-hrow{flex-wrap:wrap !important;padding:10px 16px !important;gap:10px !important}
+  .hc-logo{margin-right:auto}
+  .hc-logo img{height:38px !important}
+  .hc-search{order:10;flex:1 1 100% !important;height:48px !important}
+  .hc-search button{padding:0 14px}
+  .hc-tabs{padding:0 8px}
+  .hc-tabs-c{width:100%;gap:0}
+  .hc-tab{flex:1;flex-direction:column;height:auto;padding:6px 0 10px;gap:4px;font-size:13px}
+  .hc-tab-ic{width:36px;height:36px;border-radius:12px}
+  .hc-tab[aria-current]::after{left:22%;right:22%}
+  .hc-cats-in{padding:0 8px;height:44px}
+  .hc-cats-sc,.hc-mm{height:44px}
+  .hc-cat{height:44px;font-size:13px}
+  .hc-burger{display:flex !important}
+  .hc-bottom{display:flex !important;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FFFFFF;border-top:1px solid #E6E8E2;padding:4px 4px calc(4px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(20,35,27,0.06)}
+  .hc-hide-sm{display:none !important}
+  .hc-show-sm{display:block !important}
+  .hc-stack-sm{flex-direction:column !important;grid-template-columns:1fr !important}
+  .hc-g1-sm{grid-template-columns:minmax(0,1fr) !important}
+  .hc-g2-sm{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  .hc-g3-sm{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+  .hc-g4-sm{grid-template-columns:repeat(4,minmax(0,1fr)) !important}
+  .hc-rail-sm{display:grid !important;grid-auto-flow:column !important;grid-auto-columns:minmax(156px,44%) !important;grid-template-columns:none !important;overflow-x:auto !important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .hc-rail-sm > *{scroll-snap-align:start}
+  .hc-px-sm{padding-left:16px !important;padding-right:16px !important}
+  .hc-sec-sm{padding-top:32px !important}
+  .hc-card-sm{padding:16px !important;border-radius:16px !important}
+  .hc-full-sm{width:100% !important;flex:1 1 100% !important}
+  .hc-h1-sm{font-size:26px !important;line-height:1.2 !important}
+  .hc-h2-sm{font-size:20px !important}
+  .hc-sticky-cta-sm{position:fixed !important;left:0;right:0;bottom:64px;z-index:45;margin:0 !important;border-radius:0 !important;padding:12px 16px !important;background:#FFFFFF;border-top:1px solid #E6E8E2;box-shadow:0 -4px 16px rgba(20,35,27,0.08)}
+  .hc-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .hc-table-cards table, .hc-table-cards thead, .hc-table-cards tbody, .hc-table-cards tr, .hc-table-cards td, .hc-table-cards th{display:block;width:100% !important;min-width:0 !important}
+  .hc-table-cards thead{position:absolute !important;width:1px !important;height:1px !important;overflow:hidden !important;clip:rect(0 0 0 0)}
+  .hc-table-cards tr{border:1px solid #E6E8E2;border-radius:14px;padding:12px;margin-bottom:10px;background:#FFFFFF}
+  .hc-table-cards td{border:none !important;padding:4px 0 !important}
+  .hc-table-cards td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;color:#66726B}
+  footer a{min-height:44px;display:inline-flex;align-items:center}
+}
+@media (max-width: 389px){
+  div[style*="max-width: 390px; margin: 0 auto; height"]{height:auto !important}
+}
+/* hc-shell:end */
+</style>
+</helmet>
+<div class="hc-mroot" style="width: 100%; max-width: 390px; margin: 0 auto; height: 2428px; position: relative; overflow: hidden; background: #F7F7F4; font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif; color: #14231B">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E6E8E2">
+<div style="height: 60px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<a href="MHome.dc.html" aria-label="Health Connect home" style="display: flex; align-items: center; min-height: 44px"><img src="./assets/8d9a2ac4bfc3cdd70a4b7673fa030c3e.png" alt="Health Connect" style="height: 36px; width: auto; display: block"></a>
+<a href="MHome.dc.html" aria-label="Close menu" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #E6E8E2; background: #FFFFFF; color: #14231B; display: flex; align-items: center; justify-content: center; box-sizing: border-box">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</a>
+</div>
+</header>
+
+<nav aria-label="Menu" style="padding: 16px 16px 24px; display: flex; flex-direction: column; gap: 24px">
+
+<section aria-labelledby="mm-svc-h" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="mm-svc-h" style="margin: 0; padding: 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #636F68">Shop by service</h2>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{services}}" as="sv" hint-placeholder-count="4">
+<li><a href="{{sv.href}}" aria-current="{{sv.current}}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 84px; padding: 8px 4px; box-sizing: border-box; border-radius: 16px; background: {{sv.bg}}; border: 1px solid {{sv.border}}; color: {{sv.fg}}; font-size: 13px; font-weight: 700; text-align: center">
+<span style="width: 44px; height: 44px; border-radius: 22px; background: {{sv.iconBg}}; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{sv.iconFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{sv.icon}}"></path></svg></span>{{sv.label}}</a></li>
+</sc-for>
+</ul>
+</section>
+
+<section aria-labelledby="mm-easy-h" style="background: #EEF4EF; border: 1px solid #D6E2D8; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 id="mm-easy-h" style="margin: 0; font-size: 17px; font-weight: 700; color: #123A29">Order the easy way</h2>
+<a href="MPrescription.dc.html" style="display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 16px; box-sizing: border-box; border-radius: 14px; background: #1E6B43; color: #FFFFFF; font-size: 16px; font-weight: 700"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{icons.rx}}"></path></svg><span style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span>Upload prescription</span><span style="font-size: 13px; font-weight: 500; color: #CFE6D5">Photo or PDF · a pharmacist calls you</span></span></a>
+<a href="tel:09606990000" style="display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 10px 16px; box-sizing: border-box; border-radius: 14px; background: #FFFFFF; border: 1.5px solid #1E6B43; color: #123A29; font-size: 16px; font-weight: 700; box-sizing: border-box"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{icons.phone}}"></path></svg><span style="flex: 1; display: flex; flex-direction: column; gap: 1px"><span>Order by phone</span><span style="font-size: 13px; font-weight: 500; color: #3F4D45">09606-990000 · we order for you</span></span></a>
+<a href="https://wa.me/8801313362101" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px; color: #1E6B43; font-size: 15px; font-weight: 700"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{icons.chat}}"></path></svg>Or WhatsApp a photo of your prescription</a>
+</section>
+
+<section aria-labelledby="mm-cat-h" style="display: flex; flex-direction: column; gap: 10px">
+<h2 id="mm-cat-h" style="margin: 0; padding: 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #636F68">Categories</h2>
+<ul style="list-style: none; margin: 0; padding: 14px 8px; background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 16px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 4px">
+<sc-for list="{{cats}}" as="ct" hint-placeholder-count="12">
+<li><a href="{{ct.href}}" style="display: flex; flex-direction: column; align-items: center; gap: 6px; min-height: 76px; color: #14231B; font-size: 12px; font-weight: 600; line-height: 1.25; text-align: center">
+<span style="width: 48px; height: 48px; border-radius: 24px; background: {{ct.bg}}; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ct.icon}}"></path></svg></span>{{ct.label}}</a></li>
+</sc-for>
+</ul>
+</section>
+
+<section aria-label="Sign in for faster checkout" style="background: #123A29; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; gap: 12px; align-items: center">
+<span style="width: 48px; height: 48px; border-radius: 24px; background: #EEF4EF; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">
+<span style="font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.3">Sign in for faster checkout</span>
+<span style="font-size: 13px; line-height: 1.45; color: #CFE6D5">Track orders, see lab reports and book for your whole family.</span>
+</span>
+</div>
+<a href="MLogin.dc.html" style="height: 48px; border-radius: 12px; background: #FFFFFF; color: #123A29; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center">Sign in or create account</a>
+</section>
+
+<sc-for list="{{sections}}" as="sec" hint-placeholder-count="4">
+<section style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; padding: 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #636F68">{{sec.title}}</h2>
+<ul style="list-style: none; margin: 0; padding: 0; background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 16px; overflow: hidden">
+<sc-for list="{{sec.rows}}" as="r" hint-placeholder-count="3">
+<li style="border-top: {{r.line}}">
+<a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; color: #14231B; font-size: 15px; font-weight: 600">
+<span style="width: 34px; height: 34px; border-radius: 10px; background: #EEF4EF; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{r.icon}}"></path></svg></span>
+<span style="flex: 1; min-width: 0">{{r.label}}</span>
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#636F68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+</a>
+</li>
+</sc-for>
+</ul>
+</section>
+</sc-for>
+
+<section aria-labelledby="mm-ts-h" style="display: flex; flex-direction: column; gap: 8px">
+<h2 id="mm-ts-h" style="margin: 0; padding: 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #636F68">Text size</h2>
+<div role="group" aria-labelledby="mm-ts-h" style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 16px; padding: 10px 14px">
+<sc-for list="{{sizes}}" as="z" hint-placeholder-count="2">
+<button type="button" aria-pressed="{{z.pressed}}" aria-label="{{z.aria}}" onClick="{{z.pick}}" style="min-width: 56px; height: 44px; border-radius: 12px; border: 1.5px solid {{z.bd}}; background: {{z.bg}}; color: {{z.fg}}; font-size: {{z.fs}}; font-weight: 800">{{z.t}}</button>
+</sc-for>
+<span aria-live="polite" style="flex: 1; min-width: 0; font-size: 14px; color: #3F4D45">{{sizeNote}}</span>
+</div>
+</section>
+
+<p style="margin: 4px 0 0; text-align: center; font-size: 13px; line-height: 1.5; color: #636F68">Pay with cash on delivery, bKash, Nagad or card</p>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2428}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const I = {
+      all: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
+      store: 'M10.5 3.5a4.95 4.95 0 0 1 7 7l-7 7a4.95 4.95 0 0 1-7-7zM7 7l7 7',
+      lab: 'M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7.5 14h9',
+      doctor: 'M6 3v5a4 4 0 0 0 8 0V3M10 12v3a5 5 0 0 0 10 0v-2M20 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
+      pill: 'M10.5 20.5a5 5 0 0 1-7-7l7-7a5 5 0 0 1 7 7zM8.5 8.5l7 7',
+      plus: 'M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zM12 8.5v7M8.5 12h7',
+      beauty: 'M9 21h6V11H9zM10 11V6l4-3v8',
+      baby: 'M12 3a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zM6 21v-3a6 6 0 0 1 12 0v3',
+      care: 'M9 3h6v3l2 3v12H7V9l2-3zM7 13h10',
+      device: 'M4 5h16v10H4zM8 19h8M12 15v4M8 10h2l1-2 2 4 1-2h2',
+      diabetes: 'M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11zM12 11v6M9 14h6',
+      supp: 'M8 3h8v4H8zM7 7h10v14H7zM10 13h4',
+      women: 'M12 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zM12 13v8M9 18h6',
+      herbal: 'M5 19c0-9 6-14 15-14 0 9-5 15-14 15zM5 19l8-8',
+      heart: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z',
+      rx: 'M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 17v-6M9 14l3-3 3 3',
+      tag: 'M3 12V4h8l10 10-8 8zM7.5 8.5h.01',
+      home: 'M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      box: 'M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8',
+      refill: 'M20 11a8 8 0 0 0-14.6-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5L20 16M20 20v-4h-4',
+      phone: 'M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z',
+      chat: 'M4 20l1.3-4A8 8 0 1 1 8 18.7z',
+      help: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01',
+      bell: 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0',
+      book: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7',
+      mail: 'M3 6h18v12H3zM3 7l9 6 9-6',
+      shield: 'M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z',
+      doc: 'M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4',
+      ret: 'M9 14l-5-5 5-5M4 9h11a5 5 0 0 1 0 10h-3',
+      truck: 'M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      users: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c1-4 4-6 7-6s6 2 7 6M17 11a3 3 0 1 0 0-6M18 15c2 .5 3.5 2.5 4 6',
+      info: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7.5h.01'
+    };
+    // 1. The four services, same as the bottom bar: All (home), Store, Lab tests, Doctor.
+    const services = [
+      ['All', 'MHome.dc.html', I.all, true],
+      ['Store', 'Store.dc.html', I.store],
+      ['Lab tests', 'MLabTests.dc.html', I.lab],
+      ['Doctor', 'MDoctors.dc.html', I.doctor]
+    ].map((s) => ({ label: s[0], href: s[1], icon: s[2], current: s[3] ? 'page' : 'false',
+      bg: s[3] ? '#EEF4EF' : '#FFFFFF', border: s[3] ? '#D6E2D8' : '#E6E8E2', fg: s[3] ? '#123A29' : '#14231B',
+      iconBg: s[3] ? '#1E6B43' : '#EEF4EF', iconFg: s[3] ? '#FFFFFF' : '#1E6B43' }));
+    // 2. Categories, medicine first.
+    const cats = [
+      ['Medicine', 'medicine', I.pill], ['Healthcare', 'healthcare', I.plus], ['Beauty', 'beauty', I.beauty], ['Baby & mom', 'baby', I.baby],
+      ['Personal care', 'personal-care', I.care], ['Devices', 'devices', I.device], ['Diabetes care', 'diabetes', I.diabetes], ['Supplements', 'supplements', I.supp],
+      ['Women’s care', 'women', I.women], ['Herbal', 'herbal', I.herbal], ['Sexual wellness', 'sexual-wellness', I.heart], ['All categories', '', I.all]
+    ].map((x, i) => ({ label: x[0], href: 'MCategory.dc.html' + (x[1] ? '?c=' + x[1] : ''), icon: x[2], bg: i % 2 ? '#F0F1EC' : '#EEF4EF' }));
+    const rows = (list) => list.map((r, i) => ({ label: r[0], href: r[1], icon: r[2], line: i === 0 ? 'none' : '1px solid #E6E8E2' }));
+    // Text size A / A+ (design: state-driven preference)
+    const big = !!(this.state || {}).bigText;
+    const sizes = [['A', 'Standard text', false, '15px'], ['A+', 'Larger text', true, '19px']].map(([t, aria, b, fs]) => {
+      const on = b === big;
+      return { t, aria, fs, pressed: on ? 'true' : 'false', bg: on ? '#1E6B43' : '#FFFFFF', fg: on ? '#FFFFFF' : '#14231B', bd: on ? '#1E6B43' : '#D6E2D8', pick: () => this.setState({ bigText: b }) };
+    });
+    return {
+      services, cats, sizes,
+      sizeNote: big ? 'Larger text is on for this device' : 'Standard text',
+      icons: { rx: I.rx, phone: I.phone, chat: 'M4 5h16v11H9l-5 4zM8 10h8M8 13h5' },
+      sections: [
+        { title: 'Quick links', rows: rows([['Order for your parents', 'MAccount.dc.html#patients', I.users], ['Home call service', 'MHomeCall.dc.html', I.home], ['Offers', 'Offers.dc.html', I.tag]]) },
+        { title: 'Account', rows: rows([['My account', 'MAccount.dc.html', I.user], ['My orders', 'MOrders.dc.html', I.box], ['My appointments', 'MAccount.dc.html#appointments', I.cal], ['Patients', 'MAccount.dc.html#patients', I.users], ['Notifications', 'Notifications.dc.html', I.bell], ['Auto refill', 'MAccount.dc.html#refill', I.refill]]) },
+        { title: 'Help', rows: rows([['Hotline 09606-990000', 'tel:09606990000', I.phone], ['WhatsApp 01313-362101', 'https://wa.me/8801313362101', I.chat], ['Help and FAQ', 'Help.dc.html', I.help], ['Health tips', 'Blog.dc.html', I.book], ['Contact us', 'Contact.dc.html', I.mail], ['About Health Connect', 'About.dc.html', I.info]]) },
+        { title: 'Policies', rows: rows([['Privacy policy', 'Privacy.dc.html', I.shield], ['Terms', 'Terms.dc.html', I.doc], ['Refund and returns', 'Refund.dc.html', I.ret], ['Delivery policy', 'Delivery.dc.html', I.truck], ['All policies', 'Policies.dc.html', I.doc]]) }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

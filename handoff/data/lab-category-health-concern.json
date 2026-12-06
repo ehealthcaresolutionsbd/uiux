@@ -1,0 +1,719 @@
+{
+ "key": "lab-health-concern",
+ "title": "Health Concerns",
+ "concerns": [
+  {
+   "name": "Heart Health",
+   "img": "https://cdn-lab.arogga.com/public/76780985-df97-4fb9-ad1f-a71438b38563"
+  },
+  {
+   "name": "Covid",
+   "img": "https://cdn-lab.arogga.com/public/0054501c-5e6b-4c59-8b8f-67f937bfa94d"
+  },
+  {
+   "name": "Women",
+   "img": "https://cdn-lab.arogga.com/public/7de11a70-8073-41a8-8d10-7149fa12aa97"
+  },
+  {
+   "name": "Life Style",
+   "img": "https://cdn-lab.arogga.com/public/37afcbbe-8451-44a3-9566-bdb43dc0f282"
+  },
+  {
+   "name": "Diabetics",
+   "img": "https://cdn-lab.arogga.com/public/654151ac-4c5a-46ad-9bf8-67d23231e074"
+  },
+  {
+   "name": "Fever",
+   "img": "https://cdn-lab.arogga.com/public/aa0de917-f267-40d1-b5c7-4a691e0d2023"
+  },
+  {
+   "name": "Body Checkup",
+   "img": "https://cdn-lab.arogga.com/public/1386181a-aad5-444f-af2d-c33a11fa0728"
+  },
+  {
+   "name": "Thyroid Gland",
+   "img": "https://cdn-lab.arogga.com/public/d2b48141-eb72-4a5f-9d64-5fff2ffb702d"
+  },
+  {
+   "name": "Cancer",
+   "img": "https://cdn-lab.arogga.com/public/8f44a626-2b89-4108-b93f-d57cbc835a6a"
+  },
+  {
+   "name": "Allergy",
+   "img": "https://media-auhnfpcwc7b3g6er.z03.azurefd.net/dpublic/387ff051-73b7-489f-8374-53ca2a1ebc1f.png"
+  }
+ ],
+ "filters": [
+  {
+   "title": "Price",
+   "kind": "radio",
+   "options": [
+    {
+     "label": "0 - 4000"
+    },
+    {
+     "label": "4000 - 8000"
+    },
+    {
+     "label": "8000 - 12000"
+    },
+    {
+     "label": "12000 - 16000"
+    },
+    {
+     "label": "16000 - 20000"
+    },
+    {
+     "label": "20000 - 23145"
+    }
+   ]
+  },
+  {
+   "title": "Lab Partners",
+   "kind": "radio",
+   "options": [
+    {
+     "label": "Apollo Clinic Licensee Jmi Specialized Hospital"
+    },
+    {
+     "label": "Ascent Health Limited"
+    },
+    {
+     "label": "Brac Healthcare"
+    },
+    {
+     "label": "Dna Solution Ltd"
+    },
+    {
+     "label": "Dr Lal Pathlabs"
+    },
+    {
+     "label": "Jg Healthcare"
+    },
+    {
+     "label": "Omnicare Diagnostic Limited"
+    },
+    {
+     "label": "Popular Diagnostic Centre Ltd"
+    },
+    {
+     "label": "Praava Health"
+    },
+    {
+     "label": "Probe Bangladesh Limited"
+    },
+    {
+     "label": "The Ibn Sina Trust"
+    },
+    {
+     "label": "Thyrocare Bangladesh Ltd"
+    }
+   ]
+  },
+  {
+   "title": "Vital Organs",
+   "kind": "checkbox",
+   "options": [
+    {
+     "label": "Thyroid",
+     "count": 31
+    },
+    {
+     "label": "Heart",
+     "count": 38
+    },
+    {
+     "label": "Bone",
+     "count": 54
+    },
+    {
+     "label": "Full Body Checkup",
+     "count": 155
+    },
+    {
+     "label": "Joint Pain",
+     "count": 31
+    },
+    {
+     "label": "Neuro",
+     "count": 46
+    },
+    {
+     "label": "Blood",
+     "count": 48
+    },
+    {
+     "label": "Liver",
+     "count": 145
+    },
+    {
+     "label": "Kidney",
+     "count": 158
+    },
+    {
+     "label": "Digestive System",
+     "count": 14
+    },
+    {
+     "label": "Gastrointestinal System",
+     "count": 7
+    },
+    {
+     "label": "Lungs",
+     "count": 38
+    }
+   ]
+  },
+  {
+   "title": "Health Concern",
+   "kind": "checkbox",
+   "options": [
+    {
+     "label": "Heart Health",
+     "count": 41
+    },
+    {
+     "label": "Covid",
+     "count": 8
+    },
+    {
+     "label": "Women",
+     "count": 75
+    },
+    {
+     "label": "Life Style",
+     "count": 97
+    },
+    {
+     "label": "Diabetics",
+     "count": 90
+    },
+    {
+     "label": "Fever",
+     "count": 65
+    },
+    {
+     "label": "Body Checkup",
+     "count": 283
+    },
+    {
+     "label": "Thyroid Gland",
+     "count": 25
+    },
+    {
+     "label": "Cancer",
+     "count": 33
+    },
+    {
+     "label": "Allergy",
+     "count": 4
+    },
+    {
+     "label": "Infection",
+     "count": 19
+    },
+    {
+     "label": "Reproductive System",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "title": "Checkup Men",
+   "kind": "checkbox",
+   "options": [
+    {
+     "label": "Under 20 Years",
+     "count": 77
+    },
+    {
+     "label": "20 To 40 Years",
+     "count": 114
+    },
+    {
+     "label": "40 To 50 Years",
+     "count": 119
+    },
+    {
+     "label": "50 Years To Above",
+     "count": 118
+    }
+   ]
+  },
+  {
+   "title": "Checkup Women",
+   "kind": "checkbox",
+   "options": [
+    {
+     "label": "Below 20 Years",
+     "count": 76
+    },
+    {
+     "label": "20 To 40 Years",
+     "count": 112
+    },
+    {
+     "label": "40 To 50 Years",
+     "count": 116
+    },
+    {
+     "label": "50 Years And Above",
+     "count": 116
+    }
+   ]
+  },
+  {
+   "title": "Life Style",
+   "kind": "checkbox",
+   "options": [
+    {
+     "label": "Skin And Hair",
+     "count": 29
+    },
+    {
+     "label": "Sedentary",
+     "count": 19
+    },
+    {
+     "label": "Fitness",
+     "count": 55
+    },
+    {
+     "label": "Alcohol And Smoking",
+     "count": 21
+    }
+   ]
+  }
+ ],
+ "sort": [
+  "Popularity",
+  "Price: Low to High",
+  "Price: High to Low",
+  "Discount: Low to High",
+  "Discount: High to Low",
+  "Name (A to Z)"
+ ],
+ "notes": "Lab partner names are listed neutrally (alphabetical, from the filter) and must never be highlighted. \"labs\" = number of partner labs offering the test (the source page shows partner logos plus a \"+N\" count; show it as \"Available at N labs\"). Prices are the first active partner price, placeholders only.",
+ "tests": [
+  {
+   "id": "01J08B2EQHF349VD1B0H4PB67P",
+   "name": "Complete Blood Count (CBC)",
+   "includes": 1,
+   "kind": "test",
+   "price": 400,
+   "mrp": 400,
+   "disc": 0,
+   "reportHours": 24,
+   "booked": 10956,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/4b54e49d-fe83-47e8-980a-143fa0439784"
+  },
+  {
+   "id": "01HKQ07CCFXP8XKT164FSF5XRJ",
+   "name": "Serum Creatinine - Kidney Test",
+   "includes": 1,
+   "kind": "test",
+   "price": 320,
+   "mrp": 400,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 6230,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/e1d6e30e-a855-493d-805b-c85fd35deba0"
+  },
+  {
+   "id": "01HKQ07A0CY8X8WET2SM0CWMJN",
+   "name": "Serum Electrolytes - (Fluid & Salt Balance)",
+   "includes": 1,
+   "kind": "test",
+   "price": 700,
+   "mrp": 1000,
+   "disc": 30,
+   "reportHours": 12,
+   "booked": 3895,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/219eb0f1-e1f6-4dc1-8b9d-de8effe6be54"
+  },
+  {
+   "id": "01J08B5FNVB1FFC9SC0XAFVMFX",
+   "name": "Urine Routine Examination (Urine R/E)-Kidney Health & Urine Infection",
+   "includes": 1,
+   "kind": "test",
+   "price": 200,
+   "mrp": 250,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 3520,
+   "sample": "urine",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/7169a7d7-2e04-414f-94c4-bc99a5801b07"
+  },
+  {
+   "id": "01J08B2H64TMKY4E5WWBP9NCEQ",
+   "name": "Dengue NS1 Ag",
+   "includes": 1,
+   "kind": "test",
+   "price": 300,
+   "mrp": 300,
+   "disc": 0,
+   "reportHours": 24,
+   "booked": 2954,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/cbb04962-3b94-4873-bf4b-6a255f8a380f"
+  },
+  {
+   "id": "01J08AZ4DYQGJ0571DCGRVHXGA",
+   "name": "CBC, ESR",
+   "includes": 1,
+   "kind": "test",
+   "price": 400,
+   "mrp": 400,
+   "disc": 0,
+   "reportHours": 24,
+   "booked": 2635,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/ad985df0-47dc-476f-b4ad-f3b162fc6b04"
+  },
+  {
+   "id": "01HKQ08PJYBBX20G0YEXDZMF1H",
+   "name": "Thyroid Stimulating Hormone (TSH)-Thyroid Health",
+   "includes": 1,
+   "kind": "test",
+   "price": 680,
+   "mrp": 800,
+   "disc": 15,
+   "reportHours": 24,
+   "booked": 2607,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/05673588-8e2f-449c-b742-90262b6ec001"
+  },
+  {
+   "id": "01J08B3SCKFJM90XP458FDG3N5",
+   "name": "Lipid Profile (Fasting/Regular)-Cholesterol Check",
+   "includes": 1,
+   "kind": "test",
+   "price": 1120,
+   "mrp": 1400,
+   "disc": 20,
+   "reportHours": 24,
+   "booked": 2348,
+   "sample": "blood",
+   "labs": 10,
+   "img": "https://cdn-lab.arogga.com/public/6db065ef-35f1-4a14-a520-ff764991e9bc"
+  },
+  {
+   "id": "01J08B1SS53DV4RW16PYHN5PQJ",
+   "name": "ALT (SGPT)-Liver Health",
+   "includes": 1,
+   "kind": "test",
+   "price": 320,
+   "mrp": 400,
+   "disc": 20,
+   "reportHours": 24,
+   "booked": 2306,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/3b192bc7-d634-4b69-91a6-6b21740fc41f"
+  },
+  {
+   "id": "01J7ZZ6CPF7E3H9G1AEXHW969F",
+   "name": "Dengue Package",
+   "includes": 3,
+   "kind": "package",
+   "price": 995,
+   "mrp": 1000,
+   "disc": 1,
+   "reportHours": 24,
+   "booked": 1946,
+   "sample": "blood",
+   "labs": 8,
+   "img": "https://media-auhnfpcwc7b3g6er.z03.azurefd.net/dpublic/c31317c7-4d81-4e93-b5c9-11c79d01130c.png"
+  },
+  {
+   "id": "01J08B309V9J9MPYJ3NP89RCVF",
+   "name": "HbA1c (Diabetes/Blood sugar test)",
+   "includes": 1,
+   "kind": "test",
+   "price": 960,
+   "mrp": 1200,
+   "disc": 20,
+   "reportHours": 24,
+   "booked": 1837,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/7e3f2486-3f08-4e93-84c7-484a2adcfe2e"
+  },
+  {
+   "id": "01J08B06Z0PKAQJK2PPGT8S7HC",
+   "name": "Fasting Plasma glucose (FBS)-Diabetes Test",
+   "includes": 1,
+   "kind": "test",
+   "price": 240,
+   "mrp": 300,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 1567,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/94602432-f1b7-44e9-ad1f-99f98ab9a4a0"
+  },
+  {
+   "id": "01J08B277DFSQGJHQ6N2ZK2K1P",
+   "name": "C- Reactive Protein (CRP)-Infection Check",
+   "includes": 1,
+   "kind": "test",
+   "price": 420,
+   "mrp": 600,
+   "disc": 30,
+   "reportHours": 24,
+   "booked": 1329,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/38f69286-292a-461c-aff8-a61d4b7aa2e8"
+  },
+  {
+   "id": "01HKQ07C1QAVMKGD398SJZX7XA",
+   "name": "Serum Uric Acid (Gout Screening)",
+   "includes": 1,
+   "kind": "test",
+   "price": 400,
+   "mrp": 500,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 1109,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/326c72d3-8676-4531-89de-49bc7e71768f"
+  },
+  {
+   "id": "01J08B3FRQ1ZXQW95F5HQ4T54N",
+   "name": "Random Plasma glucose (RBS)-Diabetes Test",
+   "includes": 1,
+   "kind": "test",
+   "price": 160,
+   "mrp": 200,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 1058,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/7c556190-e9a4-4cc2-a47c-846f7e5768cc"
+  },
+  {
+   "id": "01J08B3TY8QMG0735W90XVW0B9",
+   "name": "Liver Function Test (LFT)",
+   "includes": 1,
+   "kind": "test",
+   "price": 960,
+   "mrp": 1200,
+   "disc": 20,
+   "reportHours": 24,
+   "booked": 922,
+   "sample": "blood",
+   "labs": 10,
+   "img": "https://cdn-lab.arogga.com/public/8f224f38-ad80-478a-890a-20b1d818158a"
+  },
+  {
+   "id": "01HKQ09TBC6GVC8V1BW60JRFCE",
+   "name": "Urine for C/S-(Urine Infection Check)",
+   "includes": 1,
+   "kind": "test",
+   "price": 1275,
+   "mrp": 1500,
+   "disc": 15,
+   "reportHours": 72,
+   "booked": 874,
+   "sample": "urine",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/d497ca5b-ae59-45c0-87cd-b4d08d0c6772"
+  },
+  {
+   "id": "01J08B51HD0M048BYSF81BWX3C",
+   "name": "Free T4 (FT4)-Thyroid Health",
+   "includes": 1,
+   "kind": "test",
+   "price": 640,
+   "mrp": 800,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 646,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/f4b42134-bca7-43fb-b9db-72f463e13e9e"
+  },
+  {
+   "id": "01J08B3BVV3Q5CHXR5907PHK7P",
+   "name": "Plasma glucose 2 hrs ABF - (With Tablet / Insulin)",
+   "includes": 1,
+   "kind": "test",
+   "price": 280,
+   "mrp": 350,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 622,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/ec30026f-d064-4334-b7bc-b403fc964244"
+  },
+  {
+   "id": "01J08B1J2F0N61MKKTBQC6H3JV",
+   "name": "Vitamin D ( 25 - OH )",
+   "includes": 1,
+   "kind": "test",
+   "price": 3080,
+   "mrp": 3850,
+   "disc": 20,
+   "reportHours": 24,
+   "booked": 586,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/b61fc31b-7139-48b2-b804-32e3bdfa52ee"
+  },
+  {
+   "id": "01HKQ079NJCAYHGXNYDKXWR33B",
+   "name": "Serum Calcium (Bone & Muscle Health)",
+   "includes": 1,
+   "kind": "test",
+   "price": 320,
+   "mrp": 400,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 561,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/9cba82bc-7214-421b-aee1-adcb250bad76"
+  },
+  {
+   "id": "01J08B39AB5K3S87VTT7WHNGGR",
+   "name": "ICT for Dengue Antibodies: (IgG & IgM)",
+   "includes": 1,
+   "kind": "test",
+   "price": 300,
+   "mrp": 300,
+   "disc": 0,
+   "reportHours": 24,
+   "booked": 544,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/51ea0055-1765-409e-9311-c9ec75b67cbd"
+  },
+  {
+   "id": "01J08B52Z8PZ2F14DSMDFK591Z",
+   "name": "Bilirubin (Total)-Liver & Jaundice Test",
+   "includes": 1,
+   "kind": "test",
+   "price": 360,
+   "mrp": 450,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 542,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/80f44151-e91a-4b13-8ca9-b4ed5e1319bc"
+  },
+  {
+   "id": "01J08AYZJ1JEXDSKP13HKYDM3Z",
+   "name": "Blood Group & RH Factor",
+   "includes": 1,
+   "kind": "test",
+   "price": 240,
+   "mrp": 300,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 458,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/29346772-e838-48ba-83f3-4ffca050398b"
+  },
+  {
+   "id": "01J08B1TANQYD738TYVQFBEZFC",
+   "name": "Serum Albumin (Liver & Protein Check)",
+   "includes": 1,
+   "kind": "test",
+   "price": 400,
+   "mrp": 500,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 441,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/24e77a56-ba5c-4fd5-aeb5-bf784b7ff7ff"
+  },
+  {
+   "id": "01J08B0ESTKSAAZ4YGAAA9NEV7",
+   "name": "ICT for Chikungunya (IgG & IgM)",
+   "includes": 1,
+   "kind": "test",
+   "price": 960,
+   "mrp": 1200,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 437,
+   "sample": "blood",
+   "labs": 10,
+   "img": "https://cdn-lab.arogga.com/public/c77e5c05-26a4-4dc7-8fc0-0e06aab3f9ce"
+  },
+  {
+   "id": "01J08B2NJRNNMX3KHA8JDENT7Y",
+   "name": "eGFR (MDRD)-Kidney Health Test",
+   "includes": 1,
+   "kind": "test",
+   "price": 1360,
+   "mrp": 1700,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 422,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/ab5d21a8-3290-4f76-8433-c951f88a176a"
+  },
+  {
+   "id": "01J08B24AEGX12JVBM80PXTTNF",
+   "name": "AST (SGOT)-Liver Health",
+   "includes": 1,
+   "kind": "test",
+   "price": 360,
+   "mrp": 450,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 308,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/df69426b-777a-424a-ac77-822f40585f2c"
+  },
+  {
+   "id": "01HKQ0ARR5479ZQ11882F7XFSB",
+   "name": "Widal Test (Typhoid Test)",
+   "includes": 1,
+   "kind": "test",
+   "price": 480,
+   "mrp": 600,
+   "disc": 20,
+   "reportHours": 12,
+   "booked": 304,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/931465d6-f88c-45c1-9a1d-b34e901f4927"
+  },
+  {
+   "id": "01HKQ06SA5ZN4TC7H235QDEHQA",
+   "name": "HB% (Hemoglobin)",
+   "includes": 1,
+   "kind": "test",
+   "price": 400,
+   "mrp": 400,
+   "disc": 0,
+   "reportHours": 12,
+   "booked": 295,
+   "sample": "blood",
+   "labs": 11,
+   "img": "https://cdn-lab.arogga.com/public/ea1fd1d4-1c06-4ed8-8e24-ce050aa8b9fc"
+  }
+ ]
+}

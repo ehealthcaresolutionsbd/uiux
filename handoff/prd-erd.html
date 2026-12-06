@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Health Connect web: PRD and ERD</title>
+<style>
+:root{--g:#2E7D55;--gl:#E8F3ED;--ink:#1d2a24;--mut:#5b6b63;--line:#dfe7e2}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;font-size:15px;background:#fafcfb}
+header.top{background:var(--g);color:#fff;padding:20px 24px}header.top h1{margin:0;font-size:22px;color:inherit;border:0;padding:0}header.top p{margin:4px 0 0;opacity:.9}
+.layout{display:grid;grid-template-columns:270px 1fr;max-width:1440px;margin:0 auto}
+nav.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:16px;border-right:1px solid var(--line);font-size:13px;background:#fff}
+nav.toc ul{list-style:none;margin:0;padding:0}nav.toc li.l1{font-weight:700;margin-top:10px}nav.toc li.l3{padding-left:12px}
+nav.toc a{color:var(--ink);text-decoration:none;display:block;padding:3px 4px;border-radius:4px;min-height:24px}nav.toc a:hover,nav.toc a:focus{background:var(--gl);color:var(--g)}
+main{padding:24px 32px;min-width:0}section.doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 28px 24px;margin-bottom:32px}
+h1{color:var(--g);font-size:26px;border-bottom:3px solid var(--g);padding-bottom:6px}h2{color:var(--g);font-size:20px;margin-top:32px;border-bottom:1px solid var(--line);padding-bottom:4px}h3{font-size:16px;margin-top:24px}
+a{color:var(--g)}code{background:var(--gl);padding:1px 5px;border-radius:4px;font-size:.9em}
+.tw{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:13.5px}th{background:var(--g);color:#fff;text-align:left;font-weight:600}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top}tbody tr:nth-child(even){background:#f5f9f7}
+pre{background:#f3f6f4;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:12px}
+.mermaid-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px}pre.mermaid{background:#fff;border:0}
+details summary{cursor:pointer;color:var(--g);font-weight:600;padding:6px 0}
+@media (max-width:1023px){.layout{grid-template-columns:1fr}nav.toc{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}main{padding:16px}section.doc{padding:4px 14px 16px}}
+@media print{nav.toc,details{display:none}.layout{display:block}body{background:#fff;font-size:11px}section.doc{border:0;padding:0;page-break-after:always}th{background:#e8f3ed!important;color:#000}.tw{overflow:visible}tr{page-break-inside:avoid}header.top{background:#fff;color:#000;border-bottom:2px solid #2E7D55}}
+</style></head><body>
+<header class="top"><h1>Health Connect web: PRD and ERD</h1><p>For developers and tech lead · Phase 1 store, Phase 2 lab and doctor · Generated from handoff/PRD.md and handoff/ERD.md</p></header>
+<div class="layout"><nav class="toc" aria-label="Table of contents"><ul><li class="l1"><a href="#prd-1">Health Connect web: Product Requirements (PRD)</a></li><li class="l2"><a href="#prd-2">1. Overview and goals</a></li><li class="l2"><a href="#prd-3">2. Personas</a></li><li class="l2"><a href="#prd-4">3. Scope</a></li><li class="l2"><a href="#prd-5">4. Page inventory</a></li><li class="l2"><a href="#prd-6">5. Functional requirements</a></li><li class="l3"><a href="#prd-7">5.1 Navigation and home (NAV)</a></li><li class="l3"><a href="#prd-8">5.2 Catalogue (CAT)</a></li><li class="l3"><a href="#prd-9">5.3 Search (SRCH)</a></li><li class="l3"><a href="#prd-10">5.4 Cart (CART)</a></li><li class="l3"><a href="#prd-11">5.5 Checkout and payment (CHK)</a></li><li class="l3"><a href="#prd-12">5.6 Orders and tracking (ORD)</a></li><li class="l3"><a href="#prd-13">5.7 Account and patients (ACC)</a></li><li class="l3"><a href="#prd-14">5.8 Prescriptions (RX)</a></li><li class="l3"><a href="#prd-15">5.9 Content and offers (CMS)</a></li><li class="l3"><a href="#prd-16">5.10 Lab tests (LAB) · Phase 2</a></li><li class="l3"><a href="#prd-17">5.11 Doctors (DOC) · Phase 2</a></li><li class="l2"><a href="#prd-18">6. Business rules</a></li><li class="l2"><a href="#prd-19">7. Non-functional requirements</a></li><li class="l2"><a href="#prd-20">8. Analytics events</a></li><li class="l2"><a href="#prd-21">9. Open questions</a></li><li class="l1"><a href="#erd-22">Health Connect web: Entity Relationship Design (ERD)</a></li><li class="l2"><a href="#erd-23">1. Diagram</a></li><li class="l2"><a href="#erd-24">2. Entity tables</a></li><li class="l3"><a href="#erd-25">2.1 Identity</a></li><li class="l3"><a href="#erd-26">2.2 Catalogue</a></li><li class="l3"><a href="#erd-27">2.3 Cart and checkout</a></li><li class="l3"><a href="#erd-28">2.4 Orders</a></li><li class="l3"><a href="#erd-29">2.5 Prescriptions</a></li><li class="l3"><a href="#erd-30">2.6 Engagement and content</a></li><li class="l3"><a href="#erd-31">2.7 Phase 2: Lab</a></li><li class="l3"><a href="#erd-32">2.8 Phase 2: Doctor</a></li><li class="l2"><a href="#erd-33">3. Key constraints summary</a></li></ul></nav>
+<main><section class="doc"><h1 id="prd-1">Health Connect web: Product Requirements (PRD)</h1>
+<p>Version 1.0 · Audience: developers and tech lead · Companion docs: <a href="developer-guide.md">developer-guide.md</a> (tokens, components, stack, routes, API) and <a href="ERD.md">ERD.md</a> (data model).</p>
+<h2 id="prd-2">1. Overview and goals</h2>
+<p>Health Connect is a Bangladesh online pharmacy and health marketplace: medicine and health products (Phase 1), plus lab tests and doctor consultation (Phase 2). This PRD turns the design boards (<code>*.dc.html</code>, <code>M*</code> = phone) into buildable requirements.</p>
+<div class="tw"><table><thead><tr><th>#</th><th>Goal</th><th>Measure</th></tr></thead><tbody><tr><td>G1</td><td>Customers find and buy medicine and health products fast</td><td>Search-to-cart under 60 s; checkout conversion tracked</td></tr><tr><td>G2</td><td>Prescription (Rx) medicine is sold safely</td><td>100% of Rx orders verified by a pharmacist before packing</td></tr><tr><td>G3</td><td>One account manages a whole family's care</td><td>Patients (family members) selectable at checkout, Rx upload, lab booking</td></tr><tr><td>G4</td><td>Fair, provider-neutral marketplace</td><td>No lab or hospital featured, pre-selected or ranked by payment</td></tr><tr><td>G5</td><td>Works well on low-end phones</td><td>Pages usable at 360 px; LCP under 2.5 s on 4G</td></tr></tbody></table></div>
+<h2 id="prd-3">2. Personas</h2>
+<div class="tw"><table><thead><tr><th>Persona</th><th>Need</th><th>Key screens</th></tr></thead><tbody><tr><td>Family caregiver (30-50)</td><td>Reorder chronic medicine for parents; upload Rx; track delivery</td><td>Prescription, Cart, Checkout, Orders, Account (Patients)</td></tr><tr><td>Young professional (20-35)</td><td>Quick buys of healthcare, beauty, supplements; coupons</td><td>Main, Category, HealthProduct, Offers, Cart</td></tr><tr><td>Patient needing a test (Phase 2)</td><td>Compare lab tests and partners neutrally; home sample collection</td><td>LabTests, LabTestDetail, LabCategory</td></tr><tr><td>Patient seeking a doctor (Phase 2)</td><td>Find specialist, book video/home call, receive digital Rx</td><td>Services, DoctorProfile, HomeCall, DoctorRx</td></tr><tr><td>Pharmacist / ops (back office)</td><td>Verify Rx, pack, dispatch, update tracking</td><td>Admin (not in boards; API only in Phase 1)</td></tr></tbody></table></div>
+<h2 id="prd-4">3. Scope</h2>
+<div class="tw"><table><thead><tr><th>Phase</th><th>In scope</th><th>Out of scope</th></tr></thead><tbody><tr><td><strong>Phase 1</strong></td><td>Home, Store, 12 category homes, product pages (medicine + other), generic and brand pages, search (Store tab), offers, cart (drawer + page), checkout, payment status, tracking, orders, order detail, account and patients, addresses, prescriptions upload, wishlist, notifications, login/signup (OTP), blog, policy pages, 404</td><td>Lab, doctor, admin UI, native apps</td></tr><tr><td><strong>Phase 2</strong> (later revision)</td><td>Lab tests (listing, category, detail, lab cart, booking per patient), doctors (listing, profile, slots, consultation, home call, digital Rx), Search Lab/Doctor tabs</td><td>—</td></tr></tbody></table></div>
+<p>Phase 2 boards are designed and modelled in the ERD so the schema does not need breaking changes later. Phase 1 must hide or show "Coming soon" for Lab and Doctor entry points (decision: see Open questions).</p>
+<h2 id="prd-5">4. Page inventory</h2>
+<div class="tw"><table><thead><tr><th>Board (desktop / phone)</th><th>Route</th><th>Purpose</th><th>Key components</th><th>Phase</th></tr></thead><tbody><tr><td>Main / MHome</td><td><code>/</code></td><td>Home: tabs, search, banners, shelves</td><td>Header, tab row, search, banner carousel, product shelf, category tiles</td><td>1</td></tr><tr><td>Store / MHome (Store tab)</td><td><code>/store</code></td><td>Store home across 12 departments</td><td>Department tiles, shelves, brands</td><td>1</td></tr><tr><td>Category / MCategory</td><td><code>/category/[slug]</code></td><td>Category home (no sidebar/filters)</td><td>Banners, shelves, brands, tiles, chips, grid, about, FAQ</td><td>1</td></tr><tr><td>Product / MProduct</td><td><code>/product/[id]/[slug]</code></td><td>Medicine detail</td><td>Pack selector (unit/strip/box), per-unit price, Rx badge, generic link, alternatives</td><td>1</td></tr><tr><td>HealthProduct / MHealthProduct</td><td><code>/product/[id]/[slug]</code></td><td>Non-medicine detail</td><td>Gallery, variants, reviews, Notify me</td><td>1</td></tr><tr><td>GenericDetail</td><td><code>/generic/[slug]</code></td><td>Generic info + brands list</td><td>Indications, dosage, brand list</td><td>1</td></tr><tr><td>Brand</td><td><code>/brand/[slug]</code></td><td>Brand / manufacturer catalogue</td><td>Grid, sort</td><td>1</td></tr><tr><td>Offers</td><td><code>/offers</code></td><td>Coupons and deals</td><td>Coupon card, copy code</td><td>1</td></tr><tr><td>Search</td><td><code>/search?q=&amp;tab=</code></td><td>Results by tab (Store; Lab/Doctor Phase 2)</td><td>Tabs, result grid, empty state</td><td>1</td></tr><tr><td>Cart / MCart</td><td><code>/cart</code> + drawer</td><td>Review cart; Store and Lab tabs</td><td>Cart drawer/right rail, qty stepper, coupon field, summary</td><td>1</td></tr><tr><td>Checkout / MCheckout</td><td><code>/checkout</code></td><td>Address, patient, Rx, payment</td><td>Address picker, patient picker, Rx upload, payment methods</td><td>1</td></tr><tr><td>PaymentStatus / MPaymentStatus</td><td><code>/payment/[orderId]</code></td><td>Success / failure / pending</td><td>Status card, retry</td><td>1</td></tr><tr><td>Tracking / MTracking</td><td><code>/track/[id]</code></td><td>Shipment timeline</td><td>Stepper timeline</td><td>1</td></tr><tr><td>Orders / MOrders, OrderDetail</td><td><code>/account/orders</code>, <code>/orders/[id]</code></td><td>Order history and detail</td><td>Order card, reorder, invoice</td><td>1</td></tr><tr><td>Account / MAccount / MMenu</td><td><code>/account/[section]</code></td><td>Profile, patients, addresses, prescriptions</td><td>Side nav (account only), patient cards</td><td>1</td></tr><tr><td>Prescription / MPrescription</td><td><code>/upload-prescription</code></td><td>Upload Rx for a patient</td><td>Uploader, patient picker, notes</td><td>1</td></tr><tr><td>Wishlist</td><td><code>/wishlist</code></td><td>Saved products</td><td>Product grid</td><td>1</td></tr><tr><td>Notifications</td><td><code>/notifications</code></td><td>Order, Rx, offer alerts</td><td>List, read/unread</td><td>1</td></tr><tr><td>Login / Signup (+ M)</td><td><code>/login</code>, <code>/signup</code></td><td>Phone OTP auth</td><td>OTP input</td><td>1</td></tr><tr><td>Blog / Article</td><td><code>/blog</code>, <code>/blog/[slug]</code></td><td>Health content (SEO)</td><td>Article card</td><td>1</td></tr><tr><td>About, Help, Contact, Delivery, Policies, Privacy, Refund, Terms</td><td>same names</td><td>Static pages</td><td>Footer</td><td>1</td></tr><tr><td>NotFound</td><td><code>*</code></td><td>404</td><td>Search, home link</td><td>1</td></tr><tr><td>LabTests / MLabTests</td><td><code>/lab-test</code></td><td>Test &amp; package listing (filters allowed)</td><td>Filters, test card, partner list (neutral)</td><td>2</td></tr><tr><td>LabCategory / MLabCategory</td><td><code>/lab-test/category/[slug]</code></td><td>Tests by health concern</td><td>Grid, filters</td><td>2</td></tr><tr><td>LabTestDetail / MLabTestDetail</td><td><code>/lab-test/[id]/[slug]</code></td><td>Test detail, partner prices</td><td>Partner price table (neutral sort), add to lab cart</td><td>2</td></tr><tr><td>Services / MDoctors</td><td><code>/doctors</code></td><td>Doctor listing</td><td>Specialty chips, doctor card</td><td>2</td></tr><tr><td>DoctorProfile / MDoctorProfile</td><td><code>/doctors/[id]</code></td><td>Profile and slots</td><td>Slot picker, fee</td><td>2</td></tr><tr><td>HomeCall / MHomeCall</td><td><code>/home-call</code></td><td>Doctor home visit request</td><td>Form, patient picker</td><td>2</td></tr><tr><td>DoctorRx / MDoctorRx</td><td><code>/account/prescriptions/[id]</code></td><td>Digital Rx view</td><td>Rx document, order medicines</td><td>2</td></tr><tr><td>StyleGuide</td><td>—</td><td>Tokens reference (not a route)</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h2 id="prd-6">5. Functional requirements</h2>
+<p>Priority: <strong>M</strong> = must, <strong>S</strong> = should. Acceptance criteria (AC) are testable.</p>
+<h3 id="prd-7">5.1 Navigation and home (NAV)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-001</td><td>Global header: logo, location selector, search, account, cart with count</td><td>M</td><td>Cart count is a red #E3262B badge; updates without reload on add/remove</td></tr><tr><td>FR-002</td><td>Home tabs (Store, Lab, Doctor) on their own header row</td><td>M</td><td>Tabs on a separate row under the main header; Lab/Doctor follow Phase 1 decision</td></tr><tr><td>FR-003</td><td>Location-first: user sets delivery area before seeing availability/ETA</td><td>M</td><td>First visit prompts area; choice persists in account or local storage</td></tr><tr><td>FR-004</td><td>Home banners, category tiles, product shelves from CMS (<code>Banner</code>, <code>CategoryHomeSection</code>)</td><td>M</td><td>Content editable without deploy; empty sections hidden</td></tr><tr><td>FR-005</td><td>Footer with hotline, email, trade licence, copyright, policy links</td><td>M</td><td>Shows 09606-990000, support@healthconnectbd.com, TRAD/DSCC/033977/2023 · Copyright CRA-30609; no drug licence number</td></tr></tbody></table></div>
+<h3 id="prd-8">5.2 Catalogue (CAT)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-010</td><td>12 category homes: Medicine, Healthcare, Beauty, Sexual wellness, Baby &amp; mom care, Herbal, Home care, Supplement, Food &amp; nutrition, Pet care, Veterinary, Homeopathy</td><td>M</td><td>Each slug renders category-home layout; <strong>no sidebar and no filters</strong></td></tr><tr><td>FR-011</td><td>Category-home sections in order from CMS: banners, shelves, brands, tiles, chips, grid, about, FAQ</td><td>M</td><td>Section type drives component; order editable</td></tr><tr><td>FR-012</td><td>Product card: image, name, pack, price, MRP strike, discount %, add button, Rx badge</td><td>M</td><td>Discount shown only if MRP &gt; price; Rx badge dark red</td></tr><tr><td>FR-013</td><td>Medicine detail: pack size selector (unit / strip / box) with per-unit price</td><td>M</td><td>Switching pack updates price, per-unit price and cart qty unit</td></tr><tr><td>FR-014</td><td>Generic page lists all brands of the generic, sorted by price</td><td>S</td><td>Link from medicine detail works both ways</td></tr><tr><td>FR-015</td><td>Brand and manufacturer pages list products</td><td>S</td><td>Paginated grid, sort by price/name</td></tr><tr><td>FR-016</td><td>Out-of-stock product shows "Notify me" instead of Add</td><td>M</td><td>Creates <code>StockNotification</code>; user notified on restock once</td></tr><tr><td>FR-017</td><td>Reviews and ratings by verified buyers only</td><td>M</td><td>Write review only if user has a delivered order with that product; optional photos</td></tr><tr><td>FR-018</td><td>Wishlist add/remove from card and detail</td><td>S</td><td>Heart toggles; requires login (prompt if guest)</td></tr><tr><td>FR-019</td><td>Alternatives / same-generic suggestions on medicine detail</td><td>S</td><td>Shows up to 6 products with same generic + strength</td></tr></tbody></table></div>
+<h3 id="prd-9">5.3 Search (SRCH)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-020</td><td>Typeahead search over product name, generic, brand</td><td>M</td><td>Suggestions within 300 ms after 2 chars; keyboard navigable</td></tr><tr><td>FR-021</td><td>Results page with tabs Store / Lab / Doctor</td><td>M</td><td>Store live in Phase 1; tab kept in URL <code>tab=</code></td></tr><tr><td>FR-022</td><td>Empty and misspelling states</td><td>S</td><td>"No results" with suggestions and Rx upload CTA</td></tr></tbody></table></div>
+<h3 id="prd-10">5.4 Cart (CART)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-030</td><td>Header cart opens drawer (desktop right rail, phone full sheet); <code>/cart</code> page also exists</td><td>M</td><td>Drawer opens on add; closes with Esc and backdrop</td></tr><tr><td>FR-031</td><td>Separate Store and Lab carts as tabs</td><td>M</td><td>One active cart per account per type; Lab tab Phase 2</td></tr><tr><td>FR-032</td><td>Quantity stepper by selected pack (unit/strip/box)</td><td>M</td><td>Qty counts shown in red #E3262B; limits enforced from inventory and max-per-order</td></tr><tr><td>FR-033</td><td>Guest cart merges into account cart on login</td><td>M</td><td>No line lost; same variant quantities summed up to max</td></tr><tr><td>FR-034</td><td>Coupon apply/remove with validation messages</td><td>M</td><td>HCWEB10 gives 10% off, capped ৳200, first web order only</td></tr><tr><td>FR-035</td><td>Order summary: subtotal, discount, coupon, delivery fee, total</td><td>M</td><td>Totals match server calculation to the paisa</td></tr><tr><td>FR-036</td><td>Rx items flagged in cart with "Prescription needed at checkout"</td><td>M</td><td>Flag visible per line</td></tr></tbody></table></div>
+<h3 id="prd-11">5.5 Checkout and payment (CHK)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-040</td><td>Select or add delivery address</td><td>M</td><td>Address validated (area, phone format)</td></tr><tr><td>FR-041</td><td>Select patient for the order (default: account holder)</td><td>M</td><td>Patient list from account; add new patient inline</td></tr><tr><td>FR-042</td><td>Rx gating: if any Rx item, attach existing or upload new prescription</td><td>M</td><td>Checkout allowed; order status <code>awaiting_rx_verification</code> until pharmacist approves; packing blocked until then</td></tr><tr><td>FR-043</td><td>Payment methods: Cash on delivery, cards, mobile wallets via gateway</td><td>M</td><td>Gateway redirect returns to <code>/payment/[orderId]</code></td></tr><tr><td>FR-044</td><td>Payment status page: success, failed (retry), pending</td><td>M</td><td>Retry reuses the same order; no duplicate order</td></tr><tr><td>FR-045</td><td>Price snapshot at order time</td><td>M</td><td>OrderItem stores unit price, MRP, discount; later price changes do not alter orders</td></tr></tbody></table></div>
+<h3 id="prd-12">5.6 Orders and tracking (ORD)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-050</td><td>Order list with status, date, total; filter by status</td><td>M</td><td>Paginated, newest first</td></tr><tr><td>FR-051</td><td>Order detail: items, patient, address, payment, Rx status, invoice</td><td>M</td><td>Invoice downloadable as PDF</td></tr><tr><td>FR-052</td><td>Tracking timeline: placed, Rx verified, packed, shipped, out for delivery, delivered</td><td>M</td><td>Each step has timestamp; public link <code>/track/[id]</code> needs order id + phone</td></tr><tr><td>FR-053</td><td>Cancel before packing; reorder</td><td>S</td><td>Cancel disabled after <code>packed</code>; reorder adds available items to cart</td></tr><tr><td>FR-054</td><td>Refund status for cancelled/returned paid orders</td><td>S</td><td>Matches refund policy page</td></tr></tbody></table></div>
+<h3 id="prd-13">5.7 Account and patients (ACC)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-060</td><td>Phone + OTP signup/login; optional email</td><td>M</td><td>OTP 6 digits, 5 min expiry, rate-limited</td></tr><tr><td>FR-061</td><td>Account ≠ Patient: one account manages many patients (self, family)</td><td>M</td><td>CRUD patients: name, relation, DOB, gender; at least one "self" patient</td></tr><tr><td>FR-062</td><td>Address book with default address</td><td>M</td><td>One default per account</td></tr><tr><td>FR-063</td><td>Notification centre (order, Rx, stock, offers) with read state</td><td>S</td><td>Unread count in header menu</td></tr><tr><td>FR-064</td><td>Account side nav (sections) on account pages only</td><td>M</td><td>No sidebar on shop pages</td></tr></tbody></table></div>
+<h3 id="prd-14">5.8 Prescriptions (RX)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-070</td><td>Upload Rx (JPG/PNG/PDF, max 5 files, 10 MB each) for a selected patient</td><td>M</td><td>Belongs to patient, not only to account</td></tr><tr><td>FR-071</td><td>Pharmacist verification status: pending, approved, rejected (reason)</td><td>M</td><td>User notified on change</td></tr><tr><td>FR-072</td><td>"Order from prescription": pharmacy builds cart from uploaded Rx</td><td>S</td><td>Rx lines map to products; user confirms</td></tr><tr><td>FR-073</td><td>Prescription library per patient, reusable for later orders</td><td>M</td><td>Valid-until date respected</td></tr></tbody></table></div>
+<h3 id="prd-15">5.9 Content and offers (CMS)</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-080</td><td>Offers page listing active coupons and deals</td><td>M</td><td>Expired coupons hidden</td></tr><tr><td>FR-081</td><td>Blog list and article pages</td><td>S</td><td>Article has meta tags and structured data</td></tr><tr><td>FR-082</td><td>Static pages (About, Help, Contact, Delivery, Policies, Privacy, Refund, Terms)</td><td>M</td><td>Content editable via CMS or markdown</td></tr></tbody></table></div>
+<h3 id="prd-16">5.10 Lab tests (LAB) · Phase 2</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-100</td><td>Lab test and package listing with filters (concern, sample type, price, home collection)</td><td>M</td><td>Filters allowed here only</td></tr><tr><td>FR-101</td><td>Test detail shows all partner prices; partners sorted neutrally</td><td>M</td><td>Default sort by price then name; no "featured", "recommended" or pre-selected lab</td></tr><tr><td>FR-102</td><td>Lab cart separate from Store cart</td><td>M</td><td>Mixed checkout not allowed in one order</td></tr><tr><td>FR-103</td><td>Booking per patient(s): select patients, slot, home collection or visit</td><td>M</td><td>A booking line belongs to a patient; reports attached per patient</td></tr><tr><td>FR-104</td><td>Report download in account</td><td>M</td><td>Available only to the account that owns the patient</td></tr></tbody></table></div>
+<h3 id="prd-17">5.11 Doctors (DOC) · Phase 2</h3>
+<div class="tw"><table><thead><tr><th>ID</th><th>Requirement</th><th>P</th><th>Acceptance criteria</th></tr></thead><tbody><tr><td>FR-110</td><td>Doctor listing by specialty; neutral order (no paid placement)</td><td>M</td><td>Sort by availability, then name</td></tr><tr><td>FR-111</td><td>Doctor profile with fee, qualifications, slots</td><td>M</td><td>Booked slot cannot be double-booked</td></tr><tr><td>FR-112</td><td>Consultation booking (video/home call) for a patient</td><td>M</td><td>Payment before confirmation</td></tr><tr><td>FR-113</td><td>Digital prescription (DoctorRx) saved to the patient; "order medicines" from it</td><td>M</td><td>Creates a verified Rx usable at checkout</td></tr></tbody></table></div>
+<p><strong>Total: 57 functional requirements</strong> (Phase 1: 48, Phase 2: 9).</p>
+<h2 id="prd-18">6. Business rules</h2>
+<div class="tw"><table><thead><tr><th>ID</th><th>Rule</th></tr></thead><tbody><tr><td>BR-01</td><td><strong>Provider-neutral</strong>: no lab, hospital or doctor is highlighted, featured, badged or pre-selected; partner lists use neutral sort (price, then name).</td></tr><tr><td>BR-02</td><td><strong>English only</strong> UI copy.</td></tr><tr><td>BR-03</td><td><strong>Colour</strong>: brand red #E3262B only for cart count, logo and quantity counts; primary green #2E7D55 for actions and accents. Rx badge dark red is the only warning exception.</td></tr><tr><td>BR-04</td><td><strong>Account ≠ Patient</strong>: an account manages many patients; prescriptions, lab bookings and consultations belong to a patient.</td></tr><tr><td>BR-05</td><td><strong>Pack selling</strong>: medicine sold by unit, strip or box; show per-unit price; cart quantities are in the chosen pack.</td></tr><tr><td>BR-06</td><td><strong>Rx gating</strong>: Rx medicines need a prescription; checkout is allowed, pharmacist verifies before packing; rejected Rx removes Rx lines or cancels with refund.</td></tr><tr><td>BR-07</td><td><strong>Out of stock</strong> shows "Notify me".</td></tr><tr><td>BR-08</td><td><strong>Reviews</strong> only from verified buyers (delivered order).</td></tr><tr><td>BR-09</td><td><strong>Coupon HCWEB10</strong>: 10% off, max ৳200, first web order per account.</td></tr><tr><td>BR-10</td><td><strong>No sidebar/filters</strong> on shop category pages; lab listing may have filters.</td></tr><tr><td>BR-11</td><td><strong>Carts</strong>: header cart + drawer/right rail; separate Store and Lab carts.</td></tr><tr><td>BR-12</td><td><strong>Contacts</strong>: hotline 09606-990000 (also 24/7 ambulance line); never show 999. Email support@healthconnectbd.com.</td></tr><tr><td>BR-13</td><td><strong>Footer legal</strong>: Trade licence TRAD/DSCC/033977/2023 · Copyright CRA-30609. No drug licence number shown.</td></tr><tr><td>BR-14</td><td><strong>Placeholders</strong>: product names and photos in boards come from a reference marketplace and must be replaced before launch (see developer-guide §6).</td></tr><tr><td>BR-15</td><td>Currency BDT (৳), prices stored as integer paisa or decimal(12,2).</td></tr></tbody></table></div>
+<h2 id="prd-19">7. Non-functional requirements</h2>
+<div class="tw"><table><thead><tr><th>Area</th><th>Requirement</th></tr></thead><tbody><tr><td>Responsive</td><td>Breakpoints 360, 768, 1024, 1440 px; no horizontal scroll at 360; phone boards (<code>M*</code>) are the reference below 768</td></tr><tr><td>Accessibility</td><td>WCAG 2.2 AA contrast; touch targets ≥ 44×44 px; visible focus; labelled form fields; drawer is a focus-trapped dialog; alt text on product images</td></tr><tr><td>Performance</td><td>LCP &lt; 2.5 s, INP &lt; 200 ms, CLS &lt; 0.1 on mid-range Android 4G; images WebP/AVIF, lazy-loaded below fold; JS budget &lt; 200 KB gz per route</td></tr><tr><td>SEO</td><td>SSR/SSG for home, category, product, generic, brand, blog; canonical URLs <code>/product/[id]/[slug]</code>; Product, Breadcrumb, FAQ, Article JSON-LD; sitemap.xml; Rx products indexable but no "buy without prescription" copy</td></tr><tr><td>Security &amp; privacy</td><td>Prescriptions and reports in private storage, signed URLs (≤ 15 min); OTP rate-limit; PII encrypted at rest; role-based admin (pharmacist, ops)</td></tr><tr><td>Reliability</td><td>Idempotent order creation and payment webhooks; stock reserved at order placement</td></tr><tr><td>Localisation</td><td>English copy; BDT currency formatting; Asia/Dhaka timezone</td></tr></tbody></table></div>
+<h2 id="prd-20">8. Analytics events</h2>
+<div class="tw"><table><thead><tr><th>Event</th><th>Trigger</th><th>Key properties</th></tr></thead><tbody><tr><td><code>view_item_list</code></td><td>Category/shelf/search results shown</td><td>list_id, category_slug, items[]</td></tr><tr><td><code>search</code></td><td>Search submitted</td><td>query, tab, result_count</td></tr><tr><td><code>view_item</code></td><td>Product detail viewed</td><td>product_id, variant_id, rx_required, price</td></tr><tr><td><code>select_pack</code></td><td>Pack size changed</td><td>product_id, pack_type</td></tr><tr><td><code>add_to_cart</code> / <code>remove_from_cart</code></td><td>Cart change</td><td>cart_type, product_id, variant_id, qty, value</td></tr><tr><td><code>view_cart</code></td><td>Drawer or /cart opened</td><td>cart_type, value, item_count</td></tr><tr><td><code>apply_coupon</code></td><td>Coupon submitted</td><td>code, success, error_reason</td></tr><tr><td><code>begin_checkout</code></td><td>Checkout opened</td><td>value, has_rx_items</td></tr><tr><td><code>upload_prescription</code></td><td>Rx uploaded</td><td>source (checkout/page), file_count, patient_is_self</td></tr><tr><td><code>add_payment_info</code></td><td>Payment method chosen</td><td>method</td></tr><tr><td><code>purchase</code></td><td>Payment success / COD placed</td><td>order_id, value, coupon, method</td></tr><tr><td><code>notify_me</code></td><td>Stock alert created</td><td>product_id</td></tr><tr><td><code>add_to_wishlist</code></td><td>Heart tapped</td><td>product_id</td></tr><tr><td><code>lab_add_to_cart</code>, <code>book_lab</code>, <code>book_consultation</code></td><td>Phase 2</td><td>test_id / doctor_id, partner_id, patient_count</td></tr></tbody></table></div>
+<p>No personal data (names, phones, addresses) in analytics payloads.</p>
+<h2 id="prd-21">9. Open questions</h2>
+<div class="tw"><table><thead><tr><th>#</th><th>Question</th><th>Owner</th></tr></thead><tbody><tr><td>Q1</td><td>Phase 1: hide Lab/Doctor tabs or show "Coming soon"?</td><td>Product</td></tr><tr><td>Q2</td><td>Payment gateway choice and supported wallets</td><td>Tech lead</td></tr><tr><td>Q3</td><td>Delivery fee rules and free-delivery threshold by area</td><td>Ops</td></tr><tr><td>Q4</td><td>Max quantity per Rx medicine per order (regulatory)</td><td>Pharmacy lead</td></tr><tr><td>Q5</td><td>Partial fulfilment when only some Rx lines are approved: split order or cancel lines?</td><td>Ops</td></tr><tr><td>Q6</td><td>Prescription validity period default</td><td>Pharmacy lead</td></tr><tr><td>Q7</td><td>Final catalogue and images to replace reference placeholders: source and timeline</td><td>Content</td></tr><tr><td>Q8</td><td>Guest checkout allowed, or login required?</td><td>Product</td></tr></tbody></table></div></section><section class="doc"><h1 id="erd-22">Health Connect web: Entity Relationship Design (ERD)</h1>
+<p>Version 1.0 · Companion to <a href="PRD.md">PRD.md</a> and <a href="developer-guide.md">developer-guide.md</a> (§3.4 TypeScript models, §3.5 API). Target: PostgreSQL. All ids <code>uuid</code> unless noted; all tables have <code>created_at</code>, <code>updated_at timestamptz</code>. Money is <code>numeric(12,2)</code> BDT.</p>
+<h2 id="erd-23">1. Diagram</h2>
+<div class="mermaid-wrap"><pre class="mermaid">erDiagram
+  ACCOUNT ||--o{ PATIENT : manages
+  ACCOUNT ||--o{ ADDRESS : has
+  ACCOUNT ||--o{ CART : owns
+  ACCOUNT ||--o{ ORDER : places
+  ACCOUNT ||--o{ WISHLIST : saves
+  ACCOUNT ||--o{ STOCK_NOTIFICATION : requests
+  ACCOUNT ||--o{ NOTIFICATION : receives
+  ACCOUNT ||--o{ REVIEW : writes
+  PATIENT ||--o{ PRESCRIPTION : owns
+  CATEGORY ||--o{ CATEGORY : parent_of
+  CATEGORY ||--o{ PRODUCT : contains
+  CATEGORY ||--o{ CATEGORY_HOME_SECTION : lays_out
+  BRAND ||--o{ PRODUCT : brands
+  MANUFACTURER ||--o{ BRAND : owns
+  MANUFACTURER ||--o{ PRODUCT : makes
+  GENERIC ||--o{ PRODUCT : active_ingredient
+  PRODUCT ||--o{ PRODUCT_VARIANT : sold_as
+  PRODUCT ||--o{ PRODUCT_IMAGE : shows
+  PRODUCT ||--o{ REVIEW : rated_by
+  PRODUCT_VARIANT ||--|| INVENTORY : stocked
+  PRODUCT_VARIANT ||--o{ CART_ITEM : in
+  PRODUCT_VARIANT ||--o{ ORDER_ITEM : ordered
+  PRODUCT ||--o{ WISHLIST : listed
+  PRODUCT ||--o{ STOCK_NOTIFICATION : watched
+  CART ||--o{ CART_ITEM : contains
+  CART }o--o| COUPON : applies
+  ORDER ||--o{ ORDER_ITEM : contains
+  ORDER ||--o{ PAYMENT : paid_by
+  ORDER ||--o{ SHIPMENT : shipped_as
+  SHIPMENT ||--o{ TRACKING_EVENT : logs
+  ORDER }o--|| ADDRESS : ships_to
+  ORDER }o--|| PATIENT : for
+  ORDER }o--o| COUPON : uses
+  ORDER ||--o{ ORDER_PRESCRIPTION : requires
+  PRESCRIPTION ||--o{ ORDER_PRESCRIPTION : attached
+  PRESCRIPTION ||--o{ PRESCRIPTION_ITEM : lists
+  PRESCRIPTION_ITEM }o--o| PRODUCT : maps_to
+  REVIEW ||--o{ REVIEW_IMAGE : has
+  ORDER_ITEM ||--o| REVIEW : verifies
+  BANNER }o--o| CATEGORY : placed_on
+  LAB_PARTNER ||--o{ LAB_TEST_OFFER : prices
+  LAB_TEST ||--o{ LAB_TEST_OFFER : offered_as
+  LAB_PACKAGE ||--o{ LAB_PACKAGE_TEST : includes
+  LAB_TEST ||--o{ LAB_PACKAGE_TEST : part_of
+  ACCOUNT ||--o{ LAB_BOOKING : books
+  LAB_BOOKING ||--o{ LAB_BOOKING_PATIENT : covers
+  PATIENT ||--o{ LAB_BOOKING_PATIENT : tested
+  LAB_TEST_OFFER ||--o{ LAB_BOOKING_PATIENT : booked
+  SPECIALTY ||--o{ DOCTOR : groups
+  DOCTOR ||--o{ SLOT : offers
+  SLOT ||--o| CONSULTATION : booked_by
+  PATIENT ||--o{ CONSULTATION : attends
+  CONSULTATION ||--o| PRESCRIPTION : issues
+
+  ACCOUNT {
+
+    uuid id PK
+
+    string phone UK
+
+    string email
+
+    string status
+
+  }
+  PATIENT {
+    uuid id PK
+    uuid account_id FK
+    string full_name
+    string relation
+    date dob
+    string gender
+  }
+  ADDRESS {
+    uuid id PK
+    uuid account_id FK
+    string area
+    string line1
+    bool is_default
+  }
+  CATEGORY {
+    uuid id PK
+    uuid parent_id FK
+    string slug UK
+    string name
+    int sort
+  }
+  PRODUCT {
+    uuid id PK
+    uuid category_id FK
+    uuid brand_id FK
+    uuid generic_id FK
+    string name
+    string slug
+    bool rx_required
+    string type
+  }
+  PRODUCT_VARIANT {
+    uuid id PK
+    uuid product_id FK
+    string pack_type
+    int units_per_pack
+    decimal mrp
+    decimal price
+    string sku UK
+  }
+  INVENTORY {
+    uuid variant_id PK
+    int on_hand
+    int reserved
+    int max_per_order
+  }
+  CART {
+    uuid id PK
+    uuid account_id FK
+    string cart_type
+    uuid coupon_id FK
+  }
+  CART_ITEM {
+    uuid id PK
+    uuid cart_id FK
+    uuid variant_id FK
+    int qty
+  }
+  ORDER {
+    uuid id PK
+    string order_no UK
+    uuid account_id FK
+    uuid patient_id FK
+    uuid address_id FK
+    string status
+    decimal total
+  }
+  ORDER_ITEM {
+    uuid id PK
+    uuid order_id FK
+    uuid variant_id FK
+    int qty
+    decimal unit_price
+    decimal mrp
+    bool rx_required
+  }
+  PAYMENT {
+    uuid id PK
+    uuid order_id FK
+    string method
+    string status
+    decimal amount
+    string gateway_ref UK
+  }
+  SHIPMENT {
+    uuid id PK
+    uuid order_id FK
+    string status
+    string courier_ref
+  }
+  PRESCRIPTION {
+    uuid id PK
+    uuid patient_id FK
+    string source
+    string status
+    date valid_until
+  }
+  ORDER_PRESCRIPTION {
+    uuid order_id PK
+    uuid prescription_id PK
+  }
+  COUPON {
+    uuid id PK
+    string code UK
+    decimal percent
+    decimal max_discount
+    bool first_order_only
+  }
+  REVIEW {
+    uuid id PK
+    uuid product_id FK
+    uuid account_id FK
+    uuid order_item_id FK
+    int rating
+  }
+  LAB_BOOKING {
+    uuid id PK
+    uuid account_id FK
+    string collection_type
+    timestamptz slot_at
+    string status
+  }
+  LAB_BOOKING_PATIENT {
+    uuid id PK
+    uuid booking_id FK
+    uuid patient_id FK
+    uuid offer_id FK
+    decimal price
+  }
+  CONSULTATION {
+    uuid id PK
+    uuid slot_id FK
+    uuid patient_id FK
+    string mode
+    string status
+    decimal fee
+  }</pre></div>
+<details><summary>Mermaid source</summary><pre><code>erDiagram
+  ACCOUNT ||--o{ PATIENT : manages
+  ACCOUNT ||--o{ ADDRESS : has
+  ACCOUNT ||--o{ CART : owns
+  ACCOUNT ||--o{ ORDER : places
+  ACCOUNT ||--o{ WISHLIST : saves
+  ACCOUNT ||--o{ STOCK_NOTIFICATION : requests
+  ACCOUNT ||--o{ NOTIFICATION : receives
+  ACCOUNT ||--o{ REVIEW : writes
+  PATIENT ||--o{ PRESCRIPTION : owns
+  CATEGORY ||--o{ CATEGORY : parent_of
+  CATEGORY ||--o{ PRODUCT : contains
+  CATEGORY ||--o{ CATEGORY_HOME_SECTION : lays_out
+  BRAND ||--o{ PRODUCT : brands
+  MANUFACTURER ||--o{ BRAND : owns
+  MANUFACTURER ||--o{ PRODUCT : makes
+  GENERIC ||--o{ PRODUCT : active_ingredient
+  PRODUCT ||--o{ PRODUCT_VARIANT : sold_as
+  PRODUCT ||--o{ PRODUCT_IMAGE : shows
+  PRODUCT ||--o{ REVIEW : rated_by
+  PRODUCT_VARIANT ||--|| INVENTORY : stocked
+  PRODUCT_VARIANT ||--o{ CART_ITEM : in
+  PRODUCT_VARIANT ||--o{ ORDER_ITEM : ordered
+  PRODUCT ||--o{ WISHLIST : listed
+  PRODUCT ||--o{ STOCK_NOTIFICATION : watched
+  CART ||--o{ CART_ITEM : contains
+  CART }o--o| COUPON : applies
+  ORDER ||--o{ ORDER_ITEM : contains
+  ORDER ||--o{ PAYMENT : paid_by
+  ORDER ||--o{ SHIPMENT : shipped_as
+  SHIPMENT ||--o{ TRACKING_EVENT : logs
+  ORDER }o--|| ADDRESS : ships_to
+  ORDER }o--|| PATIENT : for
+  ORDER }o--o| COUPON : uses
+  ORDER ||--o{ ORDER_PRESCRIPTION : requires
+  PRESCRIPTION ||--o{ ORDER_PRESCRIPTION : attached
+  PRESCRIPTION ||--o{ PRESCRIPTION_ITEM : lists
+  PRESCRIPTION_ITEM }o--o| PRODUCT : maps_to
+  REVIEW ||--o{ REVIEW_IMAGE : has
+  ORDER_ITEM ||--o| REVIEW : verifies
+  BANNER }o--o| CATEGORY : placed_on
+  LAB_PARTNER ||--o{ LAB_TEST_OFFER : prices
+  LAB_TEST ||--o{ LAB_TEST_OFFER : offered_as
+  LAB_PACKAGE ||--o{ LAB_PACKAGE_TEST : includes
+  LAB_TEST ||--o{ LAB_PACKAGE_TEST : part_of
+  ACCOUNT ||--o{ LAB_BOOKING : books
+  LAB_BOOKING ||--o{ LAB_BOOKING_PATIENT : covers
+  PATIENT ||--o{ LAB_BOOKING_PATIENT : tested
+  LAB_TEST_OFFER ||--o{ LAB_BOOKING_PATIENT : booked
+  SPECIALTY ||--o{ DOCTOR : groups
+  DOCTOR ||--o{ SLOT : offers
+  SLOT ||--o| CONSULTATION : booked_by
+  PATIENT ||--o{ CONSULTATION : attends
+  CONSULTATION ||--o| PRESCRIPTION : issues
+
+  ACCOUNT {
+
+    uuid id PK
+
+    string phone UK
+
+    string email
+
+    string status
+
+  }
+  PATIENT {
+    uuid id PK
+    uuid account_id FK
+    string full_name
+    string relation
+    date dob
+    string gender
+  }
+  ADDRESS {
+    uuid id PK
+    uuid account_id FK
+    string area
+    string line1
+    bool is_default
+  }
+  CATEGORY {
+    uuid id PK
+    uuid parent_id FK
+    string slug UK
+    string name
+    int sort
+  }
+  PRODUCT {
+    uuid id PK
+    uuid category_id FK
+    uuid brand_id FK
+    uuid generic_id FK
+    string name
+    string slug
+    bool rx_required
+    string type
+  }
+  PRODUCT_VARIANT {
+    uuid id PK
+    uuid product_id FK
+    string pack_type
+    int units_per_pack
+    decimal mrp
+    decimal price
+    string sku UK
+  }
+  INVENTORY {
+    uuid variant_id PK
+    int on_hand
+    int reserved
+    int max_per_order
+  }
+  CART {
+    uuid id PK
+    uuid account_id FK
+    string cart_type
+    uuid coupon_id FK
+  }
+  CART_ITEM {
+    uuid id PK
+    uuid cart_id FK
+    uuid variant_id FK
+    int qty
+  }
+  ORDER {
+    uuid id PK
+    string order_no UK
+    uuid account_id FK
+    uuid patient_id FK
+    uuid address_id FK
+    string status
+    decimal total
+  }
+  ORDER_ITEM {
+    uuid id PK
+    uuid order_id FK
+    uuid variant_id FK
+    int qty
+    decimal unit_price
+    decimal mrp
+    bool rx_required
+  }
+  PAYMENT {
+    uuid id PK
+    uuid order_id FK
+    string method
+    string status
+    decimal amount
+    string gateway_ref UK
+  }
+  SHIPMENT {
+    uuid id PK
+    uuid order_id FK
+    string status
+    string courier_ref
+  }
+  PRESCRIPTION {
+    uuid id PK
+    uuid patient_id FK
+    string source
+    string status
+    date valid_until
+  }
+  ORDER_PRESCRIPTION {
+    uuid order_id PK
+    uuid prescription_id PK
+  }
+  COUPON {
+    uuid id PK
+    string code UK
+    decimal percent
+    decimal max_discount
+    bool first_order_only
+  }
+  REVIEW {
+    uuid id PK
+    uuid product_id FK
+    uuid account_id FK
+    uuid order_item_id FK
+    int rating
+  }
+  LAB_BOOKING {
+    uuid id PK
+    uuid account_id FK
+    string collection_type
+    timestamptz slot_at
+    string status
+  }
+  LAB_BOOKING_PATIENT {
+    uuid id PK
+    uuid booking_id FK
+    uuid patient_id FK
+    uuid offer_id FK
+    decimal price
+  }
+  CONSULTATION {
+    uuid id PK
+    uuid slot_id FK
+    uuid patient_id FK
+    string mode
+    string status
+    decimal fee
+  }</code></pre></details>
+<p>Phase 2 entities (Lab*, Doctor, Specialty, Slot, Consultation) are modelled now so Phase 1 needs no breaking migration later. <code>LAB_TEST_OFFER</code> is the partner-price join between <code>LAB_PARTNER</code> and <code>LAB_TEST</code>/<code>LAB_PACKAGE</code>.</p>
+<h2 id="erd-24">2. Entity tables</h2>
+<p>Abbreviations: PK primary key, FK foreign key, UK unique, IX index, NN not null.</p>
+<h3 id="erd-25">2.1 Identity</h3>
+<p><strong>Account</strong> — the login (one per phone). Not a patient.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>phone</td><td>varchar(14) UK NN</td><td>E.164 <code>+8801…</code>; OTP login</td></tr><tr><td>email</td><td>varchar(255)</td><td>optional, UK when set</td></tr><tr><td>status</td><td>enum(active, blocked, deleted)</td><td></td></tr><tr><td>first_web_order_at</td><td>timestamptz</td><td>null until first web order; drives HCWEB10 eligibility</td></tr><tr><td>location_area_id</td><td>varchar</td><td>last chosen delivery area (location-first)</td></tr></tbody></table></div>
+<p><strong>Patient</strong> — a person receiving care; many per account.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>account_id</td><td>uuid FK→Account NN</td><td>IX</td></tr><tr><td>full_name</td><td>varchar(120) NN</td><td></td></tr><tr><td>relation</td><td>enum(self, spouse, child, parent, sibling, other)</td><td>exactly one <code>self</code> per account (partial UK)</td></tr><tr><td>dob</td><td>date</td><td></td></tr><tr><td>gender</td><td>enum(male, female, other)</td><td></td></tr><tr><td>deleted_at</td><td>timestamptz</td><td>soft delete; history kept</td></tr></tbody></table></div>
+<p><strong>Address</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>account_id</td><td>uuid FK NN</td><td>IX</td></tr><tr><td>label</td><td>varchar(30)</td><td>Home, Office</td></tr><tr><td>recipient_name, recipient_phone</td><td>varchar</td><td></td></tr><tr><td>division, district, area</td><td>varchar NN</td><td>area drives delivery fee/ETA</td></tr><tr><td>line1</td><td>text NN</td><td></td></tr><tr><td>lat, lng</td><td>numeric(9,6)</td><td>optional</td></tr><tr><td>is_default</td><td>bool</td><td>partial UK (account_id) where is_default</td></tr></tbody></table></div>
+<h3 id="erd-26">2.2 Catalogue</h3>
+<p><strong>Category</strong> (tree) — 12 top-level departments, children below.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>parent_id</td><td>uuid FK→Category</td><td>null = department</td></tr><tr><td>slug</td><td>varchar UK NN</td><td><code>medicine</code>, <code>healthcare</code>, <code>beauty</code>, <code>sexual-wellness</code>, <code>baby-mom-care</code>, <code>herbal</code>, <code>home-care</code>, <code>supplement</code>, <code>food</code>, <code>pet-care</code>, <code>veterinary</code>, <code>homeopathy</code></td></tr><tr><td>name</td><td>varchar NN</td><td></td></tr><tr><td>icon_url</td><td>text</td><td></td></tr><tr><td>sort</td><td>int</td><td>IX (parent_id, sort)</td></tr></tbody></table></div>
+<p><strong>Brand</strong> / <strong>Manufacturer</strong></p>
+<div class="tw"><table><thead><tr><th>Table</th><th>Columns</th></tr></thead><tbody><tr><td>Brand</td><td>id PK, slug UK, name, logo_url, manufacturer_id FK→Manufacturer (nullable)</td></tr><tr><td>Manufacturer</td><td>id PK, slug UK, name, country</td></tr></tbody></table></div>
+<p><strong>Generic</strong> — active ingredient (medicine only).</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>slug</td><td>varchar UK</td><td></td></tr><tr><td>name</td><td>varchar NN</td><td>e.g. "Esomeprazole"</td></tr><tr><td>indications, dosage, side_effects, precautions</td><td>text</td><td>GenericDetail page</td></tr></tbody></table></div>
+<p><strong>Product</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>type</td><td>enum(medicine, health_product)</td><td>picks Product vs HealthProduct board</td></tr><tr><td>name</td><td>varchar NN</td><td>placeholder names to be replaced before launch</td></tr><tr><td>slug</td><td>varchar NN</td><td>route <code>/product/[id]/[slug]</code></td></tr><tr><td>category_id</td><td>uuid FK NN</td><td>IX</td></tr><tr><td>brand_id</td><td>uuid FK</td><td>IX</td></tr><tr><td>manufacturer_id</td><td>uuid FK</td><td></td></tr><tr><td>generic_id</td><td>uuid FK</td><td>medicine only; IX (generic_id, strength)</td></tr><tr><td>strength</td><td>varchar</td><td>"20mg"</td></tr><tr><td>dosage_form</td><td>varchar</td><td>tablet, syrup…</td></tr><tr><td>rx_required</td><td>bool NN default false</td><td>gates checkout via Prescription</td></tr><tr><td>description</td><td>text</td><td></td></tr><tr><td>rating_avg, rating_count</td><td>numeric(2,1), int</td><td>denormalised from Review</td></tr><tr><td>is_active</td><td>bool</td><td></td></tr></tbody></table></div>
+<p>Full-text IX on (name, generic name, brand name).</p>
+<p><strong>ProductVariant</strong> (pack size)</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>product_id</td><td>uuid FK NN</td><td>IX</td></tr><tr><td>pack_type</td><td>enum(unit, strip, box, bottle, pack)</td><td></td></tr><tr><td>units_per_pack</td><td>int NN ≥ 1</td><td>strip of 10 = 10</td></tr><tr><td>mrp</td><td>numeric(12,2) NN</td><td></td></tr><tr><td>price</td><td>numeric(12,2) NN</td><td>≤ mrp; discount% derived</td></tr><tr><td>unit_price</td><td>numeric(12,2)</td><td>generated: price / units_per_pack</td></tr><tr><td>sku</td><td>varchar UK</td><td></td></tr><tr><td>is_default</td><td>bool</td><td>one per product</td></tr></tbody></table></div>
+<p><strong>ProductImage</strong>: id PK, product_id FK IX, url, alt NN (accessibility), sort.</p>
+<p><strong>Inventory</strong> (1:1 variant)</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>variant_id</td><td>uuid PK/FK</td><td></td></tr><tr><td>on_hand</td><td>int NN ≥ 0</td><td></td></tr><tr><td>reserved</td><td>int NN ≥ 0</td><td>held by placed, unpacked orders</td></tr><tr><td>max_per_order</td><td>int</td><td>regulatory cap</td></tr><tr><td>available</td><td>int</td><td>generated: on_hand − reserved; 0 ⇒ "Notify me"</td></tr></tbody></table></div>
+<h3 id="erd-27">2.3 Cart and checkout</h3>
+<p><strong>Cart</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>account_id</td><td>uuid FK</td><td>null for guest</td></tr><tr><td>guest_token</td><td>varchar</td><td>UK; merged on login</td></tr><tr><td>cart_type</td><td>enum(store, lab) NN</td><td></td></tr><tr><td>coupon_id</td><td>uuid FK</td><td></td></tr></tbody></table></div>
+<p>Constraint: UK (account_id, cart_type) — <strong>one cart per account per type</strong>.</p>
+<p><strong>CartItem</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>cart_id</td><td>uuid FK NN</td><td></td></tr><tr><td>variant_id</td><td>uuid FK</td><td>store carts</td></tr><tr><td>lab_offer_id</td><td>uuid FK</td><td>lab carts (Phase 2)</td></tr><tr><td>patient_ids</td><td>uuid[]</td><td>lab carts only</td></tr><tr><td>qty</td><td>int NN 1..max_per_order</td><td>in packs of the variant</td></tr></tbody></table></div>
+<p>Check: exactly one of variant_id / lab_offer_id; UK (cart_id, variant_id).</p>
+<p><strong>Coupon</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>code</td><td>varchar UK NN</td><td>e.g. <code>HCWEB10</code></td></tr><tr><td>kind</td><td>enum(percent, flat)</td><td></td></tr><tr><td>value</td><td>numeric</td><td>10</td></tr><tr><td>max_discount</td><td>numeric(12,2)</td><td>200</td></tr><tr><td>min_subtotal</td><td>numeric(12,2)</td><td></td></tr><tr><td>first_order_only</td><td>bool</td><td>true for HCWEB10</td></tr><tr><td>channel</td><td>enum(web, app, all)</td><td>web</td></tr><tr><td>cart_type</td><td>enum(store, lab, all)</td><td></td></tr><tr><td>starts_at, ends_at</td><td>timestamptz</td><td></td></tr><tr><td>usage_limit_per_account</td><td>int</td><td>1</td></tr></tbody></table></div>
+<p><strong>CouponRedemption</strong>: id PK, coupon_id FK, account_id FK, order_id FK UK. IX (coupon_id, account_id).</p>
+<h3 id="erd-28">2.4 Orders</h3>
+<p><strong>Order</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>order_no</td><td>varchar UK</td><td>human readable <code>HC-2026-000123</code></td></tr><tr><td>account_id</td><td>uuid FK NN</td><td>IX (account_id, created_at desc)</td></tr><tr><td>patient_id</td><td>uuid FK NN</td><td>who the medicine is for</td></tr><tr><td>address_id</td><td>uuid FK NN</td><td>plus <code>address_snapshot jsonb</code></td></tr><tr><td>order_type</td><td>enum(store, lab)</td><td></td></tr><tr><td>status</td><td>enum(placed, awaiting_rx_verification, rx_rejected, confirmed, packed, shipped, out_for_delivery, delivered, cancelled, returned)</td><td>IX</td></tr><tr><td>subtotal, discount, coupon_discount, delivery_fee, total</td><td>numeric(12,2)</td><td>snapshot</td></tr><tr><td>coupon_id</td><td>uuid FK</td><td></td></tr><tr><td>has_rx_items</td><td>bool</td><td></td></tr><tr><td>channel</td><td>enum(web, app)</td><td></td></tr><tr><td>idempotency_key</td><td>varchar UK</td><td>prevents duplicate orders on retry</td></tr></tbody></table></div>
+<p>Rule: status cannot move to <code>packed</code> while any linked prescription is not <code>approved</code> and <code>has_rx_items</code> is true.</p>
+<p><strong>OrderItem</strong> — price snapshot.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>order_id</td><td>uuid FK NN</td><td>IX</td></tr><tr><td>variant_id</td><td>uuid FK</td><td></td></tr><tr><td>product_name, pack_label</td><td>varchar NN</td><td>snapshot</td></tr><tr><td>qty</td><td>int NN</td><td></td></tr><tr><td>unit_price, mrp</td><td>numeric(12,2) NN</td><td><strong>snapshot at order time</strong></td></tr><tr><td>line_total</td><td>numeric(12,2) NN</td><td></td></tr><tr><td>rx_required</td><td>bool NN</td><td>snapshot</td></tr><tr><td>rx_status</td><td>enum(n/a, pending, approved, rejected)</td><td>per-line pharmacist decision</td></tr></tbody></table></div>
+<p><strong>OrderPrescription</strong>: PK (order_id, prescription_id); links one or more Rx to an order.</p>
+<p><strong>Payment</strong></p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>order_id</td><td>uuid FK NN</td><td>IX; many attempts per order</td></tr><tr><td>method</td><td>enum(cod, card, mobile_wallet, net_banking)</td><td></td></tr><tr><td>status</td><td>enum(initiated, pending, success, failed, refunded)</td><td></td></tr><tr><td>amount</td><td>numeric(12,2)</td><td></td></tr><tr><td>gateway, gateway_ref</td><td>varchar</td><td>UK (gateway, gateway_ref); webhooks idempotent</td></tr><tr><td>raw_response</td><td>jsonb</td><td>no card data stored</td></tr></tbody></table></div>
+<p><strong>Shipment</strong> / <strong>TrackingEvent</strong></p>
+<div class="tw"><table><thead><tr><th>Table</th><th>Columns</th></tr></thead><tbody><tr><td>Shipment</td><td>id PK, order_id FK IX, courier, courier_ref, status, eta_at</td></tr><tr><td>TrackingEvent</td><td>id PK, shipment_id FK IX, status, note, occurred_at; IX (shipment_id, occurred_at)</td></tr></tbody></table></div>
+<h3 id="erd-29">2.5 Prescriptions</h3>
+<p><strong>Prescription</strong> — belongs to a patient.</p>
+<div class="tw"><table><thead><tr><th>Column</th><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>id</td><td>uuid PK</td><td></td></tr><tr><td>patient_id</td><td>uuid FK NN</td><td>IX; account derived via patient</td></tr><tr><td>uploaded_by_account_id</td><td>uuid FK NN</td><td></td></tr><tr><td>source</td><td>enum(upload, doctor_consultation)</td><td></td></tr><tr><td>consultation_id</td><td>uuid FK</td><td>Phase 2</td></tr><tr><td>files</td><td>jsonb</td><td>private storage keys; JPG/PNG/PDF, ≤ 5 × 10 MB</td></tr><tr><td>status</td><td>enum(pending, approved, rejected)</td><td>IX</td></tr><tr><td>reviewed_by</td><td>uuid FK→StaffUser</td><td>pharmacist</td></tr><tr><td>reject_reason</td><td>text</td><td></td></tr><tr><td>issued_on, valid_until</td><td>date</td><td></td></tr></tbody></table></div>
+<p><strong>PrescriptionItem</strong>: id PK, prescription_id FK IX, product_id FK (nullable, mapped by pharmacist), generic_id FK, medicine_text, dosage, duration_days, qty.</p>
+<h3 id="erd-30">2.6 Engagement and content</h3>
+<div class="tw"><table><thead><tr><th>Entity</th><th>Columns</th><th>Constraints</th></tr></thead><tbody><tr><td>Review</td><td>id PK, product_id FK, account_id FK, order_item_id FK NN, rating smallint 1..5, title, body, status(pending, published, hidden)</td><td>UK (account_id, product_id); order_item must belong to account and be <code>delivered</code> (verified buyer)</td></tr><tr><td>ReviewImage</td><td>id PK, review_id FK, url, sort</td><td>≤ 5 per review</td></tr><tr><td>Wishlist</td><td>account_id FK, product_id FK, created_at</td><td>PK (account_id, product_id)</td></tr><tr><td>StockNotification</td><td>id PK, account_id FK, variant_id FK, status(waiting, sent, cancelled), notified_at</td><td>UK (account_id, variant_id) where waiting</td></tr><tr><td>Notification</td><td>id PK, account_id FK, type(order, rx, stock, offer, lab, consultation), title, body, link, read_at</td><td>IX (account_id, read_at)</td></tr><tr><td>Banner</td><td>id PK, placement(home, store, category, offers), category_id FK, image_url, alt, link, starts_at, ends_at, sort</td><td>no partner/provider banner may be pinned as featured</td></tr><tr><td>CategoryHomeSection</td><td>id PK, category_id FK, kind(banners, shelf, brands, tiles, chips, grid, about, faq), title, config jsonb, sort</td><td>IX (category_id, sort); mirrors the section order of the reference category-home JSON mocks (see developer-guide §3.4)</td></tr><tr><td>StaffUser</td><td>id PK, email UK, role(pharmacist, ops, content, admin)</td><td>back office only</td></tr></tbody></table></div>
+<h3 id="erd-31">2.7 Phase 2: Lab</h3>
+<div class="tw"><table><thead><tr><th>Entity</th><th>Columns</th><th>Constraints / notes</th></tr></thead><tbody><tr><td>LabPartner</td><td>id PK, name, slug UK, accreditation, home_collection bool, is_active</td><td><strong>no <code>featured</code> or <code>rank</code> column by design</strong> (provider-neutral)</td></tr><tr><td>LabTest</td><td>id PK, slug UK, name, sample_type, fasting_required bool, preparation, turnaround_hours, concern_category_id FK→Category</td><td></td></tr><tr><td>LabPackage</td><td>id PK, slug UK, name, description</td><td></td></tr><tr><td>LabPackageTest</td><td>package_id FK, test_id FK</td><td>PK (package_id, test_id)</td></tr><tr><td>LabTestOffer</td><td>id PK, partner_id FK, test_id FK null, package_id FK null, mrp, price, is_active</td><td>exactly one of test_id/package_id; UK (partner_id, test_id, package_id); listing sort = price asc, partner name asc</td></tr><tr><td>LabBooking</td><td>id PK, account_id FK, order_id FK, address_id FK, collection_type(home, walk_in), slot_at, status(booked, sample_collected, processing, report_ready, cancelled)</td><td></td></tr><tr><td>LabBookingPatient</td><td>id PK, booking_id FK, patient_id FK NN, offer_id FK, price snapshot, report_file, report_ready_at</td><td>each test line belongs to a patient</td></tr></tbody></table></div>
+<h3 id="erd-32">2.8 Phase 2: Doctor</h3>
+<div class="tw"><table><thead><tr><th>Entity</th><th>Columns</th><th>Constraints / notes</th></tr></thead><tbody><tr><td>Specialty</td><td>id PK, slug UK, name</td><td></td></tr><tr><td>Doctor</td><td>id PK, full_name, specialty_id FK, qualifications, bmdc_reg_no UK, fee numeric, modes(video, home_call)[], is_active</td><td>no paid placement column</td></tr><tr><td>Slot</td><td>id PK, doctor_id FK, starts_at, ends_at, mode, status(open, held, booked)</td><td>UK (doctor_id, starts_at)</td></tr><tr><td>Consultation</td><td>id PK, slot_id FK UK, patient_id FK NN, account_id FK, mode, status(requested, confirmed, completed, cancelled), fee snapshot, payment_id FK</td><td>UK on slot_id prevents double booking</td></tr></tbody></table></div>
+<h2 id="erd-33">3. Key constraints summary</h2>
+<div class="tw"><table><thead><tr><th>#</th><th>Constraint</th></tr></thead><tbody><tr><td>C1</td><td>One cart per account per type: UK Cart(account_id, cart_type).</td></tr><tr><td>C2</td><td>OrderItem stores price, MRP, name, pack and rx flag as a snapshot; never joined back for display totals.</td></tr><tr><td>C3</td><td>Rx gating: an order with <code>has_rx_items</code> must have ≥ 1 OrderPrescription before payment confirmation of non-COD, and cannot reach <code>packed</code> until all Rx lines are <code>approved</code>.</td></tr><tr><td>C4</td><td>Prescriptions, lab booking lines and consultations reference <code>patient_id</code>; access checks go patient → account.</td></tr><tr><td>C5</td><td>Exactly one <code>self</code> patient per account.</td></tr><tr><td>C6</td><td>Review requires a delivered OrderItem of the same account and product (verified buyer).</td></tr><tr><td>C7</td><td>Coupon HCWEB10: first_order_only + channel=web + percent 10 + max_discount 200; enforced server-side via CouponRedemption and Account.first_web_order_at.</td></tr><tr><td>C8</td><td>Inventory.available = on_hand − reserved; reserve on order placed, release on cancel.</td></tr><tr><td>C9</td><td>Provider neutrality is structural: LabPartner, Doctor and Banner carry no featured/rank fields for partners; listing sorts are deterministic.</td></tr><tr><td>C10</td><td>Idempotency: Order.idempotency_key UK; Payment UK(gateway, gateway_ref).</td></tr></tbody></table></div>
+<p><strong>Entity count: 42</strong> (Phase 1: 31 incl. CouponRedemption, TrackingEvent, StaffUser; Phase 2: 11). The diagram shows key columns for core entities only; the tables above are authoritative.</p></section></main></div>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>if(window.mermaid){mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{primaryColor:'#E8F3ED',primaryBorderColor:'#2E7D55',lineColor:'#2E7D55',fontFamily:'Inter,system-ui,sans-serif'}});}
+else{document.querySelectorAll('.mermaid-wrap').forEach(function(w){w.innerHTML='<p>Diagram needs internet (Mermaid CDN). The entity tables below are the full offline version.</p>';});}</script>
+</body></html>

@@ -1,0 +1,2289 @@
+{
+ "key": "beauty",
+ "title": "Beauty",
+ "banner": {
+  "headline": "Glow season: beauty deals up to 50% off",
+  "sub": "Skincare, haircare, makeup and fragrance from authentic brands, picked for you.",
+  "tone": "rose"
+ },
+ "catTiles": [
+  {
+   "name": "Skincare",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwNDE2LzcwNDE2LTgtcnd2MmUwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Haircare",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUxNzg3LzUxNzg3LWtpcmtsYW5kLW1pbm94aWRpbC0xLTEtbTd3ejVlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Personal Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMzg2LzgxMzg2LVdoYXRzQXBwLUltYWdlLTIwMjUtMDctMDktYXQtMTItOXUyNWNpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Men's Grooming",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI0OTQ5LzI0OTQ5LUpTUVF6Vmh6clFIanJsRkgzRzhkdkttdUVMS3Q2WGgxN0U1UEh6b24tbXoydzRuLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Fragrance & Perfume",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ4NzUxLzQ4NzUxLTMzME1MLWdjdjNlYi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Makeup",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxNzAwLzgxNzAwLTE3MzU1MzQ4ODE5NDItbDMzejNvLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Organic Beauty",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMDg4LzUzMDg4LVdoYXRzQXBwLUltYWdlLTIwMjQtMDQtMDEtYXQtMTEteWh0NXFkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Feminine Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3NzE1Lzc3NzE1LUJ1eS1GcmVlZG9tLVNhbml0YXJ5LU5hcGtpbi1IZWF2eS1GbG93LTE2LXBhZHMtR2V0LUNvdHRvbi04cGFkcy1GcmVlLW1xZ252My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Shop under 99",
+   "sub": "Small Price Big Value!",
+   "tint": true,
+   "products": [
+    {
+     "id": "88797",
+     "name": "Parachute SkinPure Skin Lotion Deep Moisture 100ml",
+     "pack": "100 ml",
+     "price": 99,
+     "mrp": 170,
+     "disc": 42,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODc5N1wvODg3OTctMS0yMDI1LTEyLTE3VDEzNDIyNy03YXNnOGwuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "83752",
+     "name": "Dettol Mini Soap Skincare 25g",
+     "pack": "25g Bar",
+     "price": 15,
+     "mrp": 15,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Mzc1MlwvODM3NTItODM3NTIteDRqdDI0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Reckitt Benckiser Bangladesh",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 5
+    },
+    {
+     "id": "53638",
+     "name": "Pond's Face Wash Daily 50g",
+     "pack": "50gm tube",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTNcLzUzNjM4LVBPTkQtUy1EYWlseS1GYWNlLVdhc2gtV2l0aC1NZW50aG9sLVBlcHBlcm1pbnQtNTBnbS01MGdtLThuZncucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pond's",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 9
+    },
+    {
+     "id": "91347",
+     "name": "Golecha Mehendi (1 Cone)",
+     "pack": "1 Cone",
+     "price": 35,
+     "mrp": 45,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTM0N1wvOTEzNDctR29sZWNoYS1NZWhlZGktQ29uZS1hMWg0Mm0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Golecha",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 9
+    },
+    {
+     "id": "34638",
+     "name": "Beauty Glazed Nose Pore Cleansing Strips",
+     "pack": "1's Pcs",
+     "price": 30,
+     "mrp": 50,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDYzOFwvMzQ2MzgtMS1oN3Q0bHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beauty Glazed",
+     "rx": false,
+     "rating": 4.76,
+     "reviews": 139
+    },
+    {
+     "id": "90642",
+     "name": "Buy 1 Fresh Anonna Sanitary Napkin Heavy Flow Wings Panty System 8 Pcs Pack & Get 2 Fresh Anonna Sanitary Napkin Heavy Flow Wings 4 Pcs Free",
+     "pack": "1's Pack",
+     "price": 99,
+     "mrp": 110,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDY0MlwvOTA2NDItQXJvZ2dhLUltYWdlLTEzLW81Yzk2Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Anonna Sanitary Napkin",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "78283",
+     "name": "Perfect Care Ice Blast Prickly Heat Powder 100g",
+     "pack": "Bottle",
+     "price": 60,
+     "mrp": 70,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODI4M1wvNzgyODMtV2ViLUJhbm5lcl9JY2UtQmxhc3QtUHJpY2tseS1IZWF0LVBvd2Rlcl9Bcm9nZ2FfMTEtNnh3NnViLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Perfect Care",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 19
+    },
+    {
+     "id": "46953",
+     "name": "Godrej Expert Easy 5 Minute Hair Colour Natural Black (Mini Pack)",
+     "pack": "1's Pack",
+     "price": 27,
+     "mrp": 30,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80Njk1M1wvNDY5NTMtNDY5NTMtY29weS11OWlrZWwud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Godrej",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 20
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "BOGO & Beyond",
+   "tint": true,
+   "products": [
+    {
+     "id": "71091",
+     "name": "Axis-Y the Mini Glow Set",
+     "pack": "1 Set Pack",
+     "price": 619.3,
+     "mrp": 950,
+     "disc": 35,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTA5MVwvNzEwOTEtYXhpcy15LW1pbmktZ2xvdy1zZXQzLWF1czl6Ny53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Axis-Y",
+     "rx": false,
+     "rating": 4,
+     "reviews": 4
+    },
+    {
+     "id": "85208",
+     "name": "Buy 1 The Dermalix Rose Shower 250ml Gel 1 The Dermalix Lavender Refreshing Shower 250ml Free",
+     "pack": "1's Pack",
+     "price": 350,
+     "mrp": 700,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTIwOFwvODUyMDgtODUyMDgtZ3pzbHh4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "The Dermalix",
+     "rx": false,
+     "rating": 4.33,
+     "reviews": 3
+    },
+    {
+     "id": "86828",
+     "name": "Buy 1 Nature Beauty Milk Body Lotion 200ml & Get 1 Nature Beauty Glowing Body Lotion 200ml Free",
+     "pack": "1's Pack",
+     "price": 350,
+     "mrp": 700,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjgyOFwvODY4MjgtTkItQ29tYm8tQjFHMS1Mb3Rpb24tMi0xNi1PY3QtMjAyNS1Cb3RoLXRpdHpici5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nature Beauty",
+     "rx": false,
+     "rating": 4.92,
+     "reviews": 13
+    },
+    {
+     "id": "84499",
+     "name": "Buy 2 Himalaya Total Fresh Toothpaste 80g Get 1 Free",
+     "pack": "1's Pack",
+     "price": 198,
+     "mrp": 255,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDQ5OVwvODQ0OTktSGltYWxheWEtVG90YWwtRnJlc2gtSGVyYmFsLVRvb3RocGFzdGUtODBnbS1CMkcxLUZSRUUtMDEtd2poMWo4LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 12
+    },
+    {
+     "id": "90642",
+     "name": "Buy 1 Fresh Anonna Sanitary Napkin Heavy Flow Wings Panty System 8 Pcs Pack & Get 2 Fresh Anonna Sanitary Napkin Heavy Flow Wings 4 Pcs Free",
+     "pack": "1's Pack",
+     "price": 99,
+     "mrp": 110,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDY0MlwvOTA2NDItQXJvZ2dhLUltYWdlLTEzLW81Yzk2Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Anonna Sanitary Napkin",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "78022",
+     "name": "Buy 1 Natura Grow Shampoo + Conditioner Hair Fall Control & Hair Beauty 330ml & Get 1 Natura Grow Hair Oil 100ml Free",
+     "pack": "1's Pack",
+     "price": 375,
+     "mrp": 400,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODAyMlwvNzgwMjItNzgwMjItdTV1eDc1LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Natura Care",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 28
+    },
+    {
+     "id": "85118",
+     "name": "Organikaon Bright Skin Combo (Kumkumadi Oil + Saffron Goat Milk Soap)",
+     "pack": "1's Pack",
+     "price": 1040,
+     "mrp": 1470,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTExOFwvODUxMTgtT3JnYW5pa2Fvbi1CcmlnaHQtU2tpbi1Db21iby1qYTJ3cW0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Organikaon",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "95546",
+     "name": "Buy 1 Cosprof Pink Rose Body Wash 200ml & Get 1 Free",
+     "pack": "200ml",
+     "price": 300,
+     "mrp": 700,
+     "disc": 57,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTU0NlwvOTU1NDYtVHVzaGFyLTQtczI2M3V1LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Cosprof",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Keep It Luxe",
+   "tint": true,
+   "products": [
+    {
+     "id": "42289",
+     "name": "Tresemme Shampoo Botanique Nourish and Replenish 580ml",
+     "pack": "580ml bot",
+     "price": 850,
+     "mrp": 850,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MjI4OVwvNDIyODktMS0xOC02YWE4NmwuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Tresemme",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "43351",
+     "name": "YC Whitening Face Wash Lemon Extract 100ml",
+     "pack": "100ml tube",
+     "price": 452,
+     "mrp": 475,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzM1MVwvNDMzNTEtWUMtTEVNT04tV0hJVEVOSU5HLUZBQ0UtV0FTSC0xMDAtTUwtZTFjMnNmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "YC",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "75765",
+     "name": "Pond's Hydra Miracle Super Light Gel with Cera-Hyamino 25ml (Imported)",
+     "pack": "Jar",
+     "price": 175,
+     "mrp": 230,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTc2NVwvNzU3NjUtMy1rMjNlOWgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pond's",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 67
+    },
+    {
+     "id": "51153",
+     "name": "Vaseline Intensive Care Cocoa Radiant Body Gel Oil 200ml",
+     "pack": "200ml Bottle",
+     "price": 800,
+     "mrp": 1350,
+     "disc": 41,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUxMTUzXC81MTE1My0xNzI0Mzg2Mjk1Mzc2LTM1MDM4Ny0xY2ViZWEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Vaseline",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 30
+    },
+    {
+     "id": "72496",
+     "name": "Wishcare AHA BHA Body Lotion 200ml",
+     "pack": "200ml",
+     "price": 1080,
+     "mrp": 1275,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQ5NlwvNzI0OTYtMV8yMDI2MTExM18xNjA2MTRfMDAwMC1rMWp5dGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "WishCare",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "96646",
+     "name": "The Celeste Glycolic Acid 7% Toner 110ml",
+     "pack": "100ml",
+     "price": 575,
+     "mrp": 699,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjY0NlwvOTY2NDYtSW1hZ2UtZGdwY3JhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "The Celeste",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "65239",
+     "name": "Bella Vita Luxury Perfume Gift Set For Men (20ml X 4)",
+     "pack": "1's Pack",
+     "price": 1143,
+     "mrp": 1270,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTIzOVwvNjUyMzktR2lmdC1TZXRfTHV4dXJ5LVBlcmZ1bWUtRm9yLU1lbi02Y25keWkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "BELLAVITA",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 4
+    },
+    {
+     "id": "53799",
+     "name": "Comely Non Sticky Glycerin 100gm",
+     "pack": "100gm tube",
+     "price": 140,
+     "mrp": 150,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUzNzk5XC81Mzc5OS0xMDBnbS1wbm1ybDcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Comely",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 16
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Skincare",
+   "tint": false,
+   "products": [
+    {
+     "id": "42232",
+     "name": "Rajkonna All Purpose Toner",
+     "pack": "120ml bot",
+     "price": 198,
+     "mrp": 240,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDJcLzQyMjMyLVJhamtvbm5hLUFsbC1QdXJwb3NlLVRvbmVyLTEyMG1sLXJpa3YuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Rajkonna",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 10
+    },
+    {
+     "id": "75765",
+     "name": "Pond's Hydra Miracle Super Light Gel with Cera-Hyamino 25ml (Imported)",
+     "pack": "Jar",
+     "price": 175,
+     "mrp": 230,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTc2NVwvNzU3NjUtMy1rMjNlOWgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pond's",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 67
+    },
+    {
+     "id": "53545",
+     "name": "Siodil Sebi Cleanser 100ml",
+     "pack": "100ml Bottle",
+     "price": 1207,
+     "mrp": 1290,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzU0NVwvNTM1NDUtU2lvZGlsLVNlYmktQ2xlYW5zZXItMTAwbWwtNXAwaWdrLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Siodil",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "74691",
+     "name": "Skin 1004 Madagascar Centella Tone Brightening Capsule Ampoule 30ml",
+     "pack": "30ml",
+     "price": 899,
+     "mrp": 1250,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDY5MVwvNzQ2OTEtSU1HLTEzMDItal83NzczMDUtM21zbjJ2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin 1004",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 52
+    },
+    {
+     "id": "90281",
+     "name": "Healncure NG Glow Cream 20g – Anti-Melasma Cream with Kojic Acid, Arbutin & Niacinamide",
+     "pack": "20g Tube",
+     "price": 495,
+     "mrp": 650,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDI4MVwvOTAyODEtSGVhbG5jdXJlLU5HLUdsb3ctQ3JlYW0tMjBnLUFudGktTWVsYXNtYS1DcmVhbS13aXRoLUtvamljLUFjaWQtQXJidXRpbi1OaWFjaW5hbWlkZS15cWc2N2wud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Healncure Products Pvt.Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "54662",
+     "name": "Boro Plus Aloe Vera Milk Cream Body Lotion 300ml",
+     "pack": "300ml Bottle",
+     "price": 364.65,
+     "mrp": 390,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDY2MlwvNTQ2NjItQm9yby1QbHVzLUFsb2UtVmVyYS1NaWxrLUNyZWFtLUJvZHktTG90aW9uLTMwMG1sLTItanFscHNyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Emami",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "52588",
+     "name": "Cerave Moisturising Cream for Normal to Dry Skin 56ml",
+     "pack": "56ml",
+     "price": 1295,
+     "mrp": 1760,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUyNTg4XC81MjU4OC1HVUVTVF9hOWI2MGViYi1hNWUxLTRkZGEtYmY4MS0zOGU5ZmM0NDlkMDEtZ3pzeXltLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Cerave",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 54
+    },
+    {
+     "id": "74058",
+     "name": "WishCare Sunscreen Body Lotion SPF 50 PA+++ with Niacinamide, Ceramide Carrot Seed and Raspberry 200ml",
+     "pack": "200ml",
+     "price": 913,
+     "mrp": 1275,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA1OFwvNzQwNTgtMzA3MjcteGVpZjM1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "WishCare",
+     "rx": false,
+     "rating": 4.68,
+     "reviews": 25
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Haircare",
+   "tint": false,
+   "products": [
+    {
+     "id": "82327",
+     "name": "Signature Hair Care Shampoo 200ml",
+     "pack": "Bottle",
+     "price": 225,
+     "mrp": 250,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjMyN1wvODIzMjctV2hhdHNBcHAtSW1hZ2UtMjAyNS0wOC0wNy1hdC0xNC1qazAzOTQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Signature",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 32
+    },
+    {
+     "id": "47132",
+     "name": "Parachute Advansed Secrets Onion Hair Oil 200ml",
+     "pack": "200ml bottle",
+     "price": 180,
+     "mrp": 240,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzEzMlwvNDcxMzItUGFyYWNodXRlLUFkdmFuc2VkLVNlY3JldHMtT25pb24tSGFpbC1PaWwtMjAwLW1sLWtwNTNpeS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 71
+    },
+    {
+     "id": "60149",
+     "name": "Tresemme Shampoo Hair Fall Defense 580ml",
+     "pack": "580ml Bottle",
+     "price": 850,
+     "mrp": 850,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzYwMTQ5XC82MDE0OS0xLWIzbmk1aS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Tresemme",
+     "rx": false,
+     "rating": 4.62,
+     "reviews": 13
+    },
+    {
+     "id": "60035",
+     "name": "Dove Conditioner Intense Repair 170ml",
+     "pack": "170ml Bottle",
+     "price": 218,
+     "mrp": 300,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MDAzNVwvNjAwMzUtMS1vMXZ2enQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dove",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 54
+    },
+    {
+     "id": "66613",
+     "name": "Kota Double Care Keratin Treatment Hair Mask 250ml",
+     "pack": "250ml",
+     "price": 949,
+     "mrp": 1850,
+     "disc": 49,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjYxM1wvNjY2MTMta290YS1kb3VibGUtY2FyZS1rZXJhdGluLXRyZWF0bWVudC1oYWlyLW1hc2s0LW53YXFhMi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kota Cosmetics",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 22
+    },
+    {
+     "id": "96559",
+     "name": "Nature Republic Black Bean Anti Hair Loss Shampoo - 300ml",
+     "pack": "300ml",
+     "price": 995,
+     "mrp": 2800,
+     "disc": 64,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjU1OVwvOTY1NTktOTY1NTktY29weS0xdG8xbHkud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nature Republic",
+     "rx": false
+    },
+    {
+     "id": "13103",
+     "name": "Nizoral Shampoo 75ml",
+     "strength": "2%",
+     "pack": "75ml bot",
+     "price": 342,
+     "mrp": 380,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMzEwM1wvMTMxMDMtbml6b3JhbC1pdnh5ejcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nizoral",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "63595",
+     "name": "Streax Hair Serum Vitalized With Walnut Oil 115ml",
+     "pack": "115ml Bottle",
+     "price": 450,
+     "mrp": 500,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MzU5NVwvNjM1OTUtU3RyZWF4LUhhaXItU2VydW0tVml0YWxpemVkLVdpdGgtV2FsbnV0LU9pbC0xMTVtbC1jb3B5LTc4aTF2MS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Streax",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 41
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Personal Care",
+   "tint": false,
+   "products": [
+    {
+     "id": "32899",
+     "name": "Dettol Soap Cool 120gm Bathing Bar, Soap with Crispy Menthol",
+     "pack": "120gm Bar",
+     "price": 79,
+     "mrp": 95,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjg5OVwvMzI4OTktMi0zLTlwbzZwcy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Reckitt Benckiser Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "93396",
+     "name": "Closeup White & Pepsodent Salt Toothpaste Combo Pack (100g+140g)",
+     "pack": "1's Pack",
+     "price": 450,
+     "mrp": 460,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzM5NlwvOTMzOTYtMS02LThncnVneC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Closeup",
+     "rx": false
+    },
+    {
+     "id": "60086",
+     "name": "Lux Body Wash Black Orchid & Juniper Scent 245ml",
+     "pack": "245ml",
+     "price": 200,
+     "mrp": 200,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MDA4NlwvNjAwODYtVGFpc2lyLTgwMDgwMHB4LXRpa3c4ZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Lux",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 126
+    },
+    {
+     "id": "88797",
+     "name": "Parachute SkinPure Skin Lotion Deep Moisture 100ml",
+     "pack": "100 ml",
+     "price": 99,
+     "mrp": 170,
+     "disc": 42,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODc5N1wvODg3OTctMS0yMDI1LTEyLTE3VDEzNDIyNy03YXNnOGwuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "68240",
+     "name": "Diva's Secret V Wash 100ml",
+     "pack": "100ml Bottle",
+     "price": 165,
+     "mrp": 225,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODI0MFwvNjgyNDAtdndhc2hiaWdfOTYweF9jcm9wX2NlbnRlci01Znl2NjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Diva's Secret",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 20
+    },
+    {
+     "id": "71151",
+     "name": "Skin'O 100% Organic Olive Oil 100ml",
+     "pack": "100ml",
+     "price": 161,
+     "mrp": 220,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTE1MVwvNzExNTEtb2xpdmUtb2lsLXBobGlwZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 90
+    },
+    {
+     "id": "48751",
+     "name": "NIVEA MEN Roll On Fresh Active 50ml",
+     "pack": "50ml Bottle",
+     "price": 238,
+     "mrp": 240,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80ODc1MVwvNDg3NTEtMzMwTUwtZ2N2M2ViLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nivea",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 53
+    },
+    {
+     "id": "67194",
+     "name": "White Plus Whitening Freshfast Mouthwash 250ml",
+     "pack": "250ml",
+     "price": 157.85,
+     "mrp": 175,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzE5NFwvNjcxOTQtVW50aXRsZWQtZGVzaWduLTQtYWwxNjhrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 26
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Gloss & Glow",
+   "tint": true,
+   "products": [
+    {
+     "id": "80865",
+     "name": "Pink Flash Conceal Pores Primer",
+     "pack": "1's Pack",
+     "price": 399,
+     "mrp": 550,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDg2NVwvODA4NjUtODA4NjUtbnV6bmJpLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pinkflash",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "55884",
+     "name": "Pond's Bright Miracle Ivory Light Foundation BB+ Cream with 3% Niacinamide SPF 30 PA++ 18g",
+     "pack": "18g Tube",
+     "price": 299,
+     "mrp": 475,
+     "disc": 37,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NTg4NFwvNTU4ODQtUG9uZC1zLUJCLUNyZWFtLUluc3RhbnQtU3BvdC1Db3ZlcmFnZS1MaWdodC1NYWtlLXVwLUdsb3ctSXZvcnktU1BGLTMwLVBBLWk2cjdscy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pond's",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 54
+    },
+    {
+     "id": "52998",
+     "name": "Sasi BB Perfect Powder 50gm",
+     "pack": "50gm Bottle",
+     "price": 370,
+     "mrp": 480,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTJcLzUyOTk4LTZiNjM5YjU0Y2JlMjM4MTcwNzJlOTkwYzE2Y2Q1NDgzLWpqeTF4Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sasi",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 6
+    },
+    {
+     "id": "55886",
+     "name": "W7 Liquid Eyeliner Pot",
+     "pack": "8g Bottle",
+     "price": 290,
+     "mrp": 425,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NTg4NlwvNTU4ODYtdzctTGlxdWlkLUV5ZWxpbmVyLVBvdC04MDAtemNkOHFnLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "W7",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 24
+    },
+    {
+     "id": "56628",
+     "name": "Technic Mega Lash Mega Volumising Mascara - Black",
+     "pack": "14ml Bottle",
+     "price": 345,
+     "mrp": 481,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTZcLzU2NjI4LTI2NTEybWVnYWxhc2hibGFjay1XQ18xMDI0eDEwMjQtMngtejJ0dnp5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Technic",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 6
+    },
+    {
+     "id": "55931",
+     "name": "Technic Matte Mega Glow 4 Palette Highlighter",
+     "pack": "10g Palette",
+     "price": 530,
+     "mrp": 550,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1OTMxLVRlY2huaWMtTWF0dGUtTWVnYS1HbG93LTQtUGFsZXR0ZS1IaWdobGlnaHRlci0xMGctc3dwby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Technic",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "76435",
+     "name": "Swiss Beauty Power Stage The Mystic Glam Eyeshadow Palette with 20 Colors",
+     "pack": "Palette",
+     "price": 990,
+     "mrp": 1670,
+     "disc": 41,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjQzNVwvNzY0MzUtNy0yaWcydTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Swiss Beauty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "64220",
+     "name": "W7 The Matte Fixer Setting Spray",
+     "pack": "60ml Bottle",
+     "price": 590,
+     "mrp": 796,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDIyMFwvNjQyMjAtVGhlTWF0dGVGaXhlcjFXZWItc29tMzI4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "W7",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 10
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Pond's",
+     "tagline": "Authentic beauty brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1NzY1Lzc1NzY1LTMtazIzZTloLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwMzk1LzkwMzk1LVBvbmRzLUh5ZHJhLU1pcmFjbGUtU3VwZXItTGlnaHQtR2VsLXdpdGgtQ2VyYS1IeWFtaW5vLTEwMG1sLTNqc2duYi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzNTI0LzUzNTI0LVBPTkRTSFlEUkFNSVJBQ0xFU1VQRVJMSUdIVEdFTDUwTUxfMTIwMHgxMjAwLTEtN3VhbWU4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Cosprof",
+     "tagline": "Authentic beauty brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5NzY0Lzg5NzY0LUNPU1BST0YtT3JnYW5pYy1Kb2pvYmEtT2lsLTEwMG1sLTEwMC1QdXJlLU5hdHVyYWwtSGFpci1Ta2luLUNhcmUtT2lsLTF4aXJ6ci53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5NzY3Lzg5NzY3LUNPU1BST0YtQW50aS1BY25lLVNlcnVtLTMwbWwtTmlhY2luYW1pZGUtNS1TYWxpY3lsaWMtQWNpZC0xLWZvci1BY25lLVByb25lLU9pbHktU2tpbi1wZHcxamsud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5NzcwLzg5NzcwLVdoYXRzQXBwLUltYWdlLTIwMjYtMTEtMjMtYXQtMTAtOXpnb3VyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Skin1004",
+     "tagline": "Authentic beauty brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0NjkxLzc0NjkxLUlNRy0xMzAyLWpfNzc3MzA1LTNtc24ydi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTEyNDAvNTEyNDAtU0tJTjEwMDQtSFlBTFUtQ0lDQS1XQVRFUi1GSVQtU1VOLVNFUlVNLVNQRjUwLVBBLTUwbWwtOS1xczMxaTcud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0NjgxLzc0NjgxLVNLSU4xMDA0LU1hZGFnYXNjYXItQ2VudGVsbGEtUG9yZW1pemluZy1GcmVzaC1BbXBvdWxlLTUwbWwtcGxldDdvLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "The Derma Plus",
+     "tagline": "Authentic beauty brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkzNTg2LzkzNTg2LUtvamljLUFjaWQtQnJpZ2h0ZW5pbmctQm9keS1XYXNoLW1jcnQ1MC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwMzQyLzkwMzQyLUhlYWx0aGNhcmUtMTMtcGI3aHI2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwMzQ0LzkwMzQ0LUhlYWx0aGNhcmUtMTUtZjRqaGt1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "K-Beauty",
+   "sub": "From Seoul to Your Skin Care Shelf!",
+   "tint": true,
+   "products": [
+    {
+     "id": "43352",
+     "name": "COSRX Low pH Good Morning Gel Cleanser 150ml",
+     "pack": "150ml Tube",
+     "price": 1046,
+     "mrp": 1500,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzM1MlwvNDMzNTItNDMzNTItYXE4MTg2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "COSRX",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 43
+    },
+    {
+     "id": "51429",
+     "name": "Beauty of Joseon Sunscreen: Relief Sun: Rice+ Niacinamide SPF50+ PA++++ 50ml",
+     "pack": "50ml Tube",
+     "price": 1550,
+     "mrp": 2280,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTQyOVwvNTE0MjktMy16dGZmZXYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Beauty of Joseon",
+     "rx": false,
+     "rating": 4.97,
+     "reviews": 32
+    },
+    {
+     "id": "63268",
+     "name": "Dabo First Solution Sheet Mask Pack - Snail",
+     "pack": "1's Pack",
+     "price": 99,
+     "mrp": 130,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MzI2OFwvNjMyNjgtRGFiby1GaXJzdC1Tb2x1dGlvbi1TaGVldC1NYXNrLVBhY2stU25haWwtY29weS1paDI2NTYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dabo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "65616",
+     "name": "Anua Niacinamide 10% + TXA 4% Serum 30ml",
+     "pack": "30ml Bottle",
+     "price": 2150,
+     "mrp": 3000,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTYxNlwvNjU2MTYtNjFFcFZTd3Ixc0wtcGl3dnBhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Anua",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 22
+    },
+    {
+     "id": "73196",
+     "name": "Skin1004 Madagascar Centella Tone Brightening Capsule Ampoule 100ml",
+     "pack": "100ml",
+     "price": 1975,
+     "mrp": 2950,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzE5NlwvNzMxOTYtNDFRMUVobkhjMkwtdXhvNGp5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin 1004",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 20
+    },
+    {
+     "id": "80160",
+     "name": "K Secret Seoul 1988 Eye Cream with Retinol Liposome 4% + Fermented Bean 30ml",
+     "pack": "Tube",
+     "price": 1680,
+     "mrp": 2450,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDE2MFwvODAxNjAtODM4NjhfMS0yaTVhMHYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "K-SECRET",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    },
+    {
+     "id": "59730",
+     "name": "The Face Shop Rice Water Bright Foaming Cleanser Nettoyant Moussant 150ml",
+     "pack": "150ml Tube",
+     "price": 995,
+     "mrp": 1400,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81OTczMFwvNTk3MzAtZGYzODU4YzItNzdhNS00NTRiLWFiZjktZGQ3MjRiMGRjOWY3LXE5NnB3cy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Face Shop",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 65
+    },
+    {
+     "id": "73058",
+     "name": "Dr. Althea 345 Relief Cream 50ml",
+     "pack": "50ml",
+     "price": 2100,
+     "mrp": 2900,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzA1OFwvNzMwNTgtNTFBTkR1NE9kcEwtYThnMG9lLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr. Althea",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 24
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "J-Beauty",
+   "sub": "Japanese Beauty, Crafted for Your Skin",
+   "tint": true,
+   "products": [
+    {
+     "id": "94392",
+     "name": "Shokubutsu Naturals Moisturizing Yogurt Soap 100g",
+     "pack": "100g",
+     "price": 78,
+     "mrp": 80,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDM5MlwvOTQzOTItU2hva3VidXRzdS1OYXR1cmFscy1Nb2lzdHVyaXppbmctWW9ndXJ0LVNvYXAtMTAwZ20tMHh4aWhmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Shokubutsu",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "94393",
+     "name": "Shokubutsu Naturals Hydrating Aloe Vera Fresh Jasmine Scent Soap 100g",
+     "pack": "100g",
+     "price": 78,
+     "mrp": 80,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDM5M1wvOTQzOTMtMTUtcHoxdXgzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Shokubutsu",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "64041",
+     "name": "Rohto Skin Aqua Super Moisture Barrier UV Gel Sunscreen SPF 50+ PA ++++ 100g",
+     "pack": "1's Pack",
+     "price": 1450,
+     "mrp": 2100,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDA0MVwvNjQwNDEtV2hhdHNBcHAtSW1hZ2UtMjAyNC0wNS0wMi1hdC0xMC1qeXlyMmMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Rohto",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 5
+    },
+    {
+     "id": "64441",
+     "name": "Nivea UV Super Water Gel SPF 50 PA+++ 140g",
+     "pack": "140g",
+     "price": 1936,
+     "mrp": 2200,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDQ0MVwvNjQ0NDEtdXYtb2ZxOHloLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nivea",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 10
+    },
+    {
+     "id": "57939",
+     "name": "Rohto Melano CC Vitamin C Beauty Serum 20ml",
+     "pack": "20ml Tube",
+     "price": 1210,
+     "mrp": 2500,
+     "disc": 52,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzU3OTM5XC81NzkzOS0yLTZqNzVzaS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rohto",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "57962",
+     "name": "Kose Softymo Speedy Cleansing Oil",
+     "pack": "240ml",
+     "price": 1480,
+     "mrp": 2600,
+     "disc": 43,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Nzk2MlwvNTc5NjIta29zZS1zb2Z0eW1vLXNwZWVkeS1jbGVhbnNpbmctb2lsLXlxMzVrMS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kose",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "57949",
+     "name": "Rohto Hadalabo Shirojyun Premium Whitening Lotion",
+     "pack": "170ml Bottle",
+     "price": 2050,
+     "mrp": 2750,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Nzk0OVwvNTc5NDktNTc5NDktbW10NWhuLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rohto",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "67396",
+     "name": "Shiseido Fino Premium Touch Shampoo 550ml",
+     "pack": "550ml Bottle",
+     "price": 2828,
+     "mrp": 4250,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzM5NlwvNjczOTYtNDVlNzI0NDJmNGUyMTUzODhlZjQ4NTQ4ZjkyOTViN2ZfMTIwMHgxMjAwLXQ0MDgyZS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Shiseido Fino",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top deals",
+   "brands": [
+    {
+     "name": "I Am From",
+     "tagline": "Up to 50% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwMjIwLzcwMjIwLTIyLXg4bno3Yi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3NTE4LzU3NTE4LTU3NTE4LXhpenYzcC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNTAyLzcxNTAyLUktbS1Gcm9tLU11Z3dvcnQtRXNzZW5jZS1jb3B5LTZpd3RrYy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Dove",
+     "tagline": "Up to 43% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYwMDM1LzYwMDM1LTEtbzF2dnp0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNjAwMzQvNjAwMzQtMS02LXNob3RkbS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYyNTExLzYyNTExLURvdmUtU2hhbXBvby1IYWlyZmFsbC1SZXNjdWUtMTcwbWwtdWk5aDdiLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Marico",
+     "tagline": "Up to 40% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ3MTMyLzQ3MTMyLVBhcmFjaHV0ZS1BZHZhbnNlZC1TZWNyZXRzLU9uaW9uLUhhaWwtT2lsLTIwMC1tbC1rcDUzaXkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3NzIwLzY3NzIwLVBhcmFjaHV0ZS1OYXR1cmFsZS1Ob3VyaXNoaW5nLUNhcmUtU2hhbXBvby01LW82anJrbC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3NzIzLzY3NzIzLTEtMTQtMmRkd3FqLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "L'Oreal",
+     "tagline": "Up to 57% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzczMTkxLzczMTkxLUxvcmVhbC1QYXJpcy1FbHZpdmUtSHlhbHVyb24tUHVyZS03MmhyLVB1cmlmeWluZy1TaGFtcG9vLWZvci00MDBtbC1paWd0NmQud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUyMTg4LzUyMTg4LWxvcmVhbC1lbHZpdmUtMTl0aTMzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0MjQ2LzY0MjQ2LW5vdC1oYWlyY3V0LWNyZWFtLTY2MXJmYy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "COSRX",
+     "tagline": "Up to 57% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTE4MTgvNTE4MTgtMDQtMjAyNS0wMy0xNlQxNTM5MzMtaW9lNW9wLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNDU4NTgvNDU4NTgtZm9ybWF0LWF1dG8tYWowMmZnLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTA0NzgvNTA0NzgtQ29zcngtc2FsaWN5bGljLWFjaWQtY2xlYW5zZXItNTBtbC15ZXhudDUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Chemist at Play",
+     "tagline": "Up to 45% off",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0ODQ3Lzg0ODQ3LTUxYlEtaS1xdC1MLXczZTJvNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg3MjU3Lzg3MjU3LTg3MjU3LWRqZnFsMy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0ODQ5Lzg0ODQ5LUNoZW1pc3QtYXQtUGxheS1VbmRlcmFybS1Sb2xsLU9uLVJveWFsLUFxdWEtRnJhZ3JhbmNlLTQwbWwtNS1BSEFzLVZpdGFtaW4tQy1mb3ItQnJpZ2h0LUZyZXNoLVVuZGVyYXJtcy14c3lyZGoud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Men's Grooming",
+   "tint": true,
+   "products": [
+    {
+     "id": "24949",
+     "name": "Muuchstac Ocean Face Wash For Man 100ml",
+     "pack": "100ml bot",
+     "price": 490,
+     "mrp": 950,
+     "disc": 48,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNDk0OVwvMjQ5NDktSlNRUXpWaHpyUUhqcmxGSDNHOGR2S211RUxLdDZYaDE3RTVQSHpvbi1tejJ3NG4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Muuchstac",
+     "rx": false,
+     "rating": 4.81,
+     "reviews": 169
+    },
+    {
+     "id": "45459",
+     "name": "Garnier Men Turbo Bright Anti-Pollution Double Action Black Charcoal Vitamin C Face Wash 100g (Official)",
+     "pack": "100gm tube",
+     "price": 472.18,
+     "mrp": 505,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTQ1OVwvNDU0NTktZ2Fybmlhci1NZW4tRHVvLWZvYW0tdHVyYm8tYnJpZ2h0LWZhMjNtei53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Garnier",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 22
+    },
+    {
+     "id": "53414",
+     "name": "Gillette Original Scented Shaving Foam(Made in UK)",
+     "pack": "200ml Bottle",
+     "price": 688.5,
+     "mrp": 810,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUzNDE0XC81MzQxNC02MTZ5aS1ZRS1jTC1iaG5ob3kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Gillette",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "62371",
+     "name": "Envy Perfume Deodorant Spray Noir for Men",
+     "pack": "120ml Bottle",
+     "price": 500,
+     "mrp": 680,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjJcLzYyMzcxLUVudnktUGVyZnVtZS1EZW9kb3JhbnQtU3ByYXktTm9pci1mb3ItTWVuLTEyMG1sLTd0Z3UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Envy",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "50108",
+     "name": "Kool 2in1 After Shave Gel Cream 50g",
+     "pack": "50g tube",
+     "price": 140,
+     "mrp": 150,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDEwOFwvNTAxMDgtMS0yMDI1LTExLTE2VDEwMTE0NS1uZWN0ODUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 15
+    },
+    {
+     "id": "61800",
+     "name": "Gatsby Anti Dandruff Treatment Hair Cream 65g",
+     "pack": "65g Jar",
+     "price": 272.8,
+     "mrp": 485,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzYxODAwXC82MTgwMC1zLWwxNjAwLTIyLWdwdjR4OC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Gatsby",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 3
+    },
+    {
+     "id": "67725",
+     "name": "HairCode Egypt Herbal Hair Color (Black) (3g X 3)",
+     "pack": "3g sachet",
+     "price": 51,
+     "mrp": 54,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzcyNVwvNjc3MjUtMi0yMDI2LTEwLTE5VDE2MTE0MS1zZjI0ZGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 4
+    },
+    {
+     "id": "44978",
+     "name": "YC Oil Control Face Wash for Men 100ml",
+     "pack": "100ml tube",
+     "price": 499,
+     "mrp": 525,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDk3OFwvNDQ5NzgtWUMtT0lMLUNPTlRST0wtRk9SLU1FTi1GQUNFLVdBU0gtMTAwLU1MLWR2dmZkdS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "YC",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 16
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Feminine Essentials",
+   "tint": true,
+   "products": [
+    {
+     "id": "90645",
+     "name": "Buy 1 Fresh Anonna Sanitary Napkin Regular Flow Wings Panty System 15 Pcs Pack & Get Fresh Anonna Sanitary Napkin Regular Flow Wings 8 Pcs Free",
+     "pack": "1's Pack",
+     "price": 117,
+     "mrp": 130,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDY0NVwvOTA2NDUtcmVndWxhci1wYWNrMTVwYWQ4cGFkLTEtcDVoanhlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Anonna Sanitary Napkin",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 4
+    },
+    {
+     "id": "56292",
+     "name": "Joya Sanitary Napkin Belt 15's Pack",
+     "pack": "15's Pack",
+     "price": 97,
+     "mrp": 110,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NjI5MlwvNTYyOTItSm95YS1TYW5pdGFyeS1OYXBraW4tQmVsdC0xNS1zLVBhY2stY29weS15amoxNXgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Joya",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 94
+    },
+    {
+     "id": "65951",
+     "name": "Freedom Hair Removal Cream 25g",
+     "pack": "25g Tube",
+     "price": 98,
+     "mrp": 100,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk1MVwvNjU5NTEtRnJlZWRvbS1IYWlyLXJlbW92YWwtcDc0dTFkLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Freedom",
+     "rx": false,
+     "rating": 4.4,
+     "reviews": 5
+    },
+    {
+     "id": "39722",
+     "name": "Freedom Antibacterial Intimate Wash 100ml",
+     "pack": "100ml bot",
+     "price": 214,
+     "mrp": 250,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zOTcyMlwvMzk3MjItV2hhdHNBcHAtSW1hZ2UtMjAyNC0wMy0zMC1hdC0xMi14bzJhbHUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Freedom",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 35
+    },
+    {
+     "id": "82271",
+     "name": "Purple Sanitary Napkin Wings Regular Flow 15 Pads with Leak Lock Technology",
+     "pack": "15 Pads",
+     "price": 120,
+     "mrp": 140,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjI3MVwvODIyNzEtQXJvZ2dhLVByb2R1Y3RzLTMtYWNsZ2c5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Purple",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 15
+    },
+    {
+     "id": "28148",
+     "name": "Whisper Maxi Fit Sanitary Pads with Wings L+ 15 Pcs",
+     "pack": "15's Pack",
+     "price": 550,
+     "mrp": 599,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yODE0OFwvMjgxNDgtMy04OWt5cDYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Whisper",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "81069",
+     "name": "Venus Sanitary Napkin 330MM - 8 Pads",
+     "pack": "1's Pack",
+     "price": 144,
+     "mrp": 180,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTA2OVwvODEwNjktVmVudXMtMzMwTU0tOC1QYWRzLTV5ZGp3eC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Venus Napkin",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "85279",
+     "name": "Viva Cup Silicone Reusable Menstrual Cup- Sustainable Feminine Hygiene for Heavy Flow (Size:-S)",
+     "pack": "1's Pack",
+     "price": 500,
+     "mrp": 575,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTI3OVwvODUyNzktVml2YS1DdXAtU2lsaWNvbmUtUmV1c2FibGUtTWVuc3RydWFsLUN1cC1TdXN0YWluYWJsZS1GZW1pbmluZS1IeWdpZW5lLWZvci1IZWF2eS1GbG93LVNpemUtUy16cW1zMWYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Viva",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Fragrance & Perfume",
+   "tint": true,
+   "products": [
+    {
+     "id": "64290",
+     "name": "Wild Stone P.B.S Copper Perfume 120ml",
+     "pack": "120ml Bottle",
+     "price": 478.8,
+     "mrp": 532,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDI5MFwvNjQyOTAtODc2MmUxZjAyZWIwZjY0YWFjNGM0MzVjMjM1NDgyZDAtaGh4MXAzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Wild Stone",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 39
+    },
+    {
+     "id": "64692",
+     "name": "Rasasi Hawas Eau De Parfum for Men 100ml",
+     "pack": "100ml Bottle",
+     "price": 4444,
+     "mrp": 8000,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDY5MlwvNjQ2OTItNjFkVjl6OTdhWEwtMnpwaTJhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rasasi",
+     "rx": false
+    },
+    {
+     "id": "95718",
+     "name": "Vibe Perfume Spray Combo – Play 120ml + Presence 120ml",
+     "pack": "1's Pack",
+     "price": 599,
+     "mrp": 1000,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTcxOFwvOTU3MTgtVmliZS1vZmZlci1vdXRlci1QYWNrLWQ4dno3cy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vibe Perfume",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "86048",
+     "name": "Napa Perfume King of Swords EDP 40ml",
+     "pack": "1's Pack Bottle",
+     "price": 1190,
+     "mrp": 1499,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjA0OFwvODYwNDgtMS0yMDI2LTA2LTMwVDE2MzMyNi1iZWJncXoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Napa Perfume",
+     "rx": false
+    },
+    {
+     "id": "65240",
+     "name": "Bellavita Luxury EDP Perfume Gift Set for Women (20ml X 4)",
+     "pack": "1's Pack",
+     "price": 985,
+     "mrp": 1270,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTI0MFwvNjUyNDAtQmVsbGEtVml0YS1MdXh1cnktUGVyZnVtZS1HaWZ0LVNldC1Gb3ItV29tZW4tMjAtTWwtWC00LVNoYWpnb2otZm9sbXd6LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "BELLAVITA",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "65094",
+     "name": "Nautica Blue Men - EDT 100ml",
+     "pack": "1's Pack",
+     "price": 3696,
+     "mrp": 4200,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTA5NFwvNjUwOTQtMi14dmV4bjUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nautica",
+     "rx": false
+    },
+    {
+     "id": "78148",
+     "name": "Colour Me perfume Sky blue 100ml",
+     "pack": "100ml",
+     "price": 2399,
+     "mrp": 2890,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODE0OFwvNzgxNDgtMy01ZGhqZHUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Colour Me",
+     "rx": false
+    },
+    {
+     "id": "43791",
+     "name": "Layer'r Shot Absolute Game Body Spray for Men 135ml",
+     "pack": "135ml bot",
+     "price": 548.25,
+     "mrp": 645,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80Mzc5MVwvNDM3OTEtNTEyYzlUdndpZUwtMHZqZm1sLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Layer'r",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Beauty Tools & Device",
+   "tint": true,
+   "products": [
+    {
+     "id": "34638",
+     "name": "Beauty Glazed Nose Pore Cleansing Strips",
+     "pack": "1's Pcs",
+     "price": 30,
+     "mrp": 50,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDYzOFwvMzQ2MzgtMS1oN3Q0bHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beauty Glazed",
+     "rx": false,
+     "rating": 4.76,
+     "reviews": 139
+    },
+    {
+     "id": "64447",
+     "name": "Derma Roller System 540 Needles Derma for Face and Skin Care - 0.75mm",
+     "pack": "1 pc",
+     "price": 252,
+     "mrp": 315,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDQ0N1wvNjQ0NDctRGVybWEtUm9sbGVyLXZkOTM0dy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Derma Roller System",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 45
+    },
+    {
+     "id": "44135",
+     "name": "Groome Eyebrow And Facial Razor (Light Purple)",
+     "pack": "1's Pack",
+     "price": 203,
+     "mrp": 240,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDEzNVwvNDQxMzUtR3Jvb21lLUV5ZWJyb3ctYW5kLUZhY2lhbC1SYXpvci01LTQ5Y2g4YS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Groome",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 24
+    },
+    {
+     "id": "74367",
+     "name": "MAGEFY Eyelash Curler",
+     "pack": "1 piece",
+     "price": 228,
+     "mrp": 300,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDM2N1wvNzQzNjctSFRCMWEwejBkMjFHM0tWalNaRmtxNnlLNFhYYW0tZTIwcW9vLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Magefy",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 9
+    },
+    {
+     "id": "29308",
+     "name": "5-in-1 Beauty Care Skin Cleaning Massager",
+     "pack": "1's Pack",
+     "price": 552.5,
+     "mrp": 650,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMjlcLzI5MzA4LUZhY2UtTWFzc2FnZXItNS1pbi0xLUJlYXV0eS1DYXJlLU1hc3NhZ2VyLWcwa2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "70237",
+     "name": "Kemei KM-2519 Infrared Professional Hair Straightener Iron",
+     "pack": "1 Set",
+     "price": 1097,
+     "mrp": 1825,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDIzN1wvNzAyMzcta20tMjUxOS1lcXNvNjAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kemei",
+     "rx": false
+    },
+    {
+     "id": "32645",
+     "name": "Y Shaped 3D Massage Roller",
+     "pack": "1's Pack",
+     "price": 270,
+     "mrp": 400,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjY0NVwvMzI2NDUtWS1TaGFwZWQtM0QtTWFzc2FnZS1Sb2xsZXItY29weS1kNGp5b3Uud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "92678",
+     "name": "Cosmetic Stand Mirror - Heart Shaped",
+     "pack": "1's Pack",
+     "price": 380,
+     "mrp": 490,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjY3OFwvOTI2NzgtQ29zbWV0aWMtU3RhbmQtTWlycm9yLUhlYXJ0LVNoYXBlZC04d2xpZWQud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Nature to Skin",
+   "sub": "Organic Beauty",
+   "tint": false,
+   "products": [
+    {
+     "id": "75839",
+     "name": "Aarong Earth Multani Face Pack",
+     "pack": "1's Pack",
+     "price": 118,
+     "mrp": 120,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTgzOVwvNzU4MzktMTI1MDAwMDAwMDAyMV8xLTEtcWp4ZHpmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Aarong Earth",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 40
+    },
+    {
+     "id": "65168",
+     "name": "Rajkonna Multani Mati 80g",
+     "pack": "1's Pack",
+     "price": 107.25,
+     "mrp": 130,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTE2OFwvNjUxNjgtNjUxNjgtb3B6djBsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rajkonna",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "65156",
+     "name": "Skin Cafe Tea Tree Essential Oil 10ml",
+     "pack": "10ml Bottle",
+     "price": 339,
+     "mrp": 400,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTE1NlwvNjUxNTYtU2tpbi1jYWZlLUVzc2VudGlhbC1PaWwtVGVhLVRyZWUtcng1MzRqLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Skin Cafe",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "42474",
+     "name": "Rongon Herbals Revitalizing Hair Tonic",
+     "pack": "50ml bot",
+     "price": 200,
+     "mrp": 250,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MjQ3NFwvNDI0NzQtZXlKaWRXTnJaWFFpT2lKaGNtOW5aMkVpTENKclpYa2lPaUpRY205a2RXTjBWbUZ5YVdGdWRDMXdkbDlwYldGblpYTmNMelF5TkRjMFhDODBNalEzTkMxbGVVcHBaRmRPY2xwWVVXbFBhVXBvWTIwNWJsb3lSV2xNUTBweVdsaHJhVTlwU25SYVYxSndXVEpzZFZwV2QzWk9SRXBqVEhwUmVVNUVZekJNVkZWM1RGY3hjMHhXU214a2JXd3dXVmQ0Y0dWdGJIVmFlVEZKV1Zkc2VVeFdVblotcTJiaGw3LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rongon Herbals",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 5
+    },
+    {
+     "id": "95497",
+     "name": "Inci Care Acnex Duo (Acnex Gel 50g & Acnex Serum 30ml)",
+     "pack": "1's Pack",
+     "price": 1350,
+     "mrp": 1715,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTQ5N1wvOTU0OTctVEFOLTA0LTE0LThvaGNsby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "INCICARE",
+     "rx": false
+    },
+    {
+     "id": "86012",
+     "name": "AR Organic Aloe Vera Gel 200g",
+     "pack": "Jar",
+     "price": 306,
+     "mrp": 340,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjAxMlwvODYwMTItVGFpc2lyLTgwMDgwMHB4LXdiMnFwbi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "AR ORGANIC CARE",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 3
+    },
+    {
+     "id": "91349",
+     "name": "Kaveri Mehendi Cone 25g",
+     "pack": "25g",
+     "price": 40,
+     "mrp": 60,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTM0OVwvOTEzNDktVW50aXRsZWQtZGVzaWduLTUtZjhzaWlmLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaveri",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 31
+    },
+    {
+     "id": "88884",
+     "name": "Skin'O Lavender Essential Oil 10ml",
+     "pack": "10ml",
+     "price": 315,
+     "mrp": 390,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODg4NFwvODg4ODQtc2tpbk9MYXZlbmRlckVzc2VudGlhbE9pbDEwbWw0YWVhYzAtcTNuMnc3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Top Trending Products",
+   "tint": true,
+   "products": [
+    {
+     "id": "41485",
+     "name": "The Ordinary Niacinamide 10%+Zinc1% Serum 30ml",
+     "pack": "30ml Bottle",
+     "price": 1090,
+     "mrp": 1850,
+     "disc": 41,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzQxNDg1XC80MTQ4NS1UaGUtT3JkaW5hcnktTmlhY2luYW1pZGUtMTAtWmluYzEtU2VydW0tMzAtbWwtMi0xLXdxMzB2OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Ordinary",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 210
+    },
+    {
+     "id": "42155",
+     "name": "Simple Kind to Skin Refreshing Facial Wash with Vitamin B5+E 150ml (official)",
+     "pack": "150ml bot",
+     "price": 760,
+     "mrp": 800,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MjE1NVwvNDIxNTUtMTItbTlxMjk2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Simple",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 209
+    },
+    {
+     "id": "42161",
+     "name": "Cosrx Advanced Snail 92 All In One Cream 100g",
+     "pack": "100g Jar",
+     "price": 1750,
+     "mrp": 2500,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MjE2MVwvNDIxNjEtZXlKaWRXTnJaWFFpT2lKaGNtOW5aMkVpTENKclpYa2lPaUpRY205a2RXTjBWbUZ5YVdGdWRDMXdkbDlwYldGblpYTmNMelF5TVRZeFhDODBNakUyTVMxbGVVcHBaRmRPY2xwWVVXbFBhVXBvWTIwNWJsb3lSV2xNUTBweVdsaHJhVTlwU25SYVYxSndXVEpzZFZwV2QzWk9SRXBqVEhwUmVVMVVXWGhNVlU1Mll6TktORXhWUm10a2JVWjFXVEpXYTB4V1RuVlpWMnh6VEZScmVVeFZSbk5pLTVjZ282cC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "COSRX",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 43
+    },
+    {
+     "id": "42160",
+     "name": "Neutrogena Hydro Boost Aqua Gel with Hyaluronic Acid for Normal to Combination Skin 50ml",
+     "pack": "50ml Jar",
+     "price": 1350,
+     "mrp": 1850,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MjE2MFwvNDIxNjAtbmVvMTEtYnlmYjJxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Neutrogena",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 61
+    },
+    {
+     "id": "85305",
+     "name": "Buy 1 Himalaya Clear Complexion Brightening Body Lotion 200ml & Get 1 Himalaya Nourishing Skin Cream 50g Free",
+     "pack": "1's Pack",
+     "price": 290,
+     "mrp": 450,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTMwNVwvODUzMDUtQ2xlYXItQ29tcGxleGlvbi1vY3QtMTItMjAwMHgyMDAwLXpyam92ei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    },
+    {
+     "id": "79587",
+     "name": "Pond's Hydra Miracle Super Light Gel with Cera-Hyamino 100ml (Imported)",
+     "pack": "Jar",
+     "price": 490,
+     "mrp": 550,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTU4N1wvNzk1ODctMS0yMDI2LTExLTIyVDEyMzgxNi1wdmttN3cucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pond's",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 25
+    },
+    {
+     "id": "51468",
+     "name": "Bioderma Sebium Gel Moussant Purifying Foaming Gel 200ml",
+     "pack": "200ml Bottle",
+     "price": 1645,
+     "mrp": 2300,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTQ2OFwvNTE0NjgtVW50aXRsZWQtZGVzaWduLTIwMjYtMDktMjhUMTQ1MDIzLWZuZG5yZi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bioderma",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 56
+    },
+    {
+     "id": "72348",
+     "name": "Vaseline Blueseal Cocoa Butter Rich Conditioning Petroleum Jelly 50ml",
+     "pack": "50ml",
+     "price": 210,
+     "mrp": 250,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjM0OFwvNzIzNDgtNjFyeTdOc1JyM0wteGR4NXZyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vaseline",
+     "rx": false,
+     "rating": 4.74,
+     "reviews": 35
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": false,
+   "products": [
+    {
+     "id": "98958",
+     "name": "Loreal Paris Revitalift Laser Age-Correcting Serum-Fluid 30ml",
+     "pack": "30ml",
+     "price": 4401,
+     "mrp": 4890,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1OFwvOTg5NTgtR2VtaW5pX0dlbmVyYXRlZF9JbWFnZV9kOW45YjJkOW45YjJkOW45LWFxY3g0aS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Loreal",
+     "rx": false
+    },
+    {
+     "id": "98957",
+     "name": "Sewa Night Cream 50ml",
+     "pack": "50ml",
+     "price": 302,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1N1wvOTg5NTctNC1tZjYwbTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SEWA",
+     "rx": false
+    },
+    {
+     "id": "98956",
+     "name": "Boots Melon Milk Bingsu 3-in-1 Shower Gel, Bubble Bath & Shampoo 500ml",
+     "pack": "500ml",
+     "price": 1500,
+     "mrp": 2050,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1NlwvOTg5NTYtUEhPVE8tMjAyNi0xMi0wM1QxMzA5NTMtaGZrMjgxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Boots",
+     "rx": false
+    },
+    {
+     "id": "98955",
+     "name": "Sewa Strawberry Shower Gel 250ml",
+     "pack": "250ml",
+     "price": 174,
+     "mrp": 260,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1NVwvOTg5NTUtNC0xOXIxbWMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SEWA",
+     "rx": false
+    },
+    {
+     "id": "98954",
+     "name": "Anua Barrier Reboot Intensive Cream - K-Pop Demon Hunters Edition Mira 50ml",
+     "pack": "50ml",
+     "price": 1890,
+     "mrp": 2100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1NFwvOTg5NTQtQXJvZ2dhLVByb2R1Y3QtMzQtdm42MHI1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Anua",
+     "rx": false
+    },
+    {
+     "id": "98953",
+     "name": "Sewa Lavender Shower Gel 250ml",
+     "pack": "250ml",
+     "price": 174,
+     "mrp": 260,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1M1wvOTg5NTMtNC03eXhuM2cucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SEWA",
+     "rx": false
+    },
+    {
+     "id": "98952",
+     "name": "Boots Lavender Moisturising Shampoo 1000ml",
+     "pack": "1000ml",
+     "price": 1600,
+     "mrp": 2775,
+     "disc": 42,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1MlwvOTg5NTItVW50aXRsZWQtRGVzaWduLTIwMjYtMTItMDNUMTI1NjU1LTNicDM0di5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Boots",
+     "rx": false
+    },
+    {
+     "id": "98951",
+     "name": "Anua Barrier Reboot Water Gel Cream - K-Pop Demon Hunters Edition Zoey 50ml",
+     "pack": "50ml",
+     "price": 1890,
+     "mrp": 2100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1MVwvOTg5NTEtQXJvZ2dhLVByb2R1Y3QtMjUtc2FpNmp0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Anua",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "tiles",
+   "title": "Shop by Concern",
+   "tiles": [
+    {
+     "name": "Acne",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1OTE5LzM1OTE5LUFjbmVTdGFyLVNvYXAtQmFyLXZvMzU2bS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Anti Aging",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4MDQwLzY4MDQwLTItMjAyNi0xMC0wMVQxNDQxMTItMnh5bnBlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Dandruff",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Mi81MjcwOC1WYXRpa2EtRGFuZHJ1ZmYtR3VhcmQtU3R5bGluZy1IYWlyLUNyZWFtLXdpdGgtTGVtb24tVGVhLVRyZWUtQWxtb25kLTE0MG1sLXM0YzYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Dry Skin",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzMDA5LzgzMDA5LUJPUk9MSU5FLURyeS1Ta2luLUNhcmUtQW50aXNlcHRpYy1jcmVhbS00MGdtLTR6ZnZoay53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Lips",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3NjI4Lzk3NjI4LTItMjAyNi0xMC0yN1QxMTU3NTMtNTF2YjNkLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Hair Fall",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUyMjMyLzUyMjMyLTEtOS1scG9ubWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Pore",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1NDQ5Lzk1NDQ5LVBvcmVGaXgtQWRoZXNpdmUtTWljcm9wb3J1cy1UYXBlLTEtSW5jaC1Nb2RlbE5ITVBUMS1jb3B5LWw2MWVxbC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Spot",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE3OTE3LzE3OTE3LVNwb3RjbGVuLTIwZy1jb3B5LTV1b25icS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "title": "Shop by budget",
+   "items": [
+    "Under 199 Tk",
+    "Under 499 Tk",
+    "Under 1000 Tk",
+    "Under 1500 Tk",
+    "Under 2000 Tk"
+   ]
+  },
+  {
+   "type": "chips",
+   "title": "Top Categories",
+   "items": [
+    "Healthcare",
+    "Beauty",
+    "Lab Test",
+    "Pet and Vet",
+    "Food"
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "81386",
+     "name": "Buy 1 Skin'O Lavender Soothing Shower Gel 220ml & Get 1 Free",
+     "pack": "Bottle",
+     "price": 250,
+     "mrp": 500,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMzg2LzgxMzg2LVdoYXRzQXBwLUltYWdlLTIwMjUtMDctMDktYXQtMTItOXUyNWNpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 463
+    },
+    {
+     "id": "70416",
+     "name": "Innsaei low pH Daily Gel Cleanser 5.5 150ml (Buy 1 Get 1 Free)",
+     "pack": "150ml",
+     "price": 360,
+     "mrp": 720,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwNDE2LzcwNDE2LTgtcnd2MmUwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Innsaei",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 672
+    },
+    {
+     "id": "51787",
+     "name": "Kirkland 5% Minoxidil Extra Strength Hair Loss & Hair Regrowth Treatment for Men 60ml",
+     "pack": "60ml Bottle",
+     "price": 799,
+     "mrp": 1490,
+     "disc": 46,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUxNzg3LzUxNzg3LWtpcmtsYW5kLW1pbm94aWRpbC0xLTEtbTd3ejVlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kirkland",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 204
+    },
+    {
+     "id": "75271",
+     "name": "Buy 1 Skin'O Keratin Smooth Repair Shampoo 220ml & Get 1 Free",
+     "pack": "Bottle",
+     "price": 350,
+     "mrp": 700,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1MjcxLzc1MjcxLVNraW4tTy1LZXJhdGluLVNtb290aC1SZXBhaXItU2hhbXBvby0yMDBtbC1CdXktMS1HZXQtMS1GcmVlLXNuaXpjci53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 346
+    },
+    {
+     "id": "80941",
+     "name": "Skin'O Daily Gel Moisturizer with Niacinamide & Green Tea 70ml",
+     "pack": "Jar",
+     "price": 309,
+     "mrp": 390,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwOTQxLzgwOTQxLVdoYXRzQXBwLUltYWdlLTIwMjYtMDgtMTEtYXQtMDktYnYzZWlzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 283
+    },
+    {
+     "id": "66757",
+     "name": "Innsaei Salicylic Acid Acne Cleansing Foam 150ml",
+     "pack": "150ml tube",
+     "price": 281,
+     "mrp": 360,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2NzU3LzY2NzU3LVR1c2hhci01OS01ODYyYmQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Innsaei",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 290
+    },
+    {
+     "id": "77715",
+     "name": "Buy Freedom Sanitary Napkin Heavy Flow 16 Pads Get Heavy Flow Wings Cotton Soft 8 Pads Free",
+     "pack": "1's Pack",
+     "price": 180,
+     "mrp": 200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3NzE1Lzc3NzE1LUJ1eS1GcmVlZG9tLVNhbml0YXJ5LU5hcGtpbi1IZWF2eS1GbG93LTE2LXBhZHMtR2V0LUNvdHRvbi04cGFkcy1GcmVlLW1xZ252My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Freedom",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 232
+    },
+    {
+     "id": "41485",
+     "name": "The Ordinary Niacinamide 10%+Zinc1% Serum 30ml",
+     "pack": "30ml Bottle",
+     "price": 1090,
+     "mrp": 1850,
+     "disc": 41,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNDE0ODUvNDE0ODUtVGhlLU9yZGluYXJ5LU5pYWNpbmFtaWRlLTEwLVppbmMxLVNlcnVtLTMwLW1sLTItMS13cTMwdjguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "The Ordinary",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 210
+    },
+    {
+     "id": "55623",
+     "name": "AXIS-Y Dark Spot Correcting Glow Serum 5ml",
+     "pack": "5ml Tube",
+     "price": 175,
+     "mrp": 450,
+     "disc": 61,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTU2MjMvNTU2MjMtV2hhdHNBcHAtSW1hZ2UtMjAyNC0wOC0xMy1hdC0xMi0wMjRhb3UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Axis-Y",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 205
+    },
+    {
+     "id": "68366",
+     "name": "Buy Combo of 2 Skin'O Glow Your Skin Rose Scented Shower Gel 220ml Get 150tk Off!",
+     "pack": "220ml",
+     "price": 350,
+     "mrp": 500,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4MzY2LzY4MzY2LVBob3RvLWc1YjVnay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 322
+    },
+    {
+     "id": "36158",
+     "name": "Simple Kind to Skin Hydrating Light Moisturiser with Vitamin B5+E & Niacinamide 125ml",
+     "pack": "125ml bot",
+     "price": 650,
+     "mrp": 850,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM2MTU4LzM2MTU4LTYtc3Vna2o4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Simple",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 203
+    },
+    {
+     "id": "60263",
+     "name": "3W Clinic Intensive UV Sunblock Cream with SPF50+ PA+++ 70ml",
+     "pack": "70ml Tube",
+     "price": 480,
+     "mrp": 650,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYwMjYzLzYwMjYzLTYxNjR2ai1zektMLWpoZ3Y4di5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "3W Clinic",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 227
+    },
+    {
+     "id": "69901",
+     "name": "Buy 1 Skin'O Vitamin E Brightening Facewash Milk 110ml Get 1 Free",
+     "pack": "1's Pack",
+     "price": 220,
+     "mrp": 440,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5OTAxLzY5OTAxLVNraW5vLVZpdGFtaW4tRS1ycjB6bHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 214
+    },
+    {
+     "id": "42155",
+     "name": "Simple Kind to Skin Refreshing Facial Wash with Vitamin B5+E 150ml (official)",
+     "pack": "150ml bot",
+     "price": 760,
+     "mrp": 800,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQyMTU1LzQyMTU1LTEyLW05cTI5Ni5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Simple",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 209
+    },
+    {
+     "id": "51818",
+     "name": "COSRX Salicylic Acid Daily Gentle Cleanser 150ml",
+     "pack": "150ml Tube",
+     "price": 1050,
+     "mrp": 1500,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTE4MTgvNTE4MTgtMDQtMjAyNS0wMy0xNlQxNTM5MzMtaW9lNW9wLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "COSRX",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 213
+    },
+    {
+     "id": "86129",
+     "name": "Buy 1 Skin'O Glow Your Skin Strawberry Scented Shower Gel 220ml & Get 1 Free",
+     "pack": "220ml Bottle",
+     "price": 250,
+     "mrp": 500,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2MTI5Lzg2MTI5LXNraW4tTy1zdHJhd2JlcnJ5LXNob3dlci1nZWwtZnhyb3N3LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 145
+    },
+    {
+     "id": "50500",
+     "name": "Laneige Berry Lip Sleeping Mask 3g (China Variant)",
+     "pack": "3gm tube",
+     "price": 120,
+     "mrp": 350,
+     "disc": 66,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUwNTAwLzUwNTAwLWxhbmdlaWdlLW0xMHNzci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Laneige",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 129
+    },
+    {
+     "id": "24949",
+     "name": "Muuchstac Ocean Face Wash For Man 100ml",
+     "pack": "100ml bot",
+     "price": 490,
+     "mrp": 950,
+     "disc": 48,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI0OTQ5LzI0OTQ5LUpTUVF6Vmh6clFIanJsRkgzRzhkdkttdUVMS3Q2WGgxN0U1UEh6b24tbXoydzRuLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Muuchstac",
+     "rx": false,
+     "rating": 4.81,
+     "reviews": 169
+    },
+    {
+     "id": "34638",
+     "name": "Beauty Glazed Nose Pore Cleansing Strips",
+     "pack": "1's Pcs",
+     "price": 30,
+     "mrp": 50,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM0NjM4LzM0NjM4LTEtaDd0NGxxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Beauty Glazed",
+     "rx": false,
+     "rating": 4.76,
+     "reviews": 139
+    },
+    {
+     "id": "52033",
+     "name": "Tretinoin Tretin 0.025% Cream USP 30g",
+     "pack": "30gm tube",
+     "price": 499,
+     "mrp": 800,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUyMDMzLzUyMDMzLVRyZXRpbm9pbi1UcmV0aW4tMC1nNHg5ZW0ud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Hedge & Hedge Pharmaceutica LLP",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 92
+    },
+    {
+     "id": "82352",
+     "name": "Buy 1 Natura Grow Shampoo + Conditioner 200ml & Get 1 Free",
+     "pack": "200ml Bottle",
+     "price": 220,
+     "mrp": 500,
+     "disc": 56,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMzUyLzgyMzUyLVdoYXRzQXBwLUltYWdlLTIwMjUtMDgtMDctYXQtMTYtamRsbXBiLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Natura Care",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 134
+    },
+    {
+     "id": "35222",
+     "name": "Vaseline Lip Therapy Rosy Lips 20g",
+     "pack": "20g Jar",
+     "price": 210,
+     "mrp": 350,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MjIyLzM1MjIyLVZhc2VsaW5lLUxpcC1UaGVyYXB5LVJvc3ktTGlwcy1ybGg1MmUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Vaseline",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 154
+    },
+    {
+     "id": "64846",
+     "name": "Systema Charcoal Guard Toothbrush",
+     "pack": "1's Pack",
+     "price": 99,
+     "mrp": 120,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0ODQ2LzY0ODQ2LVNsaWRlXzEtc3NjdDA0LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Systema",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 184
+    },
+    {
+     "id": "50399",
+     "name": "Christian Dean Secret Tone-Up Sun Cream SPF 50+ PA+++ 70ml",
+     "pack": "70ml Tube",
+     "price": 430,
+     "mrp": 650,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTAzOTkvNTAzOTktQXJvZ2dhLUltYWdlLTM5LTJkc2IxbS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Christian Dean",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 130
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Authentic beauty, delivered",
+   "paragraphs": [
+    "Shop skincare, haircare, makeup and grooming from brands you know, all sourced from authorised distributors.",
+    "Filter by concern, price or brand to build a routine that suits your skin."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the products original?",
+     "a": "Yes. We source only from brand owners and authorised importers."
+    },
+    {
+     "q": "Can I find products for my skin concern?",
+     "a": "Use Shop by Concern to browse products for acne, dry skin, dandruff, pores and more."
+    }
+   ]
+  }
+ ]
+}

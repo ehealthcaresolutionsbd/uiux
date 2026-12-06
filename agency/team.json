@@ -1,0 +1,98 @@
+{
+    "studio":  "Health Connect Design Studio",
+    "project":  "Health Connect web: Arogga-style store, category and lab pages (final before revision)",
+    "members":  [
+                    {
+                        "id":  "pm",
+                        "name":  "Claude",
+                        "role":  "Project manager",
+                        "desk":  "Center",
+                        "color":  "#2E7D55",
+                        "does":  "Plans the work, splits tasks, reviews every hand-off"
+                    },
+                    {
+                        "id":  "nadia",
+                        "name":  "Nadia",
+                        "role":  "Creative director Ã‚Â· Studio",
+                        "color":  "#C2577A",
+                        "does":  "Builds this studio view"
+                    },
+                    {
+                        "id":  "rafi",
+                        "name":  "Rafi",
+                        "role":  "UX researcher",
+                        "color":  "#3B6FB6",
+                        "does":  "Studies Arogga medicine, healthcare, beauty, sexual wellness, baby, herbal and lab pages"
+                    },
+                    {
+                        "id":  "tania",
+                        "name":  "Tania",
+                        "role":  "UX researcher",
+                        "color":  "#7A5BC7",
+                        "does":  "Studies Arogga home care, supplement, food, pet care, veterinary and homeopathy pages"
+                    },
+                    {
+                        "id":  "jamil",
+                        "name":  "Jamil",
+                        "role":  "Arogga explorer Â· Requirements audit",
+                        "color":  "#8A6D1E",
+                        "does":  "Browses Arogga like a customer and the training video, lists every requirement, finds what we still miss"
+                    },
+                    {
+                        "id":  "arif",
+                        "name":  "Arif",
+                        "role":  "Lead UI designer Ã‚Â· Category pages",
+                        "color":  "#D9822B",
+                        "does":  "Builds the 12 category home pages, desktop and mobile"
+                    },
+                    {
+                        "id":  "mitu",
+                        "name":  "Mitu",
+                        "role":  "UI designer Ã‚Â· Lab tests",
+                        "color":  "#1F9AA8",
+                        "does":  "Builds the lab test category page with filters, desktop and mobile"
+                    },
+                    {
+                        "id":  "sabbir",
+                        "name":  "Sabbir",
+                        "role":  "QA and accessibility",
+                        "color":  "#5C6B3A",
+                        "does":  "Checks every page against Arogga, widths 360 to 1440, links and contrast"
+                    },
+                    {
+                        "id":  "faria",
+                        "name":  "Faria",
+                        "role":  "Tech writer Ã‚Â· Developer guide",
+                        "color":  "#B04A3A",
+                        "does":  "Writes the complete guide for building the app with Claude Code"
+                    },
+                    {
+                        "color":  "#2B7A9B",
+                        "name":  "Shuvo",
+                        "id":  "shuvo",
+                        "does":  "Removes the default-lab bias everywhere and fixes the phone lab menu",
+                        "role":  "UI engineer · Lab fixes"
+                    },
+                    {
+                        "color":  "#9B4F8C",
+                        "name":  "Rumana",
+                        "id":  "rumana",
+                        "does":  "One header on every page, all 12 departments, mega menus, cart drawer everywhere",
+                        "role":  "UI engineer · Header and navigation"
+                    },
+                    {
+                        "color":  "#B5651D",
+                        "name":  "Tanvir",
+                        "id":  "tanvir",
+                        "does":  "Adds reviews, notify-me and similar items to product pages",
+                        "role":  "UI designer · Product pages"
+                    },
+                    {
+                        "color":  "#4F7A3A",
+                        "name":  "Lamia",
+                        "id":  "lamia",
+                        "does":  "Orders with Store/Lab/Doctor tabs and filters, Arogga-style account menu",
+                        "role":  "UI designer · Orders and account"
+                    }
+                ]
+}

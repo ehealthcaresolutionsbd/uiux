@@ -1,0 +1,10 @@
+﻿# big/binary/sensitive - keep out of the repo
+*.mp4
+*.apk
+*.zip
+*.pdf
+.playwright-mcp/
+.mcp.json
+_runtime/
+.hc-brave-profile/
+node_modules/

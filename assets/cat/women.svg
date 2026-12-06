@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150"><ellipse cx="100" cy="136" rx="74" ry="7" fill="#3B2F1E" opacity=".08"/>
+<rect x="40" y="40" width="72" height="94" rx="10" fill="#F6B8C8"/><rect x="40" y="40" width="72" height="22" rx="10" fill="#EE9DB2"/><rect x="50" y="76" width="52" height="44" rx="22" fill="#FFFFFF" opacity=".9"/><path d="M76 88c-6-8-16-2-11 6l11 10 11-10c5-8-5-14-11-6z" fill="#EE9DB2"/>
+<path d="M126 48c0-6 6-10 12-10h4c6 0 12 4 12 10v70c0 8-8 14-14 14s-14-6-14-14z" fill="#FFFFFF" stroke="#F0D3DC" stroke-width="2"/><rect x="132" y="56" width="16" height="64" rx="8" fill="#FCEAF0"/>
+<rect x="158" y="70" width="26" height="64" rx="8" fill="#C9B6EE"/><rect x="164" y="56" width="14" height="16" rx="3" fill="#9E86D8"/><rect x="162" y="90" width="18" height="22" rx="4" fill="#fff" opacity=".7"/>
+</svg>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Connect web: developer guide</title>
+<style>
+:root{--p:#2E7D55;--pd:#1F6B45;--t1:#EEF7F1;--t2:#F2F8F4;--ink:#14231B;--body:#3F4D45;--mut:#636F68;--line:#E6E8E2;--ls:#D6E2D8;--page:#F7F7F4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;color:var(--body);background:var(--page)}
+a{color:var(--pd)}
+:focus-visible{outline:2px solid var(--p);outline-offset:2px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 14px;border-radius:12px;z-index:9}
+.wrap{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+nav.toc{position:sticky;top:0;height:100vh;overflow:auto;background:#fff;border-right:1px solid var(--line);padding:24px 18px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.logo{width:40px;height:40px;border-radius:12px;background:var(--p);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+.brand b{color:var(--ink);font-size:15px;display:block}.brand span{font-size:13px;color:var(--mut)}
+nav.toc ul{list-style:none;margin:0;padding:0}
+nav.toc>ul>li{margin:2px 0}
+nav.toc>ul>li>a{display:block;font-weight:700;color:var(--ink);font-size:14px;padding:8px 10px;border-radius:10px;text-decoration:none;min-height:36px}
+nav.toc ul ul a{display:block;font-size:13px;color:var(--body);padding:5px 10px 5px 22px;border-radius:8px;text-decoration:none}
+nav.toc a:hover{background:var(--t1);color:var(--pd)}
+nav.toc .print{margin-top:18px;width:100%;min-height:44px;border:0;border-radius:12px;background:var(--p);color:#fff;font:700 14px Inter,system-ui,sans-serif;cursor:pointer}
+nav.toc .print:hover{background:var(--pd)}
+main{padding:40px clamp(16px,4vw,56px) 80px;max-width:1100px}
+h1{color:var(--ink);font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+h1+p{color:var(--mut);font-size:14px;margin-top:0}
+h2{color:var(--ink);font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em;margin:48px 0 12px;padding-top:12px;border-top:3px solid var(--p)}
+h3{color:var(--ink);font-size:19px;margin:32px 0 8px}
+h4{color:var(--ink);font-size:16px;margin:24px 0 6px}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+strong{color:var(--ink)}
+code{font:13px/1.4 ui-monospace,Consolas,Menlo,monospace;background:var(--t2);border:1px solid var(--ls);border-radius:6px;padding:1px 5px;color:var(--pd);word-break:break-word}
+pre.code{background:#14231B;color:#E6F2E8;border-radius:14px;padding:16px 18px;overflow:auto;font:13px/1.55 ui-monospace,Consolas,Menlo,monospace;white-space:pre}
+td code.nw{white-space:nowrap;word-break:normal}
+pre.code code{background:none;border:0;padding:0;color:inherit;word-break:normal}
+.callout{background:var(--t1);border:1px solid var(--ls);border-left:4px solid var(--p);border-radius:14px;padding:14px 18px;margin:16px 0;color:var(--ink)}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:var(--t2);color:var(--ink);text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:10px 12px;border-bottom:1px solid var(--ls)}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+tr:hover td{background:#FAFBF9}
+ul,ol{padding-left:22px}li{margin:4px 0}
+ul.check{list-style:none;padding-left:0}
+ul.check li{display:flex;gap:10px;align-items:flex-start}
+ul.check .box{flex:0 0 18px;height:18px;margin-top:3px;border:2px solid var(--p);border-radius:5px;background:#fff}
+.menu-btn{display:none}
+@media (max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr)}
+ nav.toc{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+ nav.toc ul ul{display:none}
+ main{padding-top:24px}
+}
+@media print{
+ body{background:#fff;font-size:11pt}
+ .wrap{display:block}
+ nav.toc{position:static;height:auto;border:0;padding:0 0 12pt;page-break-after:always}
+ nav.toc .print{display:none}
+ main{padding:0;max-width:none}
+ h2{page-break-before:always;border-top-color:var(--p)}
+ h2,h3,h4{page-break-after:avoid}
+ pre.code{white-space:pre-wrap;background:#F2F8F4;color:#14231B;border:1px solid var(--ls)}
+ .tw{overflow:visible;border:0}
+ tr,pre,.callout{page-break-inside:avoid}
+ a{color:var(--ink);text-decoration:none}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<nav class="toc" aria-label="Table of contents">
+<div class="brand"><div class="logo" aria-hidden="true">HC</div><div><b>Health Connect</b><span>Developer guide</span></div></div>
+<ul><li><a href="#0-quick-start-10-minutes">0. Quick start (10 minutes)</a><ul></ul></li><li><a href="#1-boards-tokens-and-components">1. Boards, tokens and components</a><ul><li><a href="#1-1-board-inventory-by-user-flow">1.1 Board inventory by user flow</a></li><li><a href="#1-2-design-tokens">1.2 Design tokens</a></li><li><a href="#1-3-component-inventory-with-states">1.3 Component inventory with states</a></li></ul></li><li><a href="#2-behaviour-rules-from-the-client-must-not-be-changed">2. Behaviour rules from the client (must not be changed)</a><ul></ul></li><li><a href="#3-recommended-stack-and-architecture">3. Recommended stack and architecture</a><ul><li><a href="#3-1-stack">3.1 Stack</a></li><li><a href="#3-2-folder-structure">3.2 Folder structure</a></li><li><a href="#3-3-routes-mapped-to-boards">3.3 Routes mapped to boards</a></li><li><a href="#3-4-data-models">3.4 Data models</a></li><li><a href="#3-5-api-contracts">3.5 API contracts</a></li></ul></li><li><a href="#4-building-it-step-by-step-with-claude-code">4. Building it step by step with Claude Code</a><ul><li><a href="#4-1-install">4.1 Install</a></li><li><a href="#4-2-ready-to-paste-claude-md">4.2 Ready-to-paste CLAUDE.md</a></li><li><a href="#4-3-how-to-feed-a-board-to-claude">4.3 How to feed a board to Claude</a></li><li><a href="#4-4-a-prompt-per-milestone">4.4 A prompt per milestone</a></li><li><a href="#4-5-reviewing-claude-s-work">4.5 Reviewing Claude's work</a></li><li><a href="#4-6-subagents-and-code-review">4.6 Subagents and /code-review</a></li><li><a href="#4-7-git-workflow">4.7 Git workflow</a></li></ul></li><li><a href="#5-figma-import-workflow-and-dev-mode">5. Figma import workflow and Dev Mode</a><ul></ul></li><li><a href="#6-replace-before-launch">6. Replace before launch</a><ul></ul></li><li><a href="#7-qa-checklist-and-definition-of-done">7. QA checklist and definition of done</a><ul><li><a href="#7-1-qa-checklist-per-page">7.1 QA checklist (per page)</a></li><li><a href="#7-2-definition-of-done-per-feature-pull-request">7.2 Definition of done (per feature / pull request)</a></li></ul></li><li><a href="#appendix-open-items-in-the-design-as-of-5-december-2026">Appendix: open items in the design (as of 5 December 2026)</a><ul></ul></li></ul>
+<button class="print" type="button" onclick="window.print()">Print or save as PDF</button>
+</nav>
+<main id="content">
+<h1>Health Connect web: developer guide</h1>
+<p>Version 0.9 (draft) · 5 December 2026 · prepared by Faria, Health Connect design studio</p>
+<div class="callout"><strong>Status of this guide.</strong> The design round is still running today. Everything below describes the boards as they exist now. Sections marked <strong>Being finalised</strong> (the 12 category homes and the lab category list) will be refreshed by the studio when the round closes. Where this guide and an older handoff file disagree, <strong>this guide wins</strong>. Older files: <code class="nw">components.md</code>, <code class="nw">tokens.css</code>, <code class="nw">tailwind.config.js</code>, <code class="nw">dev-states.html</code>, <code class="nw">arogga-requirements.md</code>, all in this <code class="nw">handoff/</code> folder.</div>
+<p>Who this is for: developers on the client team who are new to this design project and new to Claude Code. Read sections 1 and 2 before writing any code. Section 4 is a step-by-step plan you can follow day by day.</p>
+<hr>
+<h2 id="0-quick-start-10-minutes">0. Quick start (10 minutes)</h2>
+<ol><li>Open the design boards. In the project folder, double-click <code class="nw">Open design preview.bat</code>, or run a static server in the folder (for example <code class="nw">npx serve .</code> or <code>python -m http.server 5500</code>) and open <code>http://localhost:5500/index.html</code>. Opening a <code class="nw">.dc.html</code> file straight from disk may not work, because some browsers block its scripts.</li><li>Each <code class="nw">X.dc.html</code> file is one <strong>board</strong>: a working, clickable design of one page. Names starting with <code class="nw">M</code> (for example <code class="nw">MCart.dc.html</code>) are the phone versions at 390 px. Desktop boards are responsive and are checked at 360, 390, 768, 1024, 1280, 1440 and 1920 px.</li><li><code class="nw">StyleGuide.dc.html</code> is the source of truth for colours, type, spacing and components.</li><li>The boards are <strong>specifications, not production code</strong>. Rebuild them in the recommended stack (section 3). Copy markup structure, class intent, copy text and behaviour; do not ship the board runtime (<code class="nw">_runtime/</code>).</li></ol>
+<hr>
+<h2 id="1-boards-tokens-and-components">1. Boards, tokens and components</h2>
+<h3 id="1-1-board-inventory-by-user-flow">1.1 Board inventory by user flow</h3>
+<p>Desktop boards work from 360 to 1920 px. Phone boards (<code class="nw">M…</code>) show the 390 px app-style layout and are the reference for small screens where they exist.</p>
+<div class="tw"><table><thead><tr><th scope="col">Flow</th><th scope="col">Desktop board</th><th scope="col">Phone board</th><th scope="col">What it shows</th></tr></thead><tbody><tr><td>Design system</td><td><code class="nw">StyleGuide</code></td><td>–</td><td>Colours, type, buttons, inputs, badges, cards, header, footer, dialogs, toasts, states</td></tr><tr><td>Home ("All" tab)</td><td><code class="nw">Main</code></td><td><code class="nw">MHome</code>, <code class="nw">MMenu</code></td><td>E-commerce-first home: header with Store / Lab / Doctor tabs, category bar, banners, product shelves, lab and doctor teasers</td></tr><tr><td>Store home</td><td><code class="nw">Store</code></td><td>–</td><td>Store tab: category tiles, medicine browser with filters, shelves, brands</td></tr><tr><td>Category homes</td><td><code class="nw">Category</code> (<code class="nw">?c=&lt;slug&gt;</code>, 12 departments)</td><td><code class="nw">MCategory</code></td><td><strong>Being finalised (Arif).</strong> Banner, Shop by category tiles, shelves, Top brands, concern tiles, chips, product grid, About text, FAQ</td></tr><tr><td>Brand, generic, offers</td><td><code class="nw">Brand</code>, <code class="nw">GenericDetail</code>, <code class="nw">Offers</code></td><td>–</td><td>Brand page, generic (molecule) page with alternatives, offers list</td></tr><tr><td>Medicine detail</td><td><code class="nw">Product</code></td><td><code class="nw">MProduct</code></td><td>Gallery, buy box, <strong>Select quantity</strong> popup (strips), alternatives, overview, FAQ, shelves</td></tr><tr><td>Other product detail</td><td><code class="nw">HealthProduct</code></td><td><code class="nw">MHealthProduct</code></td><td>Non-medicine product: variants, stepper, description, shelves</td></tr><tr><td>Search</td><td><code class="nw">Search</code></td><td>–</td><td>Results with Store / Lab / Doctor tabs, sort, empty state</td></tr><tr><td>Wishlist</td><td><code class="nw">Wishlist</code></td><td>–</td><td>Saved products and doctors</td></tr><tr><td>Cart</td><td><code class="nw">Cart</code> + cart drawer on every board</td><td><code class="nw">MCart</code></td><td>Store tab and Lab tab, one prescription upload, address row, summary</td></tr><tr><td>Checkout</td><td><code class="nw">Checkout</code></td><td><code class="nw">MCheckout</code></td><td>Separate Store order and Lab order, address, lab centre, patients, slot, payment (Online Payment / Cash On Delivery), one note</td></tr><tr><td>Payment result</td><td><code class="nw">PaymentStatus</code></td><td><code class="nw">MPaymentStatus</code></td><td>Success, pending, failed</td></tr><tr><td>Prescription upload</td><td><code class="nw">Prescription</code></td><td><code class="nw">MPrescription</code></td><td>Upload once, pharmacist review</td></tr><tr><td>Lab home</td><td><code class="nw">LabTests</code></td><td><code class="nw">MLabTests</code></td><td>Lab tab: health concerns, packages, popular tests, Book test popup</td></tr><tr><td>Lab category list</td><td><code class="nw">LabCategory</code></td><td><code class="nw">MLabCategory</code></td><td><strong>Being finalised (Mitu).</strong> Concern tiles, filters (price, lab partners A–Z, organs, concern, checkups, lifestyle), sort, test grid</td></tr><tr><td>Lab test detail</td><td><code class="nw">LabTestDetail</code></td><td><code class="nw">MLabTestDetail</code></td><td>Test info, preparation, centre choice (user picks, none pre-selected), patients 1–5, add to cart</td></tr><tr><td>Doctors</td><td><code class="nw">Services</code></td><td><code class="nw">MDoctors</code></td><td>Doctor list with filters (Online / Chamber)</td></tr><tr><td>Doctor profile</td><td><code class="nw">DoctorProfile</code></td><td><code class="nw">MDoctorProfile</code></td><td>Profile, slots, booking with patient</td></tr><tr><td>Doctor prescription</td><td><code class="nw">DoctorRx</code></td><td><code class="nw">MDoctorRx</code></td><td>Prescription written by a doctor, "Order these medicines"</td></tr><tr><td>Home call</td><td><code class="nw">HomeCall</code></td><td><code class="nw">MHomeCall</code></td><td>Request a doctor or nurse at home</td></tr><tr><td>Sign in / sign up</td><td><code class="nw">Login</code>, <code class="nw">Signup</code></td><td><code class="nw">MLogin</code>, <code class="nw">MSignup</code></td><td>Phone + OTP, complete profile (account profile, not a patient)</td></tr><tr><td>Account</td><td><code class="nw">Account</code></td><td><code class="nw">MAccount</code></td><td>Account menu (cash, refer, orders, wishlist, prescriptions, lab reports, appointments, patients, addresses, reviews, profile)</td></tr><tr><td>Orders</td><td><code class="nw">OrderDetail</code>, <code class="nw">Tracking</code></td><td><code class="nw">MOrders</code>, <code class="nw">MTracking</code></td><td>Order list, detail, delivery and lab tracking</td></tr><tr><td>Notifications</td><td><code class="nw">Notifications</code></td><td>–</td><td>Order, lab, offer notifications</td></tr><tr><td>Content</td><td><code class="nw">About</code>, <code class="nw">Blog</code>, <code class="nw">Article</code>, <code class="nw">Help</code>, <code class="nw">Contact</code>, <code class="nw">Delivery</code></td><td>–</td><td>Information pages</td></tr><tr><td>Legal</td><td><code class="nw">Policies</code>, <code class="nw">Privacy</code>, <code class="nw">Refund</code>, <code class="nw">Terms</code></td><td>–</td><td>Policy pages (text must be reviewed by a lawyer, see section 6)</td></tr><tr><td>Error</td><td><code class="nw">NotFound</code></td><td>–</td><td>404 page with search and links</td></tr></tbody></table></div>
+<p><code class="nw">index.html</code> lists every board. <code class="nw">canvas.json</code> stores where each board sits on the design canvas.</p>
+<h3 id="1-2-design-tokens">1.2 Design tokens</h3>
+<p>The current palette (Round 5, December 2026). <code class="nw">tokens.css</code> and <code class="nw">tailwind.config.js</code> in this folder still carry the older primary <code class="nw">#1E6B43</code>; <strong>use the values below</strong> and update those two files when you set up the project (milestone 1 in section 4).</p>
+<div class="tw"><table><thead><tr><th scope="col">Token</th><th scope="col">Value</th><th scope="col">Use</th></tr></thead><tbody><tr><td><code class="nw">primary</code></td><td><code class="nw">#2E7D55</code></td><td>Main actions: Search, Checkout, Book, hero CTA, links, selected states (white text 5:1)</td></tr><tr><td><code class="nw">primary-dark</code></td><td><code class="nw">#1F6B45</code></td><td>Hover / pressed, text on tint, % OFF badge text</td></tr><tr><td><code class="nw">tint</code></td><td><code class="nw">#EEF7F1</code></td><td>Add button fill, selected cards, icon tiles</td></tr><tr><td><code class="nw">tint-2</code></td><td><code class="nw">#F2F8F4</code></td><td>Soft section bands</td></tr><tr><td><code class="nw">ink</code></td><td><code class="nw">#14231B</code></td><td>Headings, prices, body text on white</td></tr><tr><td><code class="nw">body</code></td><td><code class="nw">#3F4D45</code></td><td>Paragraphs, labels</td></tr><tr><td><code class="nw">muted</code></td><td><code class="nw">#636F68</code></td><td>Hints, MRP, meta (passes 4.5:1 on tints)</td></tr><tr><td><code class="nw">line</code></td><td><code class="nw">#E6E8E2</code></td><td>Card borders, dividers</td></tr><tr><td><code class="nw">line-soft</code></td><td><code class="nw">#D6E2D8</code></td><td>Borders on tint, disabled button fill</td></tr><tr><td><code class="nw">page</code></td><td><code class="nw">#F7F7F4</code></td><td>Page canvas</td></tr><tr><td><code class="nw">surface</code></td><td><code class="nw">#FFFFFF</code></td><td>Cards, header, inputs</td></tr><tr><td><code class="nw">brand-red</code></td><td><code class="nw">#E3262B</code></td><td><strong>Only</strong> the cart, the logo and quantity counts (cart count, "<strong>2</strong> Strips", "<strong>N</strong> in cart")</td></tr><tr><td><code class="nw">brand-green</code></td><td><code class="nw">#37B34A</code></td><td>Logo only, never text</td></tr><tr><td>Status</td><td>sale <code class="nw">#FBEEEA</code>/<code class="nw">#A3341F</code>, warning <code class="nw">#FBF4E4</code>/<code class="nw">#7A5300</code>, info <code class="nw">#EEF2F7</code>/<code class="nw">#2E4A6B</code>, neutral <code class="nw">#F1F2EE</code>/<code class="nw">#4D5A52</code></td><td>Badges, alerts, order and payment pills (always word + dot, never colour alone)</td></tr></tbody></table></div>
+<p>Typography: Inter (fallback system-ui). H1 <code class="nw">clamp(30px, 4.2vw, 46px)</code> 700, H2 <code class="nw">clamp(22px, 2.4vw, 28px)</code> 700, H3 18 / 700, body 16 / 1.55, UI text 15, small 13, labels 12 / 700. <strong>Nothing below 12 px.</strong></p>
+<p>Spacing: 4, 8, 12, 16, 20, 24, 32, 48. Gutter <code class="nw">clamp(16px, 3vw, 24px)</code>. Container max 1280 px (wide shelves may use up to 1440 at 1920).</p>
+<p>Radius: 6 badges, 12 buttons and inputs, 14 large buttons and alerts, 18 product cards, 20 dialogs and section cards, 24 hero bands, pill 999px.</p>
+<p>Shadows: card <code>0 1px 2px rgba(20,35,27,.04)</code>, popover <code>0 12px 32px rgba(20,35,27,.08)</code>. Use a border <strong>or</strong> a shadow, not both.</p>
+<p>Sizes: touch targets at least 44 × 44; buttons 44 / 50 / 54; inputs 50; phone header 60; bottom nav 76.</p>
+<p>Focus: <code class="nw">:focus-visible</code> 2 px solid primary, offset 2. Text fields: primary border plus 3 px <code class="nw">#D6E2D8</code> ring. Never remove an outline without a replacement.</p>
+<p>Breakpoints: 360 (min) · 768 (tablet: category bar scrolls, tables leave card mode) · 1024 (sidebars beside content) · 1280 (container, persistent cart rail) · 1440 · 1920.</p>
+<p>Tailwind (paste into <code class="nw">tailwind.config.ts</code> → <code class="nw">theme.extend.colors</code>):</p>
+<pre class="code" data-lang="ts"><code>hc: {
+  primary: '#2E7D55', primaryDark: '#1F6B45', tint: '#EEF7F1', tint2: '#F2F8F4',
+  ink: '#14231B', body: '#3F4D45', muted: '#636F68',
+  line: '#E6E8E2', lineSoft: '#D6E2D8', page: '#F7F7F4', surface: '#FFFFFF',
+  brandRed: '#E3262B', brandGreen: '#37B34A',
+  saleBg: '#FBEEEA', saleFg: '#A3341F', warnBg: '#FBF4E4', warnFg: '#7A5300',
+  infoBg: '#EEF2F7', infoFg: '#2E4A6B', neutralBg: '#F1F2EE', neutralFg: '#4D5A52',
+},</code></pre>
+<h3 id="1-3-component-inventory-with-states">1.3 Component inventory with states</h3>
+<p>Full props and anatomy for most components are in <code class="nw">components.md</code> (same folder). This table is the checklist; build each one in isolation first (milestone 2).</p>
+<div class="tw"><table><thead><tr><th scope="col">Component</th><th scope="col">Where</th><th scope="col">States to build</th></tr></thead><tbody><tr><td><code class="nw">Header</code> (desktop 3 rows, phone 4 rows)</td><td>Every page</td><td>Tab active (<code class="nw">aria-current</code>), search focused with dropdown, signed in / out, cart 0 / N, sticky ≥ 768</td></tr><tr><td><code class="nw">ServiceTabs</code> (All · Store · Lab · Doctor)</td><td>Header</td><td>Default, hover, active, focus</td></tr><tr><td><code class="nw">CategoryBar</code> + <code class="nw">MegaMenu</code></td><td>Header on All / Store pages</td><td>Closed, open on hover / focus / click, second-level fly-out, Esc closes, scrolls with arrow at tablet</td></tr><tr><td><code class="nw">LocationPicker</code> ("Deliver to")</td><td>Header, checkout</td><td>Closed, open popover / phone sheet, searching, recent, coming soon district</td></tr><tr><td><code class="nw">SearchBar</code> + suggestions</td><td>Header</td><td>Empty, focused (recent + trending), typing (live suggestions after 2 chars), no results</td></tr><tr><td><code class="nw">BottomNav</code> (phone)</td><td>Every phone page</td><td>Active item, cart count</td></tr><tr><td><code class="nw">ProductCard</code></td><td>Shelves, grids</td><td>Default, hover, Rx badge, % OFF, out of stock (Notify me), <strong>in cart (stepper with red count)</strong></td></tr><tr><td><code class="nw">SelectQuantity</code> popup</td><td>Medicine Add</td><td>Open, option selected, confirm; phone = bottom sheet</td></tr><tr><td><code class="nw">QuantityStepper</code></td><td>Cards, cart</td><td>qty 1 (trash icon), qty &gt; 1 (minus), max reached, loading</td></tr><tr><td><code class="nw">AddedToCart</code> flyout / bar</td><td>After Add</td><td>Shown, auto-hide, "View cart"</td></tr><tr><td><code class="nw">CartDrawer</code> / rail</td><td>Every page</td><td>Empty, Store tab, Lab tab, select all / some / none, Rx needs prescription, free-delivery bar, footer total; ≥ 1280 persistent rail, &lt; 1280 sheet, phone full screen</td></tr><tr><td><code class="nw">PrescriptionUpload</code></td><td>Cart, checkout, Prescription page</td><td>None, uploading, uploaded (one file set for the order), rejected</td></tr><tr><td><code class="nw">AddressRow</code> (app style)</td><td>Cart, checkout</td><td>No address ("Add address"), address set ("Deliver to Home · Banasree, Dhaka · Change")</td></tr><tr><td><code class="nw">CentrePicker</code> (lab)</td><td>Lab detail, Book test popup, cart Lab tab, checkout</td><td><strong>Nothing selected (default)</strong>, selected, unavailable at centre, many centres with search and sort</td></tr><tr><td><code class="nw">PatientCount</code> (1–5) / <code class="nw">PatientSelector</code></td><td>Lab detail, cart, checkout, doctor booking</td><td>1 to 5, add patient, missing patient error</td></tr><tr><td><code class="nw">SlotPicker</code></td><td>Lab checkout, doctor booking</td><td>Date chips, time slots, unavailable slot</td></tr><tr><td><code class="nw">PaymentMethod</code></td><td>Checkout</td><td>Online Payment (default) / Cash On Delivery, COD unavailable message</td></tr><tr><td><code class="nw">OrderNote</code></td><td>Checkout</td><td>Empty, typing with counter, max length</td></tr><tr><td><code class="nw">FilterBar</code> / <code class="nw">FilterSheet</code> / <code class="nw">FilterDropdown</code></td><td>Category, lab category, doctors</td><td>Applied chips, clear all, result count live, sheet on phone</td></tr><tr><td><code class="nw">Tabs</code>, <code class="nw">Accordion</code>, <code class="nw">Breadcrumb</code>, <code class="nw">Pagination</code></td><td>Many</td><td>See <code class="nw">components.md</code></td></tr><tr><td><code class="nw">Dialog</code>, <code class="nw">BottomSheet</code>, <code class="nw">Toast</code></td><td>Many</td><td>Open, focus trapped, Esc, success / error</td></tr><tr><td><code class="nw">EmptyState</code>, <code class="nw">Skeleton</code>, <code class="nw">ErrorState</code></td><td>Every data area</td><td>Empty, loading (after 300 ms), could not load + Try again</td></tr><tr><td><code class="nw">StatusPill</code> (order, payment, lab)</td><td>Orders, tracking</td><td>All statuses (see <code class="nw">components.md</code> [29]–[30])</td></tr><tr><td><code class="nw">Footer</code></td><td>Every page</td><td>Links, contact; <strong>no drug licence shown</strong></td></tr></tbody></table></div>
+<p>Icons: Lucide (<code class="nw">lucide-react</code>), stroke 2. Images: see section 6, every product image is a placeholder.</p>
+<hr>
+<h2 id="2-behaviour-rules-from-the-client-must-not-be-changed">2. Behaviour rules from the client (must not be changed)</h2>
+<p>These come straight from the client and the boss. Code review must reject any change that breaks one of them.</p>
+<ol><li><strong>Store and Lab are separate orders.</strong> One cart, two tabs (Store, Lab). Checkout creates up to two orders: a <code class="nw">StoreOrder</code> (delivery) and a <code class="nw">LabOrder</code> (sample collection). They have separate numbers, statuses, payments and tracking. Never mix medicine lines and lab tests in one order.</li><li><strong>Add opens Select quantity.</strong> On medicine cards and the medicine detail page, "Add" opens a <strong>Select quantity</strong> popup (bottom sheet on phones) with options built from the pack: "10 Tablets (1 Strip)", "20 Tablets (2 Strips)" … up to 10 strips (or up to 5 pots / boxes). After choosing, the card shows a stepper with the count in red ("<strong>2</strong> Strips"). Non-medicine products add 1 directly and show "<strong>N</strong> in cart".</li><li><strong>One prescription upload per order.</strong> If any Store line is Rx, the cart and checkout show <strong>one</strong> upload area for the whole Store order (one or more files, one prescription record). Never ask per product.</li><li><strong>Payment: only Online Payment and Cash On Delivery.</strong> No other methods on the checkout (no separate bKash / Nagad / card buttons; the online gateway handles those inside its own page). Online Payment is pre-selected.</li><li><strong>One note per order.</strong> A single optional "Note for us" text field per order (max 300 characters). No per-item notes.</li><li><strong>App-style address row.</strong> The address is one row: pin icon, "Deliver to" label, "Home · House 12, Road 3, Banasree, Dhaka", and a "Change" link that opens the address sheet. No long address forms on the cart. The lab tab uses the same row labelled "Sample collection from".</li><li><strong>One lab centre per Lab order, chosen by the user.</strong> The user picks one diagnostic centre for the whole Lab order. <strong>Nothing is pre-selected</strong>, no centre is highlighted, and the list is sorted neutrally (alphabetical, or by price / distance when the user chooses that sort). Never show any provider first by default or with special styling. If a test is not available at the chosen centre, say so in words and let the user change centre or remove the test.</li><li><strong>Patients 1–5.</strong> Each lab test line has a patient count from 1 to 5 ("1 Patient ▾"). Price = test price × patients. Patient names are chosen at checkout (or in the doctor booking). Sign-up never creates a patient.</li><li><strong>Cart drawer on every page.</strong> The header cart opens the cart drawer on every page (desktop and phone). At ≥ 1280 px adding a product opens a persistent right rail (420 px) and the page content moves left; below 1280 a small "Added · View cart" bar appears and the drawer opens as a sheet; on phones it is full screen. The <code class="nw">/cart</code> page shows the same content for direct links.</li></ol>
+<p>House rules (apply everywhere):</p>
+<ul><li>English only. Never show the reference site's name or logo. Banners and brand panels are our own HTML / CSS.</li><li>Provider-neutral: never highlight Farazy or any other partner; partners are listed A–Z.</li><li>No drug licence number shown on the site. No "999" anywhere (the emergency line is the 24/7 ambulance 09606-990000; never use 999 as a price or threshold).</li><li>Red <code class="nw">#E3262B</code> only for the cart, the logo and quantity counts.</li><li>Accessibility: 44 px targets, visible focus rings, WCAG AA contrast, real text (no text inside images).</li><li>Responsive: no horizontal scroll at 360, 390, 768, 1024, 1280, 1440, 1920.</li></ul>
+<hr>
+<h2 id="3-recommended-stack-and-architecture">3. Recommended stack and architecture</h2>
+<h3 id="3-1-stack">3.1 Stack</h3>
+<div class="tw"><table><thead><tr><th scope="col">Layer</th><th scope="col">Choice</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Framework</td><td><strong>Next.js (App Router) + TypeScript (strict)</strong></td><td>Server rendering for SEO on category and product pages, file-based routes that match the boards</td></tr><tr><td>Styling</td><td><strong>Tailwind CSS</strong> with the <code class="nw">hc</code> tokens above</td><td>Tokens in one place; class names close to the board CSS</td></tr><tr><td>UI primitives</td><td>Radix UI (Dialog, Popover, Tabs, Accordion, Checkbox, RadioGroup)</td><td>Accessible focus trapping and keyboard support for free</td></tr><tr><td>Icons</td><td><code class="nw">lucide-react</code></td><td>Same icons as the boards</td></tr><tr><td>Server data</td><td>TanStack Query (client) + Next.js server components (fetch)</td><td>Caching, retries, loading / error states</td></tr><tr><td>Cart state</td><td>Zustand store persisted to <code class="nw">localStorage</code>, synced to <code class="nw">/api/cart</code> when signed in</td><td>Drawer works on every page</td></tr><tr><td>Forms</td><td>React Hook Form + Zod</td><td>One schema shared by client and API</td></tr><tr><td>Testing</td><td>Vitest + Testing Library (unit), Playwright (end-to-end, viewports 360–1920), axe-core (accessibility)</td><td>Matches the QA checklist</td></tr><tr><td>Lint</td><td>ESLint (next/core-web-vitals), Prettier, <code class="nw">tsc --noEmit</code></td><td>Run in CI</td></tr></tbody></table></div>
+<h3 id="3-2-folder-structure">3.2 Folder structure</h3>
+<pre class="code" data-lang="text"><code>health-connect-web/
+  CLAUDE.md                     # rules for Claude Code (section 4.2)
+  design/                       # copy of the boards (read-only reference)
+    boards/*.dc.html
+    handoff/*.md
+    data/*.json                 # reference JSON (placeholders) used as mock API responses
+  src/
+    app/
+      (shop)/page.tsx           # Home (All)
+      (shop)/store/page.tsx
+      (shop)/category/[slug]/page.tsx
+      (shop)/product/[id]/[slug]/page.tsx
+      (shop)/generic/[slug]/page.tsx
+      (shop)/brand/[slug]/page.tsx
+      (shop)/offers/page.tsx
+      (shop)/search/page.tsx
+      (lab)/lab-test/page.tsx
+      (lab)/lab-test/category/[slug]/page.tsx
+      (lab)/lab-test/[id]/[slug]/page.tsx
+      (doctor)/doctors/page.tsx
+      (doctor)/doctors/[id]/page.tsx
+      (doctor)/home-call/page.tsx
+      cart/page.tsx
+      checkout/page.tsx
+      payment/[orderId]/page.tsx
+      upload-prescription/page.tsx
+      login/page.tsx
+      account/[[...section]]/page.tsx
+      orders/[id]/page.tsx
+      track/[id]/page.tsx
+      notifications/page.tsx
+      (content)/[page]/page.tsx  # about, help, contact, delivery, privacy, refund, terms, policies
+      blog/page.tsx, blog/[slug]/page.tsx
+      not-found.tsx
+      layout.tsx                # Header, CartDrawer, Footer, BottomNav
+    components/
+      layout/   Header, ServiceTabs, CategoryBar, MegaMenu, LocationPicker, SearchBar, BottomNav, Footer
+      shop/     ProductCard, SelectQuantity, QuantityStepper, Shelf, BrandPanel, CategoryTile, FilterBar
+      cart/     CartDrawer, StoreTab, LabTab, AddressRow, PrescriptionUpload, CartFooter
+      lab/      LabTestCard, CentrePicker, PatientCount, SlotPicker
+      checkout/ PaymentMethod, OrderNote, OrderSummary
+      ui/       Button, Input, Dialog, Sheet, Toast, Tabs, Accordion, EmptyState, Skeleton, StatusPill
+    lib/
+      api/      typed client per resource (products.ts, lab.ts, cart.ts, orders.ts …)
+      models/   TypeScript types + Zod schemas (section 3.4)
+      cart/     store.ts (Zustand), pricing.ts (pure functions, unit tested)
+      format.ts # Tk / ৳ formatting, dates
+    styles/globals.css           # tokens as CSS variables
+  tests/
+    e2e/*.spec.ts               # Playwright, one file per flow
+    a11y/*.spec.ts</code></pre>
+<h3 id="3-3-routes-mapped-to-boards">3.3 Routes mapped to boards</h3>
+<div class="tw"><table><thead><tr><th scope="col">Route</th><th scope="col">Desktop board</th><th scope="col">Phone board</th></tr></thead><tbody><tr><td><code class="nw">/</code></td><td><code class="nw">Main</code></td><td><code class="nw">MHome</code></td></tr><tr><td><code class="nw">/store</code></td><td><code class="nw">Store</code></td><td><code class="nw">MHome</code> (Store tab)</td></tr><tr><td><code class="nw">/category/[slug]</code> (12 slugs: medicine, healthcare, beauty, sexual-wellness, baby-mom-care, herbal, home-care, supplement, food, pet-care, veterinary, homeopathy)</td><td><code class="nw">Category?c=&lt;slug&gt;</code></td><td><code class="nw">MCategory</code></td></tr><tr><td><code class="nw">/product/[id]/[slug]</code> (medicine)</td><td><code class="nw">Product</code></td><td><code class="nw">MProduct</code></td></tr><tr><td><code class="nw">/product/[id]/[slug]</code> (other products)</td><td><code class="nw">HealthProduct</code></td><td><code class="nw">MHealthProduct</code></td></tr><tr><td><code class="nw">/generic/[slug]</code></td><td><code class="nw">GenericDetail</code></td><td>–</td></tr><tr><td><code class="nw">/brand/[slug]</code></td><td><code class="nw">Brand</code></td><td>–</td></tr><tr><td><code class="nw">/offers</code></td><td><code class="nw">Offers</code></td><td>–</td></tr><tr><td><code>/search?q=&amp;tab=store|lab|doctor</code></td><td><code class="nw">Search</code></td><td>–</td></tr><tr><td><code class="nw">/cart</code> (and drawer on every page)</td><td><code class="nw">Cart</code></td><td><code class="nw">MCart</code></td></tr><tr><td><code class="nw">/checkout</code></td><td><code class="nw">Checkout</code></td><td><code class="nw">MCheckout</code></td></tr><tr><td><code class="nw">/payment/[orderId]</code></td><td><code class="nw">PaymentStatus</code></td><td><code class="nw">MPaymentStatus</code></td></tr><tr><td><code class="nw">/upload-prescription</code></td><td><code class="nw">Prescription</code></td><td><code class="nw">MPrescription</code></td></tr><tr><td><code class="nw">/lab-test</code></td><td><code class="nw">LabTests</code></td><td><code class="nw">MLabTests</code></td></tr><tr><td><code>/lab-test/category/[slug]</code></td><td><code class="nw">LabCategory</code></td><td><code class="nw">MLabCategory</code></td></tr><tr><td><code class="nw">/lab-test/[id]/[slug]</code></td><td><code class="nw">LabTestDetail</code></td><td><code class="nw">MLabTestDetail</code></td></tr><tr><td><code class="nw">/doctors</code></td><td><code class="nw">Services</code></td><td><code class="nw">MDoctors</code></td></tr><tr><td><code class="nw">/doctors/[id]</code></td><td><code class="nw">DoctorProfile</code></td><td><code class="nw">MDoctorProfile</code></td></tr><tr><td><code>/account/prescriptions/[id]</code></td><td><code class="nw">DoctorRx</code></td><td><code class="nw">MDoctorRx</code></td></tr><tr><td><code class="nw">/home-call</code></td><td><code class="nw">HomeCall</code></td><td><code class="nw">MHomeCall</code></td></tr><tr><td><code class="nw">/login</code>, <code class="nw">/signup</code></td><td><code class="nw">Login</code>, <code class="nw">Signup</code></td><td><code class="nw">MLogin</code>, <code class="nw">MSignup</code></td></tr><tr><td><code class="nw">/account/[section]</code></td><td><code class="nw">Account</code></td><td><code class="nw">MAccount</code>, <code class="nw">MMenu</code></td></tr><tr><td><code class="nw">/account/orders</code>, <code class="nw">/orders/[id]</code></td><td><code class="nw">Account</code>, <code class="nw">OrderDetail</code></td><td><code class="nw">MOrders</code></td></tr><tr><td><code class="nw">/track/[id]</code></td><td><code class="nw">Tracking</code></td><td><code class="nw">MTracking</code></td></tr><tr><td><code class="nw">/notifications</code></td><td><code class="nw">Notifications</code></td><td>–</td></tr><tr><td><code class="nw">/wishlist</code></td><td><code class="nw">Wishlist</code></td><td>–</td></tr><tr><td><code class="nw">/about</code>, <code class="nw">/help</code>, <code class="nw">/contact</code>, <code class="nw">/delivery</code>, <code class="nw">/policies</code>, <code class="nw">/privacy</code>, <code class="nw">/refund</code>, <code class="nw">/terms</code></td><td>same names</td><td>–</td></tr><tr><td><code class="nw">/blog</code>, <code class="nw">/blog/[slug]</code></td><td><code class="nw">Blog</code>, <code class="nw">Article</code></td><td>–</td></tr><tr><td>any unknown path</td><td><code class="nw">NotFound</code></td><td>–</td></tr></tbody></table></div>
+<h3 id="3-4-data-models">3.4 Data models</h3>
+<p>Derived from the reference data files the studio prepared (<code class="nw">hcgen/arogga/*.json</code>: <code class="nw">medicine</code>, <code class="nw">healthcare</code>, <code class="nw">beauty</code>, <code class="nw">sexual-wellness</code>, <code class="nw">baby-mom-care</code>, <code class="nw">herbal</code>, <code class="nw">home-care</code>, <code class="nw">supplement</code>, <code class="nw">food</code>, <code class="nw">pet-care</code>, <code class="nw">veterinary</code>, <code class="nw">homeopathy</code>, <code class="nw">lab-health-concern</code>) and from the multi-provider model in <code class="nw">components.md</code>. Copies of these JSON files can be used as <strong>mock API responses</strong> during development. All prices are in BDT (Tk).</p>
+<pre class="code" data-lang="ts"><code>// ---------- Catalogue ----------
+export interface Product {
+  id: string;
+  name: string;               // "Sergel 20"
+  strength?: string;          // "20mg"
+  pack?: string;              // "Strip", "100ml bot"
+  price: number;              // selling price
+  mrp: number;                // strike-through price
+  disc: number;               // % off = round((1 - price / mrp) * 100)
+  img: string;                // PLACEHOLDER in the design data, see section 6
+  images?: string[];
+  brand: string;
+  rx: boolean;                // prescription needed
+  rating?: number;
+  reviews?: number;
+  kind: 'medicine' | 'product';
+  packInfo?: { unitsPerPack: number; unitName: 'Tablet' | 'Capsule' | 'ml' | 'Piece'; packName: 'Strip' | 'Pot' | 'Box' | 'Bottle'; maxPacks: number }; // drives Select quantity
+  inStock: boolean;
+}
+
+export interface CategoryPage {
+  key: string;                // 'medicine', 'beauty', …
+  title: string;
+  banner: { headline: string; sub: string; tone: 'green' | 'blue' | 'pink' | 'amber' | string };
+  catTiles?: { name: string; img: string; href?: string }[];
+  sections: CategorySection[];
+}
+
+export type CategorySection =
+  | { type: 'shelf'; title: string; sub?: string; tint: boolean; products: Product[] }
+  | { type: 'brands'; title: string; brands: { name: string; tagline?: string; imgs: string[] }[] }
+  | { type: 'tiles'; title: string; tiles: { name: string; sub?: string; img: string }[] }
+  | { type: 'chips'; title: string; items: string[] }
+  | { type: 'grid'; title: string; products: Product[] }      // paged, "View more"
+  | { type: 'text'; title: string; paragraphs: string[] }
+  | { type: 'faq'; items: { q: string; a: string }[] };
+
+// ---------- Lab ----------
+export interface LabTest {
+  id: string;
+  name: string;               // "Complete Blood Count (CBC)"
+  kind: 'test' | 'package';
+  includes: number;           // "Includes N tests"
+  price: number; mrp: number; disc: number;   // "from" price across centres
+  reportHours: number;
+  booked?: number;
+  sample: 'blood' | 'urine' | 'stool' | 'swab' | 'imaging' | 'other';
+  labs: number;               // how many centres offer it
+  img: string;
+  fasting?: { required: boolean; hours?: number };
+}
+
+export interface LabCategoryPage {
+  key: string; title: string;
+  concerns: { name: string; img: string }[];
+  filters: { title: string; kind: 'radio' | 'checkbox'; options: { label: string; count?: number }[] }[];
+  sort: string[];             // Popularity, Price low→high, …, Name (A to Z)
+  tests: LabTest[];
+}
+
+export interface Centre {      // one diagnostic centre branch
+  id: string; providerName: string; branchName: string;
+  district: string; area: string; address: string;
+  homeCollection: boolean; homeCollectionFee: number;
+  active: boolean;
+}                              // no "featured", "default" or "partner" flag: all render the same
+
+export interface CentrePrice { testId: string; centreId: string; available: boolean; price?: number; mrp?: number; reportHours?: number }
+
+// ---------- Cart ----------
+export interface StoreLine { id: string; productId: string; qtyPacks: number; unitPrice: number; rx: boolean; selected: boolean }
+export interface LabLine   { id: string; testId: string; patients: 1 | 2 | 3 | 4 | 5; price: number; available: boolean }
+
+export interface Cart {
+  store: { lines: StoreLine[]; prescriptionId?: string; addressId?: string };
+  lab:   { lines: LabLine[]; centreId?: string /* chosen by user, undefined by default */; collection: 'home' | 'centre'; addressId?: string };
+}
+
+// ---------- Orders (always separate) ----------
+export type PaymentMethod = 'online' | 'cod';
+
+export interface StoreOrder {
+  id: string; type: 'store';
+  lines: StoreLine[]; prescriptionId?: string;     // one prescription for the order
+  addressId: string; note?: string;                 // one note, max 300
+  payment: { method: PaymentMethod; status: 'pending' | 'paid' | 'failed' | 'refunded' | 'cod' };
+  status: 'pending' | 'confirmed' | 'packed' | 'out_for_delivery' | 'delivered' | 'cancelled';
+  totals: { subtotal: number; discount: number; delivery: number; payable: number };
+}
+
+export interface LabOrder {
+  id: string; type: 'lab';
+  centreId: string;                                  // exactly one centre
+  lines: (LabLine &amp; { patientIds: string[] })[];     // patientIds.length === patients
+  collection: 'home' | 'centre'; addressId?: string; slot: { date: string; from: string; to: string };
+  note?: string;
+  payment: { method: PaymentMethod; status: 'pending' | 'paid' | 'failed' | 'refunded' | 'cod' };
+  status: 'booked' | 'sample_collected' | 'processing' | 'report_ready' | 'cancelled';
+  totals: { subtotal: number; discount: number; collectionFee: number; payable: number };
+}</code></pre>
+<p><code class="nw">Account</code>, <code class="nw">Patient</code>, <code class="nw">AccountProfile</code>, <code class="nw">District</code>: use the definitions in <code class="nw">components.md</code> sections [44] and "Data model". Ignore its old "default branch" wording: per rule 7 nothing is pre-selected.</p>
+<h3 id="3-5-api-contracts">3.5 API contracts</h3>
+<p>REST over JSON, base <code class="nw">/api/v1</code>. Every list is paged: <code class="nw">?page=1&amp;pageSize=24</code> → <code>{ items: T[], page, pageSize, total }</code>. Errors: <code>{ error: { code: string, message: string, field?: string } }</code> with HTTP 400 / 401 / 404 / 409 / 422 / 500.</p>
+<div class="tw"><table><thead><tr><th scope="col">Method</th><th scope="col">Path</th><th scope="col">Request</th><th scope="col">Response</th></tr></thead><tbody><tr><td>GET</td><td><code class="nw">/categories</code></td><td>–</td><td><code>{ key, title, children[] }[]</code> (mega menu, 12 departments)</td></tr><tr><td>GET</td><td><code class="nw">/categories/:key/page</code></td><td>–</td><td><code class="nw">CategoryPage</code></td></tr><tr><td>GET</td><td><code class="nw">/products</code></td><td><code>?category&amp;brand&amp;q&amp;rx&amp;minDiscount&amp;price=100-500&amp;sort=popularity|price_asc|price_desc|discount&amp;page</code></td><td>paged <code class="nw">Product</code></td></tr><tr><td>GET</td><td><code class="nw">/products/:id</code></td><td>–</td><td><code class="nw">Product</code> + <code class="nw">alternatives[]</code>, <code class="nw">overview</code>, <code class="nw">faq[]</code>, <code class="nw">similar[]</code></td></tr><tr><td>GET</td><td><code class="nw">/search/suggest</code></td><td><code class="nw">?q</code> (≥ 2 chars)</td><td><code>{ products[], tests[], doctors[] }</code> (max 5 each)</td></tr><tr><td>GET</td><td><code class="nw">/search</code></td><td><code>?q&amp;tab=store|lab|doctor&amp;page</code></td><td>paged results per tab with counts</td></tr><tr><td>GET</td><td><code class="nw">/lab/categories/:key</code></td><td><code>?price&amp;centre&amp;organ[]&amp;concern[]&amp;sort&amp;page</code></td><td><code class="nw">LabCategoryPage</code> (tests paged)</td></tr><tr><td>GET</td><td><code class="nw">/lab/tests/:id</code></td><td>–</td><td><code class="nw">LabTest</code> + preparation + <code class="nw">CentrePrice[]</code></td></tr><tr><td>GET</td><td><code class="nw">/lab/centres</code></td><td><code>?district&amp;testIds=a,b&amp;sort=name|price|distance</code></td><td><code class="nw">Centre[]</code> with price for the given tests, <strong>sorted by name by default</strong></td></tr><tr><td>GET</td><td><code class="nw">/locations</code></td><td><code class="nw">?withCounts=1</code></td><td><code class="nw">District[]</code> (64)</td></tr><tr><td>GET / PUT</td><td><code class="nw">/cart</code></td><td><code class="nw">Cart</code></td><td><code class="nw">Cart</code> + computed totals, re-validated availability</td></tr><tr><td>POST</td><td><code class="nw">/prescriptions</code></td><td>multipart files (jpg, png, pdf; ≤ 10 MB each, ≤ 5 files)</td><td><code>{ id, status: 'pending_review' }</code></td></tr><tr><td>GET / POST / PATCH</td><td><code class="nw">/addresses</code></td><td><code>{ label, district, area, line, phone }</code></td><td><code class="nw">Address</code></td></tr><tr><td>POST</td><td><code class="nw">/checkout</code></td><td><code>{ store?: { addressId, prescriptionId?, note?, payment }, lab?: { centreId, collection, addressId?, slot, patients: { lineId, patientIds[] }[], note?, payment } }</code></td><td><code>{ storeOrder?: StoreOrder, labOrder?: LabOrder, paymentUrl?: string }</code></td></tr><tr><td>GET</td><td><code class="nw">/lab/slots</code></td><td><code class="nw">?centreId&amp;date</code></td><td><code>{ from, to, available }[]</code></td></tr><tr><td>POST</td><td><code>/payments/:orderId/callback</code></td><td>gateway payload (server to server)</td><td><code class="nw">204</code></td></tr><tr><td>GET</td><td><code class="nw">/orders</code></td><td><code>?type=store|lab|doctor&amp;status&amp;page</code></td><td>paged orders</td></tr><tr><td>GET</td><td><code class="nw">/orders/:id</code></td><td>–</td><td><code class="nw">StoreOrder | LabOrder</code> + timeline</td></tr><tr><td>POST</td><td><code class="nw">/auth/otp</code></td><td><code class="nw">{ phone }</code></td><td><code class="nw">{ resendInSeconds }</code></td></tr><tr><td>POST</td><td><code class="nw">/auth/verify</code></td><td><code class="nw">{ phone, code }</code></td><td><code>{ token, account, isNew }</code></td></tr><tr><td>GET / POST / PATCH</td><td><code class="nw">/patients</code></td><td><code class="nw">Patient</code> fields</td><td><code class="nw">Patient</code></td></tr><tr><td>GET</td><td><code class="nw">/doctors</code>, <code class="nw">/doctors/:id</code>, <code class="nw">/doctors/:id/slots</code></td><td>filters: specialty, mode, district, day</td><td>doctor list, profile, slots</td></tr></tbody></table></div>
+<p>Server-side checks that must exist: <code class="nw">POST /checkout</code> rejects a Lab order without <code class="nw">centreId</code>, with patients outside 1–5, or with a test unavailable at the centre (<code class="nw">422</code>); rejects payment methods other than <code class="nw">online</code> / <code class="nw">cod</code>; rejects an Rx Store order without <code class="nw">prescriptionId</code> (<code class="nw">422</code>, unless the business decides pharmacist call-back is allowed).</p>
+<hr>
+<h2 id="4-building-it-step-by-step-with-claude-code">4. Building it step by step with Claude Code</h2>
+<p>Claude Code is an AI coding assistant that runs in your terminal or editor. It reads your project, edits files and runs commands, and asks permission before risky actions. You stay responsible for every line that is merged.</p>
+<h3 id="4-1-install">4.1 Install</h3>
+<ol><li>Install Node.js 20 LTS or newer and Git.</li><li>Install Claude Code: <code>npm install -g @anthropic-ai/claude-code</code> (or follow the current instructions at docs.claude.com/claude-code). Check with <code class="nw">claude --version</code>.</li><li>Optional: install the Claude Code extension for VS Code or a JetBrains IDE to see diffs in the editor.</li><li>Create the project: <code>npx create-next-app@latest health-connect-web --typescript --tailwind --eslint --app --src-dir</code>, then <code class="nw">cd health-connect-web</code>, <code class="nw">git init</code>.</li><li>Copy the boards and the <code class="nw">handoff/</code> folder into <code class="nw">design/</code> (read-only reference).</li><li>Start Claude in the project folder: <code class="nw">claude</code>. Sign in when asked. Type <code class="nw">/init</code> once; then replace the generated <code class="nw">CLAUDE.md</code> with the one below.</li></ol>
+<h3 id="4-2-ready-to-paste-claude-md">4.2 Ready-to-paste CLAUDE.md</h3>
+<pre class="code" data-lang="markdown"><code># Health Connect web: rules for Claude
+
+## Project
+Next.js App Router + TypeScript (strict) + Tailwind. Online pharmacy, lab tests and doctors for Bangladesh.
+Design reference: design/boards/*.dc.html (one board per page; M*.dc.html = phone at 390 px).
+Specs: design/handoff/developer-guide.md (wins over older files), components.md, tokens.
+
+## Commands
+- dev: npm run dev
+- check before you say "done": npm run lint &amp;&amp; npx tsc --noEmit &amp;&amp; npm test &amp;&amp; npx playwright test
+
+## Non-negotiable behaviour rules
+1. Store and Lab are separate orders (StoreOrder, LabOrder). Never mix lines.
+2. "Add" on medicine opens Select quantity (strips/pots/boxes up to max). Others add 1.
+3. One prescription upload per Store order, never per item.
+4. Payment methods: only 'online' (Online Payment) and 'cod' (Cash On Delivery).
+5. One optional note per order (max 300 chars).
+6. Address is one app-style row: pin, "Deliver to", label + short address, "Change".
+7. Lab: exactly one centre per Lab order, chosen by the user. Nothing pre-selected, no provider highlighted or listed first; default sort A-Z.
+8. Patients per lab test: 1 to 5. Price = price x patients.
+9. The cart drawer is available from the header on every page.
+
+## House rules
+- English only. Never mention or show the reference site's name or logo.
+- Never highlight any partner (including Farazy). No drug licence on the site.
+- Never write "999" anywhere (emergency = 24/7 ambulance 09606-990000).
+- Colours only from the hc tokens in tailwind.config.ts. Red #E3262B only for cart, logo, quantity counts.
+- 44 px touch targets, visible :focus-visible rings, WCAG AA contrast, real text.
+- No horizontal scroll at 360, 390, 768, 1024, 1280, 1440, 1920.
+
+## Code style
+- Server components by default; "use client" only for interactive parts.
+- Types and Zod schemas live in src/lib/models. Pricing logic is pure and unit-tested in src/lib/cart/pricing.ts.
+- Use Radix primitives for dialogs, popovers, tabs; lucide-react icons.
+- Every data view has loading, empty and error states.
+- Small commits; never commit .env files or secrets.
+
+## How to work
+- Before editing, read the matching board in design/boards and say which board you are following.
+- Make a short plan first; wait for approval on changes that touch more than 5 files.
+- After changes, run the check command and report the result honestly.</code></pre>
+<h3 id="4-3-how-to-feed-a-board-to-claude">4.3 How to feed a board to Claude</h3>
+<p>Boards are large HTML files. Give Claude the board <strong>and</strong> the part you want:</p>
+<ul><li>Point to the file: "Read <code>design/boards/Cart.dc.html</code>. Focus on the template inside <code class="nw">&lt;x-dc&gt;</code> and the <code class="nw">Component</code> class at the end."</li><li>Boards use <code class="nw">{{bindings}}</code>, <code class="nw">&lt;sc-if&gt;</code> (conditional) and <code class="nw">&lt;sc-for&gt;</code> (loop) inside <code class="nw">&lt;x-dc&gt;</code> templates, and a <code>class Component extends DCLogic</code> with <code class="nw">renderVals()</code> and <code class="nw">this.setState</code>. Tell Claude: "<code class="nw">sc-if</code> means conditional rendering, <code class="nw">sc-for</code> means map over a list, <code class="nw">renderVals()</code> holds the derived values; translate them to React state and props."</li><li>Add a screenshot: run the board in the browser at 1440 and 390, take screenshots, and drag them into the Claude prompt (or give the path). Screenshots plus markup give the best results.</li><li>Name the component and its states from section 1.3, and paste the matching section of <code class="nw">components.md</code>.</li><li>Ask for the markup first, then behaviour, then responsive checks, in that order.</li></ul>
+<h3 id="4-4-a-prompt-per-milestone">4.4 A prompt per milestone</h3>
+<p>Run one milestone per branch. Paste the prompt, review the plan Claude proposes, then let it build.</p>
+<p><strong>M1. Foundation (day 1)</strong></p>
+<div class="callout">Read CLAUDE.md and design/handoff/developer-guide.md sections 1.2 and 3. Set up Tailwind with the hc tokens from section 1.2 (update tailwind.config.ts and src/styles/globals.css), Inter font, focus-visible rules, the folder structure from 3.2, and the TypeScript models and Zod schemas from 3.4 in src/lib/models. Add Vitest, Testing Library, Playwright with projects for 360, 390, 768, 1024, 1280, 1440 and 1920, and axe-core. Do not build pages yet. Plan first.</div>
+<p><strong>M2. UI kit (days 2–3)</strong></p>
+<div class="callout">Using design/boards/StyleGuide.dc.html and design/handoff/components.md, build src/components/ui: Button (primary, secondary, soft, ghost; 44/50/54), Input, Select, Textarea, Checkbox, Radio, Badge, StatusPill, Dialog, BottomSheet, Toast, Tabs, Accordion, Breadcrumb, Pagination, EmptyState, Skeleton. Every state listed in the guide, keyboard support, focus rings. Add a /dev/kit page that shows every component and state, and a Playwright + axe test for it.</div>
+<p><strong>M3. Layout shell and cart drawer (days 4–5)</strong></p>
+<div class="callout">Build Header (3 desktop rows, 4 phone rows), ServiceTabs, CategoryBar with MegaMenu, LocationPicker, SearchBar with suggestions, BottomNav, Footer, and CartDrawer in app/layout.tsx, following design/boards/Main.dc.html and MHome.dc.html. The cart drawer must open from the header on every page: persistent 420 px rail at &gt;= 1280, sheet below, full screen on phones. Cart state is a Zustand store with Store and Lab tabs (types in src/lib/models). No horizontal scroll at any width.</div>
+<p><strong>M4. Store: home, category, product (week 2)</strong></p>
+<div class="callout">Build /, /store, /category/[slug] and /product/[id]/[slug] from Main, Store, Category, Product and HealthProduct boards. Use the JSON files in design/data (CategoryPage, Product) as mock API responses behind src/lib/api. ProductCard: Add on medicine opens SelectQuantity (options from packInfo, up to maxPacks), then a stepper with the count in red; other products add 1. Shelves with arrow buttons, grids with View more. Unit-test the quantity label builder.</div>
+<p><strong>M5. Lab (week 3)</strong></p>
+<div class="callout">Build /lab-test, /lab-test/category/[slug] and /lab-test/[id]/[slug] from LabTests, LabCategory and LabTestDetail (and M* boards). CentrePicker: nothing pre-selected, A–Z default sort, sort by price or distance on request, search when more than 4 centres, unavailable centres muted with the reason in words. Lab cart lines have a patient count 1–5. One centre per Lab order: choosing a centre applies to all lab lines and re-checks availability.</div>
+<p><strong>M6. Cart and checkout (week 3–4)</strong></p>
+<div class="callout">Build /cart and /checkout from Cart, MCart, Checkout and MCheckout. Two separate orders (StoreOrder, LabOrder) from one checkout. One prescription upload for the Store order when any line is Rx. App-style address rows. Lab: centre, collection type, slot, patient names for each patient count. Payment: only Online Payment (default) and Cash On Delivery. One note per order. POST /api/v1/checkout as in section 3.5 with server-side validation, then /payment/[orderId]. Write Playwright tests for the whole flow at 390 and 1440.</div>
+<p><strong>M7. Doctors, account, orders (week 4–5)</strong></p>
+<div class="callout">Build /doctors, /doctors/[id], /home-call, /login (phone OTP), /account/[section], /orders/[id], /track/[id] and /notifications from the matching boards. Sign-up creates an account profile only, never a patient. Order list has Store / Lab / Doctor tabs and status filters.</div>
+<p><strong>M8. Content, SEO and hardening (week 5–6)</strong></p>
+<div class="callout">Build the content and legal pages, NotFound, metadata, sitemap, robots, Open Graph, JSON-LD (Product, BreadcrumbList, FAQPage). Run the QA checklist in developer-guide.md section 7 and fix every failure. Report what is left.</div>
+<h3 id="4-5-reviewing-claude-s-work">4.5 Reviewing Claude's work</h3>
+<ul><li><strong>Read the plan before the code.</strong> Ask "Plan only, no edits" for anything larger than a component. Reject plans that touch unrelated files.</li><li><strong>Read every diff.</strong> In the terminal Claude shows each edit before applying it; in VS Code use the diff view. Do not accept edits you do not understand: ask "Explain this change".</li><li><strong>Make it prove it.</strong> Ask Claude to run the check command and paste the output. Run the app yourself at 390 and 1440 and compare with the board side by side.</li><li><strong>Check the rules.</strong> For any cart, lab or checkout change, walk through the 9 behaviour rules in section 2 by hand.</li><li><strong>Watch for:</strong> invented API fields, hard-coded prices or thresholds, colours outside the tokens, <code class="nw">outline: none</code>, missing loading / error states, a provider shown first, text below 12 px.</li><li><strong>Undo safely.</strong> Commit before each milestone prompt; if a result is wrong, <code class="nw">git restore .</code> or <code class="nw">git reset --hard HEAD</code> on your feature branch and re-prompt with what was wrong.</li></ul>
+<h3 id="4-6-subagents-and-code-review">4.6 Subagents and /code-review</h3>
+<ul><li><strong>Subagents</strong> let Claude hand a focused job to a separate helper with its own context. Useful jobs here: "explore the Cart board and list every state", "write Playwright tests for checkout", "audit all components for 44 px targets". Ask in plain words: "Use a subagent to …". You can also save reusable ones in <code class="nw">.claude/agents/</code> (for example a <code class="nw">board-reader</code> that only reads boards and returns a component and state list, or an <code class="nw">a11y-auditor</code>).</li><li>**<code class="nw">/code-review</code>** reviews your current changes (or a pull request) for bugs. Run it before every pull request; fix real findings, and reply to the rest with a reason. Add "check the 9 behaviour rules in CLAUDE.md" to the request.</li><li>**<code class="nw">/security-review</code>** before launch and after any auth, payment or upload change.</li><li>Keep a human reviewer on every pull request. AI review is an extra pair of eyes, not the approval.</li></ul>
+<h3 id="4-7-git-workflow">4.7 Git workflow</h3>
+<ol><li><code class="nw">main</code> is always deployable. Protect it: pull requests only, CI must pass (lint, type check, unit, Playwright, axe).</li><li>One branch per milestone or feature: <code class="nw">feat/m3-cart-drawer</code>, <code class="nw">fix/lab-centre-sort</code>.</li><li>Commit small and often with clear messages ("Add CentrePicker with neutral A–Z sort"). Ask Claude to commit only when you have reviewed the diff.</li><li>Open a pull request with: the board name, screenshots at 390 and 1440, the rules touched, test output.</li><li>Never commit <code class="nw">.env*</code>, API keys, gateway credentials or real customer data. Add them to <code class="nw">.gitignore</code> on day 1.</li><li>Tag releases (<code class="nw">v0.1-store</code>, <code class="nw">v0.2-lab</code>, …) and deploy a preview for each pull request (for example on Vercel) so the boss can review on a phone.</li></ol>
+<hr>
+<h2 id="5-figma-import-workflow-and-dev-mode">5. Figma import workflow and Dev Mode</h2>
+<p>The boards are built Figma-ready: flex / grid layout, real text, token colours, no text in images.</p>
+<ol><li><strong>Import a board.</strong> Open the board in the browser at the target width (1440 desktop, 390 phone). Use an HTML-to-Figma importer (the Figma plugin "html.to.design" or the Figma MCP capture from Claude) and import one board per frame. Name frames after the board (<code class="nw">Cart / 1440</code>, <code class="nw">MCart / 390</code>).</li><li><strong>Clean up.</strong> Turn imported flex containers into Auto layout if the importer did not; check text styles map to Inter sizes from section 1.2.</li><li><strong>Variables.</strong> Create a Figma variable collection <code class="nw">hc</code> with the colour tokens (same names as Tailwind), number variables for spacing and radius, and text styles H1, H2, H3, Body, UI, Small, Label. Bind imported layers to them (select by colour → apply variable).</li><li><strong>Components.</strong> Turn repeated parts into Figma components with variants that match section 1.3 states (for example <code class="nw">ProductCard</code> with <code>state=default | in-cart | out-of-stock</code>, <code class="nw">rx=true | false</code>).</li><li><strong>Dev Mode.</strong> Developers open the Figma file in Dev Mode to inspect spacing, variables and assets. Mark frames <strong>Ready for dev</strong> only after the studio signs off. Link each Figma component to its React component with Code Connect so Dev Mode shows the real import and props.</li><li><strong>Single source of truth.</strong> When a design changes, update Figma and the board, then note it in the changelog (<code>http://&lt;preview-host&gt;/agency/changes.html</code>). Code follows Figma / boards, never the other way round.</li><li>Product photos in imports are placeholders (section 6); do not publish the Figma file publicly with them.</li></ol>
+<hr>
+<h2 id="6-replace-before-launch">6. Replace before launch</h2>
+<p><strong>Every item in this list must be done before the site goes live.</strong></p>
+<p>Content and images</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span><strong>Every product photo, product name, price, MRP, discount, rating, review count and brand panel in the boards and in the JSON reference data is a placeholder.</strong> The reference data was collected from a public site for layout only. Some image URLs point to another company's CDN: never hot-link them. Replace all of them with Health Connect's own catalogue data and own (or licensed) photography from the catalogue API.</li><li><span class="box" aria-hidden="true"></span>Lab test names, prices, report times, "booked" counts and the list of lab partners: replace with contracted partners and their real prices. Partners are listed A–Z with no highlight.</li><li><span class="box" aria-hidden="true"></span>Category tiles, concern tiles and brand panels: replace placeholder images with own artwork (same slots).</li><li><span class="box" aria-hidden="true"></span>Banner copy and offers: confirm every claim ("Save up to 10%", delivery times) with the business.</li><li><span class="box" aria-hidden="true"></span>Doctors, patients, reviews, names, phone numbers and IDs shown in the boards are samples. Never use any real person's data from the training video or anywhere else.</li><li><span class="box" aria-hidden="true"></span>Remove any remaining "Farazy" defaults found in older handoff files and boards (see remaining issues in the status page).</li></ul>
+<p>Legal</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Terms, Privacy, Refund, Delivery and Policies text reviewed by a Bangladeshi lawyer (Digital Commerce Operation Guidelines, Drugs and Cosmetics Act 2023, data protection).</li><li><span class="box" aria-hidden="true"></span>Trade licence and copyright line in the footer confirmed. <strong>No drug licence shown</strong> (client decision).</li><li><span class="box" aria-hidden="true"></span>Prescription handling: pharmacist review process, record keeping and consent text approved.</li><li><span class="box" aria-hidden="true"></span>Cookie / tracking consent text.</li></ul>
+<p>Payments</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Online Payment gateway contract (for example SSLCOMMERZ, bKash PGW, Nagad, or another approved aggregator) with sandbox and live keys stored only in server environment variables.</li><li><span class="box" aria-hidden="true"></span>Server-to-server payment callback verified (signature / validation API), idempotent, with amount check.</li><li><span class="box" aria-hidden="true"></span>Cash On Delivery rules (areas, maximum amount) set in admin.</li><li><span class="box" aria-hidden="true"></span>Refund flow and refund status shown in Orders.</li></ul>
+<p>Messaging and auth</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>SMS OTP provider (an approved local SMS gateway) with sender ID, rate limiting (for example 3 sends per 10 minutes per phone and per IP), code expiry (5 minutes) and lockout.</li><li><span class="box" aria-hidden="true"></span>Order, lab booking and report-ready SMS templates.</li><li><span class="box" aria-hidden="true"></span>Transactional email (support@healthconnectbd.com) with SPF, DKIM, DMARC.</li></ul>
+<p>Analytics and monitoring</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Analytics (GA4 or similar) with e-commerce events: view_item, add_to_cart, begin_checkout, purchase (Store and Lab separately). Only after consent.</li><li><span class="box" aria-hidden="true"></span>Error monitoring (for example Sentry) and uptime checks.</li><li><span class="box" aria-hidden="true"></span>Meta / Google ads pixels only if the business approves, behind consent.</li></ul>
+<p>SEO</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Unique <code class="nw">&lt;title&gt;</code> and meta description per page; canonical URLs; <code class="nw">sitemap.xml</code>, <code class="nw">robots.txt</code>.</li><li><span class="box" aria-hidden="true"></span>JSON-LD: Organization, Product (with real price and availability), BreadcrumbList, FAQPage.</li><li><span class="box" aria-hidden="true"></span>Open Graph images (own artwork).</li><li><span class="box" aria-hidden="true"></span>Category About text and FAQ reviewed for accuracy (they are drafts).</li><li><span class="box" aria-hidden="true"></span>301 redirects from any old site URLs.</li></ul>
+<p>Settings that must come from admin, never hard-coded</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Free-delivery threshold, delivery fee, home collection fee, COD limits, max packs per medicine, max patients per test (5).</li></ul>
+<hr>
+<h2 id="7-qa-checklist-and-definition-of-done">7. QA checklist and definition of done</h2>
+<h3 id="7-1-qa-checklist-per-page">7.1 QA checklist (per page)</h3>
+<p>Visual and responsive</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Matches the board at 1440 and 390 (side-by-side screenshots in the pull request).</li><li><span class="box" aria-hidden="true"></span>No horizontal scroll at 360, 390, 768, 1024, 1280, 1440, 1920 (Playwright: <code>document.documentElement.scrollWidth &lt;= innerWidth</code>).</li><li><span class="box" aria-hidden="true"></span>Only token colours; red only on cart, logo, quantity counts.</li><li><span class="box" aria-hidden="true"></span>No text below 12 px; no text inside images.</li></ul>
+<p>Accessibility</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>axe-core: zero serious or critical issues.</li><li><span class="box" aria-hidden="true"></span>Everything works with the keyboard only (Tab, Shift+Tab, Enter, Space, Esc, arrows in menus and radio groups); focus ring always visible; focus returns to the trigger when a dialog closes.</li><li><span class="box" aria-hidden="true"></span>Touch targets at least 44 × 44 on phones.</li><li><span class="box" aria-hidden="true"></span>Contrast AA (4.5:1 text, 3:1 large text and controls).</li><li><span class="box" aria-hidden="true"></span>Images have meaningful <code class="nw">alt</code>; icons are <code class="nw">aria-hidden</code>; live counts use <code class="nw">aria-live</code>.</li></ul>
+<p>Behaviour (section 2)</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Medicine Add opens Select quantity; count shows in red; header cart count updates.</li><li><span class="box" aria-hidden="true"></span>Cart drawer opens from the header on this page.</li><li><span class="box" aria-hidden="true"></span>Store and Lab create separate orders with separate numbers.</li><li><span class="box" aria-hidden="true"></span>One prescription upload for an Rx Store order; checkout blocked without it (or the agreed alternative).</li><li><span class="box" aria-hidden="true"></span>Only Online Payment and Cash On Delivery.</li><li><span class="box" aria-hidden="true"></span>One note per order, 300 characters max.</li><li><span class="box" aria-hidden="true"></span>Address shown as one row with Change.</li><li><span class="box" aria-hidden="true"></span>Lab: no centre pre-selected; A–Z order; one centre for the whole order; unavailable tests explained.</li><li><span class="box" aria-hidden="true"></span>Patients 1–5 per test, price multiplied.</li></ul>
+<p>Content and rules</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>English only; no reference-site name or logo; no "Farazy" highlight; no "999"; no drug licence.</li><li><span class="box" aria-hidden="true"></span>Loading, empty and error states present for every data area.</li></ul>
+<p>Performance and SEO</p>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Lighthouse (mobile): Performance ≥ 85, Accessibility ≥ 95, Best Practices ≥ 95, SEO ≥ 95.</li><li><span class="box" aria-hidden="true"></span>LCP &lt; 2.5 s on 4G, CLS &lt; 0.1; images via <code class="nw">next/image</code> with sizes.</li><li><span class="box" aria-hidden="true"></span>Title, description, canonical and JSON-LD present.</li></ul>
+<h3 id="7-2-definition-of-done-per-feature-pull-request">7.2 Definition of done (per feature / pull request)</h3>
+<p>A feature is done when <strong>all</strong> of these are true:</p>
+<ol><li>It matches the board(s) at 390 and 1440 and works at all seven widths.</li><li>All states from section 1.3 for its components exist (including loading, empty, error).</li><li>The behaviour rules it touches (section 2) pass, with a Playwright test for each.</li><li><code class="nw">npm run lint</code>, <code class="nw">tsc --noEmit</code>, unit tests, Playwright and axe pass in CI.</li><li><code class="nw">/code-review</code> was run and its real findings fixed; a human reviewer approved.</li><li>No placeholders from section 6 are introduced into production config or data.</li><li>Screenshots and the board name are in the pull request description; the changelog is updated if the design changed.</li></ol>
+<hr>
+<h2 id="appendix-open-items-in-the-design-as-of-5-december-2026">Appendix: open items in the design (as of 5 December 2026)</h2>
+<p>From Jamil's audit (<code class="nw">arogga-requirements.md</code>, 84 requirements). The design round in progress today addresses the most visible ones; this list will be refreshed at the end of the round.</p>
+<ul><li><strong>R034 / R083 (blocker):</strong> remove any pre-selected or first-listed centre in the Book test popup, cart, phone cart and lab test detail. Build rule 7 regardless of what an older board shows.</li><li><strong>R044:</strong> lab sub-navigation on phones (being fixed).</li><li><strong>R003 / R004 / R005:</strong> full 12-department category bar and mega menus (being finalised).</li><li><strong>R012–R015:</strong> 12 category homes (being finalised by Arif).</li><li><strong>R006 / lab category list:</strong> being finalised by Mitu.</li><li><strong>R057:</strong> product ratings and reviews section (not yet designed).</li><li><strong>R060–R063:</strong> cart drawer on every page with Store / Lab tabs, select all, sticky footer (in progress).</li><li><strong>R069:</strong> order list with Store / Lab / Doctor tabs and type / status filters.</li><li><strong>R084:</strong> one consistent header on every board.</li><li>Older handoff files (<code class="nw">components.md</code> [27] DiagnosticCenterPicker, [38], [39], Round 5 cart rail notes) still describe a Farazy default centre and a sample free-delivery value of 999. <strong>Both are superseded by this guide.</strong></li></ul>
+
+</main>
+</div>
+</body>
+</html>

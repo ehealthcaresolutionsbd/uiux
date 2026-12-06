@@ -1,0 +1,47 @@
+{
+ "id": "pm",
+ "log": [
+  {
+   "t": "2026-12-05T06:08:14.508Z",
+   "msg": "Kick-off: client wants every shop page to follow Arogga, in our colours, ready for Figma"
+  },
+  {
+   "t": "2026-12-05T06:10:11.057Z",
+   "msg": "Brief sent to 7 team members. Nadia builds the studio view, Rafi and Tania study 13 Arogga pages"
+  },
+  {
+   "t": "2026-12-05T06:18:57.943Z",
+   "msg": "Client added the Arogga training video (watched: 59 frames) and a new team member, Jamil, to audit what we still miss"
+  },
+  {
+   "t": "2026-12-05T06:56:09.102Z",
+   "msg": "Research and requirements audit done (84 requirements). Studio restarted after an interruption; Arif and Mitu pick up from their work on disk"
+  },
+  {
+   "t": "2026-12-05T07:06:49.283Z",
+   "msg": "Boss meeting at 3 PM. Known gaps split across Shuvo, Rumana, Tanvir and Lamia so fixes run in parallel with design"
+  },
+  {
+   "t": "2026-12-05T07:09:06.306Z",
+   "msg": "Boss moved the deadline to 2:30 PM. 13 people now; fixes run alongside design, PM will cut anything unfinished at 2:20 and report"
+  },
+  {
+   "t": "2026-12-05T07:09:37.319Z",
+   "msg": "Boss: lab and doctor can wait. Paused Mitu and Shuvo so Arif, Rumana, Tanvir and Lamia get the build time"
+  },
+  {
+   "t": "2026-12-05T07:17:13.895Z",
+   "msg": "Boss: the new desktop header (Account, Orders, Inbox, Cart + 12 departments) is final. Locked a copy; no more header redesign"
+  },
+  {
+   "t": "2026-12-05T07:19:47.446Z",
+   "msg": "Rumana/Lamia stopped. Arif, Tanvir, Faria, QA continue"
+  }
+ ],
+ "deliverables": [],
+ "state": "working",
+ "progress": 75,
+ "task": "Category + product pages only; header & cart locked",
+ "started": "2026-12-05T06:08:14.508Z",
+ "updated": "2026-12-05T07:19:47.446Z"
+}

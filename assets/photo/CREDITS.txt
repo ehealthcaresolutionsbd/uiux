@@ -1,0 +1,36 @@
+﻿Photos from Unsplash (Unsplash License: free for commercial use, no attribution required). Placeholders until the backend supplies real product images.
+
+thermo.jpg  https://unsplash.com/photos/1594790628624-9e563bea851d
+bp.jpg  https://unsplash.com/photos/1700832082200-af7deeb63d9b
+meter.jpg  https://unsplash.com/photos/1714642596931-2293df25c4a3
+strips.jpg  https://unsplash.com/photos/1683727186226-910f31a9da45
+lancet.jpg  https://unsplash.com/photos/1684157127180-f7ffd7b67db9
+kit.jpg  https://unsplash.com/photos/1765996796562-ce301df337a0
+san.jpg  https://unsplash.com/photos/1608564348103-2b78891150cf
+tin.jpg  https://unsplash.com/photos/1774793476275-6405438753d6
+omega.jpg  https://unsplash.com/photos/1670850756988-a1943aa0e554
+vit.jpg  https://unsplash.com/photos/1763667926453-6a992d38ac43
+diaper.jpg  https://unsplash.com/photos/1584839404042-8bc21d240e91
+lotion.jpg  https://unsplash.com/photos/1725172045178-8b473f694454
+wipes.jpg  https://unsplash.com/photos/1584743578805-d7991ca2d5d4
+fbottle.jpg  https://unsplash.com/photos/1635258559918-ed56f88004de
+spf.jpg  https://unsplash.com/photos/1738721796993-5f42d9315689
+fwash.jpg  https://unsplash.com/photos/1746227638992-50b1e1e0d96b
+tpaste.jpg  https://unsplash.com/photos/1588774583125-bac783343696
+shampoo.jpg  https://unsplash.com/photos/1747858989102-cca0f4dc4a11
+bandage.jpg  https://unsplash.com/photos/1635091237278-a882f31bc310
+tube1.jpg  https://unsplash.com/photos/1639772823849-6efbd173043c
+tube2.jpg  https://unsplash.com/photos/1579154341184-22069e4614d2
+tube3.jpg  https://unsplash.com/photos/1631557675464-77cf8f0d9426
+tube4.jpg  https://unsplash.com/photos/1663354863356-18a03be40a53
+collect.jpg  https://unsplash.com/photos/1577395749293-78d2d09d1812
+consult.jpg  https://unsplash.com/photos/1758691461957-474a7686e388
+consult2.jpg  https://unsplash.com/photos/1631217868264-e5b90bb7e133
+video.jpg  https://unsplash.com/photos/1758691461932-d0aa0ebf6b31
+women.jpg  https://unsplash.com/photos/1631815590058-860e4f83c1e8
+men.jpg  https://unsplash.com/photos/1758691462878-6edc3d3da1be
+senior.jpg  https://unsplash.com/photos/1554331292-735256644d5f
+heart.jpg  https://unsplash.com/photos/1624727828489-a1e03b79bba8
+diab.jpg  https://unsplash.com/photos/1684157127180-f7ffd7b67db9
+life.jpg  https://unsplash.com/photos/1494390248081-4e521a5940db
+pharmacy.jpg  https://unsplash.com/photos/1611072965169-e1534f6f300c

@@ -1,0 +1,620 @@
+- generic [ref=f17e1]:
+  - generic [ref=f17e2]:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f17e3]:
+      - generic [ref=f17e9]:
+        - generic [ref=f17e10]:
+          - link [ref=f17e12] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f17e14]
+          - tablist [ref=f17e23]:
+            - link "My Apps" [ref=f17e24] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f17e28] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f17e32] [cursor=pointer]
+            - tab "Tools" [selected] [ref=f17e38] [cursor=pointer]
+            - tab "Support" [ref=f17e44] [cursor=pointer]
+        - generic [ref=f17e50]:
+          - generic [ref=f17e51]:
+            - generic [ref=f17e52]: Search input
+            - textbox "Search input" [ref=f17e68]:
+              - /placeholder: Search...
+          - link [ref=f17e71] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f17e76] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f17e81]
+      - generic [ref=f17e87]:
+        - generic [ref=f17e88]: Graph API Explorer
+        - generic [ref=f17e95]:
+          - generic [ref=f17e96]:
+            - generic [ref=f17e97]:
+              - button "Favorites" [ref=f17e99] [cursor=pointer]
+              - generic [ref=f17e106]:
+                - generic [ref=f17e108]:
+                  - generic [ref=f17e109]: HTTP method
+                  - combobox "HTTP method GET" [ref=f17e119] [cursor=pointer]:
+                    - generic [ref=f17e120]: GET
+                - generic [ref=f17e131]:
+                  - link "← graph." [ref=f17e132] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=f17e134]:
+                    - generic [ref=f17e135]: Graph domain
+                    - combobox "Graph domain .facebook.com/" [ref=f17e145] [cursor=pointer]:
+                      - generic [ref=f17e146]: .facebook.com/
+                - generic [ref=f17e157]:
+                  - generic [ref=f17e158]: API version
+                  - combobox "API version v27.0" [ref=f17e168] [cursor=pointer]:
+                    - generic [ref=f17e169]: v27.0
+                - generic [ref=f17e179]: /
+                - generic [ref=f17e180]:
+                  - combobox [expanded] [active] [ref=f17e183]: me/accounts?fields=id,name,tasks&limit=50
+                  - button "Remove" [ref=f17e184] [cursor=pointer]
+                - generic [ref=f17e186] [cursor=pointer]
+            - button "Submit" [ref=f17e188] [cursor=pointer]
+          - generic [ref=f17e194]:
+            - generic [ref=f17e198]:
+              - generic:
+                - generic:
+                  - list
+            - generic [ref=f17e199]:
+              - generic [ref=f17e204]:
+                - generic:
+                  - generic:
+                    - button "Learn about this new feature" [ref=f17e205] [cursor=pointer]
+                    - button "Close popup and return" [ref=f17e207] [cursor=pointer]
+                - generic [ref=f17e214]:
+                  - button "Copy Debug Information" [ref=f17e215]:
+                    - button "Copy Debug Information" [disabled] [ref=f17e217]
+                  - button "Get Code" [disabled] [ref=f17e222]
+                  - button "Save Session" [disabled] [ref=f17e229]
+              - generic [ref=f17e239]:
+                - heading "Access Token" [level=4] [ref=f17e240]
+                - generic [ref=f17e242]:
+                  - generic [ref=f17e243]:
+                    - generic [ref=f17e245]:
+                      - generic [ref=f17e246]: Access Token
+                      - textbox "Access Token" [ref=f17e262]: EAAQTZBUVXoHwBTHsQeFZAS0eUmQ7exnsZATZCC8xbsdYReXpgzDGNknOosUDEqHE4tAtWSjFVhYOUvXFey3FyvWi5jxxN6tRzBERqGbHqqsPjZBKr5rh9QZC7X5oPK2aZCskM9AxoE9qTZA4M4x7R7QTvK7ZCMwYQoymkeldBKRZBjkuhWfbDcOS1lxCyQWaNYxPXTFsqVAH5d5UZBO8gvQ86DBFZCVH13kvBr2q8f9N8191wrrYDBbZAZBdxELwTK3nzD5orZAaN7cgHgZCWiBZCtW86ZAFjjQYxXlbatMZBGxzJZBb4AZDZD
+                    - button "Copy Token" [ref=f17e264] [cursor=pointer]
+                    - generic [ref=f17e585] [cursor=pointer]
+                  - button "Generate Access Token" [ref=f17e272] [cursor=pointer]
+                - generic [ref=f17e277]: Meta App
+                - generic [ref=f17e278]:
+                  - generic [ref=f17e279]: Meta App
+                  - combobox "Meta App BNN Asia Autopilot" [ref=f17e289] [cursor=pointer]:
+                    - generic [ref=f17e290]: BNN Asia Autopilot
+                - generic [ref=f17e300]: User or Page
+                - generic [ref=f17e301]:
+                  - generic:
+                    - generic:
+                      - button "Learn about this new feature" [ref=f17e302] [cursor=pointer]
+                      - button "Close popup and return" [ref=f17e304] [cursor=pointer]
+                  - generic [ref=f17e305]:
+                    - generic [ref=f17e306]: Get Token
+                    - combobox "Get Token User Token" [ref=f17e316] [cursor=pointer]:
+                      - generic [ref=f17e317]: User Token
+                  - generic [ref=f17e586]:
+                    - button "Previous" [disabled] [ref=f17e587]
+                    - button "Next" [disabled] [ref=f17e592]
+                - generic [ref=f17e600]:
+                  - radio "Permissions" [checked] [disabled] [ref=f17e601]
+                  - radio "Configurations" [disabled] [ref=f17e604]
+                - generic [ref=f17e339]:
+                  - heading "Permissions Find out more about login permissions Reset Clear" [level=4] [ref=f17e608]:
+                    - text: Permissions
+                    - link "Find out more about login permissions" [ref=f17e609] [cursor=pointer]:
+                      - /url: /docs/facebook-login/permissions/
+                    - generic [ref=f17e612]:
+                      - button "Reset" [ref=f17e614] [cursor=pointer]
+                      - button "Clear" [ref=f17e618] [cursor=pointer]
+                  - list [ref=f17e622]:
+                    - listitem [ref=f17e623]:
+                      - generic [ref=f17e625]:
+                        - button [ref=f17e626] [cursor=pointer]
+                        - text: pages_show_list
+                    - listitem [ref=f17e628]:
+                      - generic [ref=f17e630]:
+                        - button [ref=f17e631] [cursor=pointer]
+                        - text: business_management
+                    - listitem [ref=f17e633]:
+                      - generic [ref=f17e635]:
+                        - button [ref=f17e636] [cursor=pointer]
+                        - text: pages_read_engagement
+                    - listitem [ref=f17e638]:
+                      - generic [ref=f17e640]:
+                        - button [ref=f17e641] [cursor=pointer]
+                        - text: pages_read_user_content
+                    - listitem [ref=f17e643]:
+                      - generic [ref=f17e645]:
+                        - button [ref=f17e646] [cursor=pointer]
+                        - text: pages_manage_posts
+                    - listitem [ref=f17e648]:
+                      - generic [ref=f17e650]:
+                        - button [ref=f17e651] [cursor=pointer]
+                        - text: pages_manage_engagement
+                  - generic:
+                    - generic:
+                      - button "Learn about this new feature" [ref=f17e653] [cursor=pointer]
+                      - button "Close popup and return" [ref=f17e655] [cursor=pointer]
+                  - combobox [ref=f17e659]
+                  - generic [ref=f17e660]:
+                    - generic [ref=f17e661]: Permissions
+                    - combobox "Permissions 6 options selected" [ref=f17e671] [cursor=pointer]:
+                      - generic [ref=f17e672]: 6 options selected
+      - contentinfo [ref=f17e385]:
+        - generic [ref=f17e386]:
+          - separator [aria-hidden] [ref=f17e387]
+          - generic [ref=f17e389]:
+            - generic [ref=f17e391]:
+              - generic [ref=f17e393]:
+                - img "Meta" [ref=f17e395]
+                - list [ref=f17e397]:
+                  - listitem [ref=f17e398]:
+                    - link "Facebook" [ref=f17e399] [cursor=pointer]:
+                      - /url: https://www.facebook.com/MetaforDevelopers
+                  - listitem [ref=f17e402]:
+                    - link "Instagram" [ref=f17e403] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Fmetafordevelopers%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH14Gv_DAsmfK6WvM9M1ORiGiC6lYnyJHvGj0qUBKpN7UEkC7-X_VY0YrTbpd_aem_Re7XdXT4E0WASrcjJKGnZQ&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                  - listitem [ref=f17e408]:
+                    - link "X" [ref=f17e409] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftwitter.com%2Fmetafordevs%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABHwpTQbpBOsNBnJFAPoCwQomNI386ERqauCV26KAs5COG5VkVYxkEz7ZaZ55c_aem_BELnmcfmiwmzAqzjCb36nQ&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                  - listitem [ref=f17e412]:
+                    - link "YouTube" [ref=f17e413] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.youtube.com%2FMetaDevelopers%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH3C4OmwMy_ujoKIHoCtgW3mEJjH64His9TNB2XIZLbZxhc4VU2ZkP7MDvJLj_aem_izPo7Xc8s-gsozLY6pvegg&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+              - generic [ref=f17e417]:
+                - generic [ref=f17e420]:
+                  - heading "Build with Meta" [level=2] [ref=f17e421]
+                  - list [ref=f17e424]:
+                    - listitem [ref=f17e425]:
+                      - link "AI" [ref=f17e428] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.llama.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH0F6cc0VwuSIiCZR1UQtQEubhSrLx5DU_qlX7fTm5L3_xFeDqBwvn8hPV3NK_aem_dkra5Vsnx7J_p_OMkHpo7g&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                    - listitem [ref=f17e429]:
+                      - link "Meta Horizon" [ref=f17e432] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fhorizon%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH0zTDjsGBChkIefssMlHtIp5tHdLz4HEydYMm_KcSoTUPiTTFYBw4Qs8SLW6_aem_PQmP-vtWhrmqIxpru_pgPg&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                    - listitem [ref=f17e433]:
+                      - link "Social technologies" [ref=f17e436] [cursor=pointer]:
+                        - /url: /social-technologies/
+                    - listitem [ref=f17e437]:
+                      - link "Wearables" [ref=f17e440] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fwearables%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH3C4OmwMy_ujoKIHoCtgW3mEJjH64His9TNB2XIZLbZxhc4VU2ZkP7MDvJLj_aem_izPo7Xc8s-gsozLY6pvegg&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                - generic [ref=f17e443]:
+                  - heading "News" [level=2] [ref=f17e444]
+                  - list [ref=f17e447]:
+                    - listitem [ref=f17e448]:
+                      - link "Meta for Developers" [ref=f17e451] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fblog%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH94W_xLnoAS1FBrq111Hvt78Znxex7ZShxvOhyomqYRP4R8uhJ23h2OEg_jX_aem_TyLYsujY82g1XdfiBhdO4g&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                    - listitem [ref=f17e452]:
+                      - link "Blog" [ref=f17e455] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f17e456]:
+                      - link "Success stories" [ref=f17e459] [cursor=pointer]:
+                        - /url: /success-stories/
+                - generic [ref=f17e462]:
+                  - heading "Support" [level=2] [ref=f17e463]
+                  - list [ref=f17e466]:
+                    - listitem [ref=f17e467]:
+                      - link "Developer Support" [ref=f17e470] [cursor=pointer]:
+                        - /url: /support/
+                    - listitem [ref=f17e471]:
+                      - link "Bug tool" [ref=f17e474] [cursor=pointer]:
+                        - /url: /support/bugs/
+                    - listitem [ref=f17e475]:
+                      - link "Platform status" [ref=f17e478] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmetastatus.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFGdlA4QzkxUndqYUo1bHRjc3J0YwZhcHBfaWQBMAABH4zF63fMYt1tIXZOvvdr592w_nTx65HW6uQQppmfPpyRq7ANWw5G3EO4vBHC_aem_Yv9mleL3bIdzEkdVSPPb0g&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                    - listitem [ref=f17e479]:
+                      - link "Developer community forum" [ref=f17e482] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/fbdevelopers/
+                    - listitem [ref=f17e483]:
+                      - link "Report an incident" [ref=f17e486] [cursor=pointer]:
+                        - /url: /incident/report/
+                - generic [ref=f17e489]:
+                  - heading "About us" [level=2] [ref=f17e490]
+                  - list [ref=f17e493]:
+                    - listitem [ref=f17e494]:
+                      - link "About" [ref=f17e497] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fabout.fb.com%2F&h=AUBq7sw25mwGpRnz3UXqKExsywBtbj5jxsv7H0ZPpxrcGKVJiG7dStcHX_VRF2YU1yYtquo-lyi62poJ8K4ljvVmqDu1zArQ_JTuS4u1s_mIrJiPq1XWodjw_0pMpFo0qNbXQA
+                    - listitem [ref=f17e498]:
+                      - link "Careers" [ref=f17e501] [cursor=pointer]:
+                        - /url: https://www.facebook.com/careers
+                - generic [ref=f17e504]:
+                  - heading "Terms and policies" [level=2] [ref=f17e505]
+                  - list [ref=f17e508]:
+                    - listitem [ref=f17e509]:
+                      - link "Responsible platform initiatives" [ref=f17e512] [cursor=pointer]:
+                        - /url: /products/responsible-platform-initiatives/
+                    - listitem [ref=f17e513]:
+                      - link "Platform terms" [ref=f17e516] [cursor=pointer]:
+                        - /url: /terms/dfc_platform_terms/
+                    - listitem [ref=f17e517]:
+                      - link "Developer policies" [ref=f17e520] [cursor=pointer]:
+                        - /url: /devpolicy/
+                    - listitem [ref=f17e521]:
+                      - link "Privacy policy" [ref=f17e524] [cursor=pointer]:
+                        - /url: https://www.facebook.com/about/privacy
+                    - listitem [ref=f17e525]:
+                      - link "Cookies" [ref=f17e528] [cursor=pointer]:
+                        - /url: https://www.facebook.com/help/cookies
+            - button "Change language" [ref=f17e534] [cursor=pointer]:
+              - generic [ref=f17e535]: English (US)
+  - generic:
+    - region "Learn about this new feature"
+  - generic:
+    - region "Learn about this new feature"
+  - generic [ref=f17e584]: Found 73 results
+  - generic:
+    - region "Learn about this new feature"
+  - listbox [ref=f17e686]:
+    - generic [ref=f17e690]:
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e691]:
+        - option "about *Returns no data as of April 4, 2018.*" [ref=f17e692] [cursor=pointer]:
+          - generic [ref=f17e696]:
+            - generic [ref=f17e697]: about
+            - generic [ref=f17e698]: "*Returns no data as of April 4, 2018.*"
+      - generic "The age segment for this person expressed as a minimum and maximum age. For example, more than 18, less than 21." [ref=f17e699]:
+        - option "age_range The age segment for this person expressed as a minimum and maximum age. For example, more than 18, less than 21." [ref=f17e700] [cursor=pointer]:
+          - generic [ref=f17e704]:
+            - generic [ref=f17e705]: age_range
+            - generic [ref=f17e706]: The age segment for this person expressed as a minimum and maximum age. For example, more than 18, less than 21.
+      - 'generic "The person''s birthday. This is a fixed format string, like `MM/DD/YYYY`. However, people can control who can see the year they were born separately from the month and day so this string can be only the year (YYYY) or the month + day (MM/DD)" [ref=f17e707]':
+        - 'option "birthday The person''s birthday. This is a fixed format string, like `MM/DD/YYYY`. However, people can control who can see the year they were born separately from the month and day so this string can be only the year (YYYY) or the month + day (MM/DD)" [ref=f17e708] [cursor=pointer]':
+          - generic [ref=f17e712]:
+            - generic [ref=f17e713]: birthday
+            - generic [ref=f17e714]: "The person's birthday. This is a fixed format string, like `MM/DD/YYYY`. However, people can control who can see the year they were born separately from the month and day so this string can be only the year (YYYY) or the month + day (MM/DD)"
+      - generic "The client's Business ID associated with a Business Integration System User." [ref=f17e715]:
+        - option "client_business_id The client's Business ID associated with a Business Integration System User." [ref=f17e716] [cursor=pointer]:
+          - generic [ref=f17e720]:
+            - generic [ref=f17e721]: client_business_id
+            - generic [ref=f17e722]: The client's Business ID associated with a Business Integration System User.
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e723]:
+        - option "education *Returns no data as of April 4, 2018.*" [ref=f17e724] [cursor=pointer]:
+          - generic [ref=f17e728]:
+            - generic [ref=f17e729]: education
+            - generic [ref=f17e730]: "*Returns no data as of April 4, 2018.*"
+      - generic "The User's primary email address listed on their profile. This field will not be returned if no valid email address is available." [ref=f17e731]:
+        - option "email The User's primary email address listed on their profile. This field will not be returned if no valid email address is available." [ref=f17e732] [cursor=pointer]:
+          - generic [ref=f17e736]:
+            - generic [ref=f17e737]: email
+            - generic [ref=f17e738]: The User's primary email address listed on their profile. This field will not be returned if no valid email address is available.
+      - generic "Athletes the User likes." [ref=f17e739]:
+        - option "favorite_athletes Athletes the User likes." [ref=f17e740] [cursor=pointer]:
+          - generic [ref=f17e744]:
+            - generic [ref=f17e745]: favorite_athletes
+            - generic [ref=f17e746]: Athletes the User likes.
+      - generic "Sports teams the User likes." [ref=f17e747]:
+        - option "favorite_teams Sports teams the User likes." [ref=f17e748] [cursor=pointer]:
+          - generic [ref=f17e752]:
+            - generic [ref=f17e753]: favorite_teams
+            - generic [ref=f17e754]: Sports teams the User likes.
+      - generic "The person's first name" [ref=f17e755]:
+        - option "first_name The person's first name" [ref=f17e756] [cursor=pointer]:
+          - generic [ref=f17e760]:
+            - generic [ref=f17e761]: first_name
+            - generic [ref=f17e762]: The person's first name
+      - 'generic "The gender selected by this person, `male` or `female`. If the gender is set to a custom value, this value will be based off of the selected pronoun; it will be omitted if the pronoun is neutral." [ref=f17e763]':
+        - 'option "gender The gender selected by this person, `male` or `female`. If the gender is set to a custom value, this value will be based off of the selected pronoun; it will be omitted if the pronoun is neutral." [ref=f17e764] [cursor=pointer]':
+          - generic [ref=f17e768]:
+            - generic [ref=f17e769]: gender
+            - generic [ref=f17e770]: "The gender selected by this person, `male` or `female`. If the gender is set to a custom value, this value will be based off of the selected pronoun; it will be omitted if the pronoun is neutral."
+      - generic "The person's hometown" [ref=f17e771]:
+        - option "hometown The person's hometown" [ref=f17e772] [cursor=pointer]:
+          - generic [ref=f17e776]:
+            - generic [ref=f17e777]: hometown
+            - generic [ref=f17e778]: The person's hometown
+      - generic "The person's inspirational people" [ref=f17e779]:
+        - option "inspirational_people The person's inspirational people" [ref=f17e780] [cursor=pointer]:
+          - generic [ref=f17e784]:
+            - generic [ref=f17e785]: inspirational_people
+            - generic [ref=f17e786]: The person's inspirational people
+      - generic "Install type" [ref=f17e787]:
+        - option "install_type Install type" [ref=f17e788] [cursor=pointer]:
+          - generic [ref=f17e792]:
+            - generic [ref=f17e793]: install_type
+            - generic [ref=f17e794]: Install type
+      - generic "Is the app making the request installed" [ref=f17e795]:
+        - option "installed Is the app making the request installed" [ref=f17e796] [cursor=pointer]:
+          - generic [ref=f17e800]:
+            - generic [ref=f17e801]: installed
+            - generic [ref=f17e802]: Is the app making the request installed
+      - generic "if the current user is a guest user. should always return false." [ref=f17e803]:
+        - option "is_guest_user if the current user is a guest user. should always return false." [ref=f17e804] [cursor=pointer]:
+          - generic [ref=f17e808]:
+            - generic [ref=f17e809]: is_guest_user
+            - generic [ref=f17e810]: if the current user is a guest user. should always return false.
+      - generic "Facebook Pages representing the languages this person knows" [ref=f17e811]:
+        - option "languages Facebook Pages representing the languages this person knows" [ref=f17e812] [cursor=pointer]:
+          - generic [ref=f17e816]:
+            - generic [ref=f17e817]: languages
+            - generic [ref=f17e818]: Facebook Pages representing the languages this person knows
+      - generic "The person's last name" [ref=f17e819]:
+        - option "last_name The person's last name" [ref=f17e820] [cursor=pointer]:
+          - generic [ref=f17e824]:
+            - generic [ref=f17e825]: last_name
+            - generic [ref=f17e826]: The person's last name
+      - generic "A link to the person's Timeline. The link will only resolve if the person clicking the link is logged into Facebook and is a friend of the person whose profile is being viewed." [ref=f17e827]:
+        - option "link A link to the person's Timeline. The link will only resolve if the person clicking the link is logged into Facebook and is a friend of the person whose profile is being viewed." [ref=f17e828] [cursor=pointer]:
+          - generic [ref=f17e832]:
+            - generic [ref=f17e833]: link
+            - generic [ref=f17e834]: A link to the person's Timeline. The link will only resolve if the person clicking the link is logged into Facebook and is a friend of the person whose profile is being viewed.
+      - 'generic "The person''s current location as entered by them on their profile. This field requires the `user_location` permission." [ref=f17e835]':
+        - 'option "location The person''s current location as entered by them on their profile. This field requires the `user_location` permission." [ref=f17e836] [cursor=pointer]':
+          - generic [ref=f17e840]:
+            - generic [ref=f17e841]: location
+            - generic [ref=f17e842]: "The person's current location as entered by them on their profile. This field requires the `user_location` permission."
+      - generic "What the person is interested in meeting for" [ref=f17e843]:
+        - option "meeting_for What the person is interested in meeting for" [ref=f17e844] [cursor=pointer]:
+          - generic [ref=f17e848]:
+            - generic [ref=f17e849]: meeting_for
+            - generic [ref=f17e850]: What the person is interested in meeting for
+      - generic "The person's middle name" [ref=f17e851]:
+        - option "middle_name The person's middle name" [ref=f17e852] [cursor=pointer]:
+          - generic [ref=f17e856]:
+            - generic [ref=f17e857]: middle_name
+            - generic [ref=f17e858]: The person's middle name
+      - generic "The person's name formatted to correctly handle Chinese, Japanese, or Korean ordering" [ref=f17e859]:
+        - option "name_format The person's name formatted to correctly handle Chinese, Japanese, or Korean ordering" [ref=f17e860] [cursor=pointer]:
+          - generic [ref=f17e864]:
+            - generic [ref=f17e865]: name_format
+            - generic [ref=f17e866]: The person's name formatted to correctly handle Chinese, Japanese, or Korean ordering
+      - generic "The person's payment pricepoints" [ref=f17e867]:
+        - option "payment_pricepoints The person's payment pricepoints" [ref=f17e868] [cursor=pointer]:
+          - generic [ref=f17e872]:
+            - generic [ref=f17e873]: payment_pricepoints
+            - generic [ref=f17e874]: The person's payment pricepoints
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e875]:
+        - option "political *Returns no data as of April 4, 2018.*" [ref=f17e876] [cursor=pointer]:
+          - generic [ref=f17e880]:
+            - generic [ref=f17e881]: political
+            - generic [ref=f17e882]: "*Returns no data as of April 4, 2018.*"
+      - generic "The profile picture URL of the Messenger user. The URL will expire." [ref=f17e883]:
+        - option "profile_pic The profile picture URL of the Messenger user. The URL will expire." [ref=f17e884] [cursor=pointer]:
+          - generic [ref=f17e888]:
+            - generic [ref=f17e889]: profile_pic
+            - generic [ref=f17e890]: The profile picture URL of the Messenger user. The URL will expire.
+      - generic "The person's favorite quotes" [ref=f17e891]:
+        - option "quotes The person's favorite quotes" [ref=f17e892] [cursor=pointer]:
+          - generic [ref=f17e896]:
+            - generic [ref=f17e897]: quotes
+            - generic [ref=f17e898]: The person's favorite quotes
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e899]:
+        - option "relationship_status *Returns no data as of April 4, 2018.*" [ref=f17e900] [cursor=pointer]:
+          - generic [ref=f17e904]:
+            - generic [ref=f17e905]: relationship_status
+            - generic [ref=f17e906]: "*Returns no data as of April 4, 2018.*"
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e907]:
+        - option "religion *Returns no data as of April 4, 2018.*" [ref=f17e908] [cursor=pointer]:
+          - generic [ref=f17e912]:
+            - generic [ref=f17e913]: religion
+            - generic [ref=f17e914]: "*Returns no data as of April 4, 2018.*"
+      - generic "The time that the shared login needs to be upgraded to Business Manager by" [ref=f17e915]:
+        - option "shared_login_upgrade_required_by The time that the shared login needs to be upgraded to Business Manager by" [ref=f17e916] [cursor=pointer]:
+          - generic [ref=f17e920]:
+            - generic [ref=f17e921]: shared_login_upgrade_required_by
+            - generic [ref=f17e922]: The time that the shared login needs to be upgraded to Business Manager by
+      - generic "Shortened, locale-aware name for the person" [ref=f17e923]:
+        - option "short_name Shortened, locale-aware name for the person" [ref=f17e924] [cursor=pointer]:
+          - generic [ref=f17e928]:
+            - generic [ref=f17e929]: short_name
+            - generic [ref=f17e930]: Shortened, locale-aware name for the person
+      - generic "The person's significant other" [ref=f17e931]:
+        - option "significant_other The person's significant other" [ref=f17e932] [cursor=pointer]:
+          - generic [ref=f17e936]:
+            - generic [ref=f17e937]: significant_other
+            - generic [ref=f17e938]: The person's significant other
+      - generic "Sports played by the person" [ref=f17e939]:
+        - option "sports Sports played by the person" [ref=f17e940] [cursor=pointer]:
+          - generic [ref=f17e944]:
+            - generic [ref=f17e945]: sports
+            - generic [ref=f17e946]: Sports played by the person
+      - generic "Whether the user can add a Donate Button to their Live Videos" [ref=f17e947]:
+        - option "supports_donate_button_in_live_video Whether the user can add a Donate Button to their Live Videos" [ref=f17e948] [cursor=pointer]:
+          - generic [ref=f17e952]:
+            - generic [ref=f17e953]: supports_donate_button_in_live_video
+            - generic [ref=f17e954]: Whether the user can add a Donate Button to their Live Videos
+      - generic "A token that is the same across a business's apps. Access to this token requires that the person be logged into your app or have a role on your app. This token will change if the business owning the app changes" [ref=f17e955]:
+        - option "token_for_business A token that is the same across a business's apps. Access to this token requires that the person be logged into your app or have a role on your app. This token will change if the business owning the app changes" [ref=f17e956] [cursor=pointer]:
+          - generic [ref=f17e960]:
+            - generic [ref=f17e961]: token_for_business
+            - generic [ref=f17e962]: A token that is the same across a business's apps. Access to this token requires that the person be logged into your app or have a role on your app. This token will change if the business owning the app changes
+      - generic "Video upload limits" [ref=f17e963]:
+        - option "video_upload_limits Video upload limits" [ref=f17e964] [cursor=pointer]:
+          - generic [ref=f17e968]:
+            - generic [ref=f17e969]: video_upload_limits
+            - generic [ref=f17e970]: Video upload limits
+      - generic "*Returns no data as of April 4, 2018.*" [ref=f17e971]:
+        - option "website *Returns no data as of April 4, 2018.*" [ref=f17e972] [cursor=pointer]:
+          - generic [ref=f17e976]:
+            - generic [ref=f17e977]: website
+            - generic [ref=f17e978]: "*Returns no data as of April 4, 2018.*"
+      - generic "Pages the User has a role on." [ref=f17e979]:
+        - option "accounts Pages the User has a role on." [ref=f17e980] [cursor=pointer]:
+          - generic [ref=f17e984]:
+            - generic [ref=f17e985]: accounts
+            - generic [ref=f17e986]: Pages the User has a role on.
+      - generic "Ad studies that this User's can view." [ref=f17e987]:
+        - option "ad_studies Ad studies that this User's can view." [ref=f17e988] [cursor=pointer]:
+          - generic [ref=f17e992]:
+            - generic [ref=f17e993]: ad_studies
+            - generic [ref=f17e994]: Ad studies that this User's can view.
+      - generic "The advertising accounts the User can access." [ref=f17e995]:
+        - option "adaccounts The advertising accounts the User can access." [ref=f17e996] [cursor=pointer]:
+          - generic [ref=f17e1000]:
+            - generic [ref=f17e1001]: adaccounts
+            - generic [ref=f17e1002]: The advertising accounts the User can access.
+      - generic "The photo albums this person has created" [ref=f17e1003]:
+        - option "albums The photo albums this person has created" [ref=f17e1004] [cursor=pointer]:
+          - generic [ref=f17e1008]:
+            - generic [ref=f17e1009]: albums
+            - generic [ref=f17e1010]: The photo albums this person has created
+      - generic "App requests" [ref=f17e1011]:
+        - option "apprequestformerrecipients App requests" [ref=f17e1012] [cursor=pointer]:
+          - generic [ref=f17e1016]:
+            - generic [ref=f17e1017]: apprequestformerrecipients
+            - generic [ref=f17e1018]: App requests
+      - generic "This person's pending requests from an app" [ref=f17e1019]:
+        - option "apprequests This person's pending requests from an app" [ref=f17e1020] [cursor=pointer]:
+          - generic [ref=f17e1024]:
+            - generic [ref=f17e1025]: apprequests
+            - generic [ref=f17e1026]: This person's pending requests from an app
+      - generic "assigned_ad_accounts" [ref=f17e1027]:
+        - option "assigned_ad_accounts assigned_ad_accounts" [ref=f17e1028] [cursor=pointer]:
+          - generic [ref=f17e1032]:
+            - generic [ref=f17e1033]: assigned_ad_accounts
+            - generic [ref=f17e1034]: assigned_ad_accounts
+      - generic "assigned_applications" [ref=f17e1035]:
+        - option "assigned_applications assigned_applications" [ref=f17e1036] [cursor=pointer]:
+          - generic [ref=f17e1040]:
+            - generic [ref=f17e1041]: assigned_applications
+            - generic [ref=f17e1042]: assigned_applications
+      - generic "assigned_business_asset_groups" [ref=f17e1043]:
+        - option "assigned_business_asset_groups assigned_business_asset_groups" [ref=f17e1044] [cursor=pointer]:
+          - generic [ref=f17e1048]:
+            - generic [ref=f17e1049]: assigned_business_asset_groups
+            - generic [ref=f17e1050]: assigned_business_asset_groups
+      - generic "assigned_instagram_accounts" [ref=f17e1051]:
+        - option "assigned_instagram_accounts assigned_instagram_accounts" [ref=f17e1052] [cursor=pointer]:
+          - generic [ref=f17e1056]:
+            - generic [ref=f17e1057]: assigned_instagram_accounts
+            - generic [ref=f17e1058]: assigned_instagram_accounts
+      - generic "assigned_pages" [ref=f17e1059]:
+        - option "assigned_pages assigned_pages" [ref=f17e1060] [cursor=pointer]:
+          - generic [ref=f17e1064]:
+            - generic [ref=f17e1065]: assigned_pages
+            - generic [ref=f17e1066]: assigned_pages
+      - generic "assigned_product_catalogs" [ref=f17e1067]:
+        - option "assigned_product_catalogs assigned_product_catalogs" [ref=f17e1068] [cursor=pointer]:
+          - generic [ref=f17e1072]:
+            - generic [ref=f17e1073]: assigned_product_catalogs
+            - generic [ref=f17e1074]: assigned_product_catalogs
+      - generic "assigned_whatsapp_business_accounts" [ref=f17e1075]:
+        - option "assigned_whatsapp_business_accounts assigned_whatsapp_business_accounts" [ref=f17e1076] [cursor=pointer]:
+          - generic [ref=f17e1080]:
+            - generic [ref=f17e1081]: assigned_whatsapp_business_accounts
+            - generic [ref=f17e1082]: assigned_whatsapp_business_accounts
+      - generic "Business users corresponding to the user" [ref=f17e1083]:
+        - option "business_users Business users corresponding to the user" [ref=f17e1084] [cursor=pointer]:
+          - generic [ref=f17e1088]:
+            - generic [ref=f17e1089]: business_users
+            - generic [ref=f17e1090]: Business users corresponding to the user
+      - generic "Businesses associated with the user" [ref=f17e1091]:
+        - option "businesses Businesses associated with the user" [ref=f17e1092] [cursor=pointer]:
+          - generic [ref=f17e1096]:
+            - generic [ref=f17e1097]: businesses
+            - generic [ref=f17e1098]: Businesses associated with the user
+      - generic "Facebook Messenger conversation" [ref=f17e1099]:
+        - option "conversations Facebook Messenger conversation" [ref=f17e1100] [cursor=pointer]:
+          - generic [ref=f17e1104]:
+            - generic [ref=f17e1105]: conversations
+            - generic [ref=f17e1106]: Facebook Messenger conversation
+      - generic "custom_labels" [ref=f17e1107]:
+        - option "custom_labels custom_labels" [ref=f17e1108] [cursor=pointer]:
+          - generic [ref=f17e1112]:
+            - generic [ref=f17e1113]: custom_labels
+            - generic [ref=f17e1114]: custom_labels
+      - generic "Returns the Events on a User." [ref=f17e1115]:
+        - option "events Returns the Events on a User." [ref=f17e1116] [cursor=pointer]:
+          - generic [ref=f17e1120]:
+            - generic [ref=f17e1121]: events
+            - generic [ref=f17e1122]: Returns the Events on a User.
+      - generic "The posts and links published by this person or others on their profile" [ref=f17e1123]:
+        - option "feed The posts and links published by this person or others on their profile" [ref=f17e1124] [cursor=pointer]:
+          - generic [ref=f17e1128]:
+            - generic [ref=f17e1129]: feed
+            - generic [ref=f17e1130]: The posts and links published by this person or others on their profile
+      - generic "The person's friends" [ref=f17e1131]:
+        - option "friends The person's friends" [ref=f17e1132] [cursor=pointer]:
+          - generic [ref=f17e1136]:
+            - generic [ref=f17e1137]: friends
+            - generic [ref=f17e1138]: The person's friends
+      - generic "Fundraisers created" [ref=f17e1139]:
+        - option "fundraisers Fundraisers created" [ref=f17e1140] [cursor=pointer]:
+          - generic [ref=f17e1144]:
+            - generic [ref=f17e1145]: fundraisers
+            - generic [ref=f17e1146]: Fundraisers created
+      - generic "The Facebook Groups for which the person has given any group level permission" [ref=f17e1147]:
+        - option "groups The Facebook Groups for which the person has given any group level permission" [ref=f17e1148] [cursor=pointer]:
+          - generic [ref=f17e1152]:
+            - generic [ref=f17e1153]: groups
+            - generic [ref=f17e1154]: The Facebook Groups for which the person has given any group level permission
+      - generic "Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps" [ref=f17e1155]:
+        - option "ids_for_apps Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps" [ref=f17e1156] [cursor=pointer]:
+          - generic [ref=f17e1160]:
+            - generic [ref=f17e1161]: ids_for_apps
+            - generic [ref=f17e1162]: Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps
+      - generic "Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps" [ref=f17e1163]:
+        - option "ids_for_business Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps" [ref=f17e1164] [cursor=pointer]:
+          - generic [ref=f17e1168]:
+            - generic [ref=f17e1169]: ids_for_business
+            - generic [ref=f17e1170]: Businesses can claim ownership of multiple apps using Business Manager. This edge returns the list of IDs that this user has in any of those other apps
+      - generic "Businesses can claim ownership of apps and pages using Business Manager. This edge returns the list of IDs that this user has in any of the pages owned by this business" [ref=f17e1171]:
+        - option "ids_for_pages Businesses can claim ownership of apps and pages using Business Manager. This edge returns the list of IDs that this user has in any of the pages owned by this business" [ref=f17e1172] [cursor=pointer]:
+          - generic [ref=f17e1176]:
+            - generic [ref=f17e1177]: ids_for_pages
+            - generic [ref=f17e1178]: Businesses can claim ownership of apps and pages using Business Manager. This edge returns the list of IDs that this user has in any of the pages owned by this business
+      - generic "All the Pages this person has liked" [ref=f17e1179]:
+        - option "likes All the Pages this person has liked" [ref=f17e1180] [cursor=pointer]:
+          - generic [ref=f17e1184]:
+            - generic [ref=f17e1185]: likes
+            - generic [ref=f17e1186]: All the Pages this person has liked
+      - generic "Live videos from this person" [ref=f17e1187]:
+        - option "live_videos Live videos from this person" [ref=f17e1188] [cursor=pointer]:
+          - generic [ref=f17e1192]:
+            - generic [ref=f17e1193]: live_videos
+            - generic [ref=f17e1194]: Live videos from this person
+      - generic "Music this person likes" [ref=f17e1195]:
+        - option "music Music this person likes" [ref=f17e1196] [cursor=pointer]:
+          - generic [ref=f17e1200]:
+            - generic [ref=f17e1201]: music
+            - generic [ref=f17e1202]: Music this person likes
+      - generic "Payment subscriptions" [ref=f17e1203]:
+        - option "payment.subscriptions Payment subscriptions" [ref=f17e1204] [cursor=pointer]:
+          - generic [ref=f17e1208]:
+            - generic [ref=f17e1209]: payment.subscriptions
+            - generic [ref=f17e1210]: Payment subscriptions
+      - generic "The Facebook Payments orders this person placed with an app" [ref=f17e1211]:
+        - option "payment_transactions The Facebook Payments orders this person placed with an app" [ref=f17e1212] [cursor=pointer]:
+          - generic [ref=f17e1216]:
+            - generic [ref=f17e1217]: payment_transactions
+            - generic [ref=f17e1218]: The Facebook Payments orders this person placed with an app
+      - generic "The permissions that the person has granted this app" [ref=f17e1219]:
+        - option "permissions The permissions that the person has granted this app" [ref=f17e1220] [cursor=pointer]:
+          - generic [ref=f17e1224]:
+            - generic [ref=f17e1225]: permissions
+            - generic [ref=f17e1226]: The permissions that the person has granted this app
+      - generic "The advertising accounts to which this person has personal access" [ref=f17e1227]:
+        - option "personal_ad_accounts The advertising accounts to which this person has personal access" [ref=f17e1228] [cursor=pointer]:
+          - generic [ref=f17e1232]:
+            - generic [ref=f17e1233]: personal_ad_accounts
+            - generic [ref=f17e1234]: The advertising accounts to which this person has personal access
+      - generic "Photos the person is tagged in or has uploaded" [ref=f17e1235]:
+        - option "photos Photos the person is tagged in or has uploaded" [ref=f17e1236] [cursor=pointer]:
+          - generic [ref=f17e1240]:
+            - generic [ref=f17e1241]: photos
+            - generic [ref=f17e1242]: Photos the person is tagged in or has uploaded
+      - generic "The person's profile picture" [ref=f17e1243]:
+        - option "picture The person's profile picture" [ref=f17e1244] [cursor=pointer]:
+          - generic [ref=f17e1248]:
+            - generic [ref=f17e1249]: picture
+            - generic [ref=f17e1250]: The person's profile picture
+      - 'generic "This is similar to the `/feed`s edge but only shows posts published by the person themselves" [ref=f17e1251]':
+        - 'option "posts This is similar to the `/feed`s edge but only shows posts published by the person themselves" [ref=f17e1252] [cursor=pointer]':
+          - generic [ref=f17e1256]:
+            - generic [ref=f17e1257]: posts
+            - generic [ref=f17e1258]: "This is similar to the `/feed`s edge but only shows posts published by the person themselves"
+      - generic "A list of rich media documents belonging to Pages that the user has advertiser permissions on" [ref=f17e1259]:
+        - option "rich_media_documents A list of rich media documents belonging to Pages that the user has advertiser permissions on" [ref=f17e1260] [cursor=pointer]:
+          - generic [ref=f17e1264]:
+            - generic [ref=f17e1265]: rich_media_documents
+            - generic [ref=f17e1266]: A list of rich media documents belonging to Pages that the user has advertiser permissions on
+      - generic "Videos the person is tagged in or uploaded" [ref=f17e1267]:
+        - option "videos Videos the person is tagged in or uploaded" [ref=f17e1268] [cursor=pointer]:
+          - generic [ref=f17e1272]:
+            - generic [ref=f17e1273]: videos
+            - generic [ref=f17e1274]: Videos the person is tagged in or uploaded

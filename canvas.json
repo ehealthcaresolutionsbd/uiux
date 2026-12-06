@@ -1,0 +1,623 @@
+{
+  "artboards": [
+    {
+      "file": "StyleGuide.dc.html",
+      "x": -1520,
+      "y": 0,
+      "w": 1440,
+      "h": 24892,
+      "title": "00 Style Guide",
+      "expand": "fill"
+    },
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 10478,
+      "title": "01 Home",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Category.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 12260,
+      "title": "02 Category",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Product.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 5269,
+      "title": "03 Medicine detail",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Cart.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 3529,
+      "title": "04 Cart",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Checkout.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1930,
+      "title": "05 Checkout",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Prescription.dc.html",
+      "x": 0,
+      "y": 12960,
+      "w": 1440,
+      "h": 3025,
+      "title": "06 Upload Prescription",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Tracking.dc.html",
+      "x": 1520,
+      "y": 12960,
+      "w": 1440,
+      "h": 4183,
+      "title": "07 Order Placed and Tracking",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Account.dc.html",
+      "x": 3040,
+      "y": 12960,
+      "w": 1440,
+      "h": 2538,
+      "title": "08 My Account",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 4560,
+      "y": 12960,
+      "w": 1440,
+      "h": 1167,
+      "title": "09 Login with OTP",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "LabTests.dc.html",
+      "x": 6080,
+      "y": 12960,
+      "w": 1440,
+      "h": 5447,
+      "title": "10 Lab Tests",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Services.dc.html",
+      "x": 7600,
+      "y": 12960,
+      "w": 1440,
+      "h": 4193,
+      "title": "11 Doctor Appointment",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Offers.dc.html",
+      "x": 0,
+      "y": 19107,
+      "w": 1440,
+      "h": 2949,
+      "title": "12 Offers",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "GenericDetail.dc.html",
+      "x": 1520,
+      "y": 19107,
+      "w": 1440,
+      "h": 2360,
+      "title": "13 Generic: compare brands",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Wishlist.dc.html",
+      "x": 3040,
+      "y": 19107,
+      "w": 1440,
+      "h": 2033,
+      "title": "14 Wishlist",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "OrderDetail.dc.html",
+      "x": 4560,
+      "y": 19107,
+      "w": 1440,
+      "h": 3810,
+      "title": "15 Order Detail and Invoice",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "DoctorProfile.dc.html",
+      "x": 6080,
+      "y": 19107,
+      "w": 1440,
+      "h": 3229,
+      "title": "16 Doctor Profile and Booking",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "LabTestDetail.dc.html",
+      "x": 7600,
+      "y": 19107,
+      "w": 1440,
+      "h": 3469,
+      "title": "17 Lab Package Detail",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "About.dc.html",
+      "x": 0,
+      "y": 23617,
+      "w": 1440,
+      "h": 3993,
+      "title": "18 About Health Connect",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Help.dc.html",
+      "x": 1520,
+      "y": 23617,
+      "w": 1440,
+      "h": 2848,
+      "title": "19 Help Center and FAQ",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Policies.dc.html",
+      "x": 3040,
+      "y": 23617,
+      "w": 1440,
+      "h": 1924,
+      "title": "20 Legal and Policies",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "NotFound.dc.html",
+      "x": 4560,
+      "y": 23617,
+      "w": 1440,
+      "h": 1301,
+      "title": "21 Page Not Found",
+      "expand": "fill"
+    },
+    {
+      "file": "Terms.dc.html",
+      "x": 6080,
+      "y": 23617,
+      "w": 1440,
+      "h": 4420,
+      "title": "22 Terms and Conditions",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Privacy.dc.html",
+      "x": 7600,
+      "y": 23617,
+      "w": 1440,
+      "h": 4074,
+      "title": "23 Privacy Policy",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Refund.dc.html",
+      "x": 9120,
+      "y": 23617,
+      "w": 1440,
+      "h": 4901,
+      "title": "24 Refund and Return Policy",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Delivery.dc.html",
+      "x": 10640,
+      "y": 23617,
+      "w": 1440,
+      "h": 4410,
+      "title": "25 Delivery Policy",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Contact.dc.html",
+      "x": 0,
+      "y": 29218,
+      "w": 1440,
+      "h": 2456,
+      "title": "26 Contact Us",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Brand.dc.html",
+      "x": 1520,
+      "y": 29218,
+      "w": 1440,
+      "h": 2180,
+      "title": "27 Company Page",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Notifications.dc.html",
+      "x": 3040,
+      "y": 29218,
+      "w": 1440,
+      "h": 2470,
+      "title": "28 Notifications",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Signup.dc.html",
+      "x": 4560,
+      "y": 29218,
+      "w": 1440,
+      "h": 1167,
+      "title": "29 Complete Profile",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "PaymentStatus.dc.html",
+      "x": 6080,
+      "y": 29218,
+      "w": 1440,
+      "h": 2730,
+      "title": "30 Payment Status",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Search.dc.html",
+      "x": 7600,
+      "y": 29218,
+      "w": 1440,
+      "h": 1970,
+      "title": "31 Search Suggestions",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Blog.dc.html",
+      "x": 9120,
+      "y": 29218,
+      "w": 1440,
+      "h": 2339,
+      "title": "32 Health Tips",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Article.dc.html",
+      "x": 10640,
+      "y": 29218,
+      "w": 1440,
+      "h": 4236,
+      "title": "33 Health Tip Article",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "MHome.dc.html",
+      "x": 0,
+      "y": 34154,
+      "w": 390,
+      "h": 11779,
+      "title": "M1 Mobile Home",
+      "is_interactive": true
+    },
+    {
+      "file": "MProduct.dc.html",
+      "x": 470,
+      "y": 34154,
+      "w": 390,
+      "h": 4497,
+      "title": "M2 Mobile Medicine detail",
+      "is_interactive": true
+    },
+    {
+      "file": "MCart.dc.html",
+      "x": 940,
+      "y": 34154,
+      "w": 390,
+      "h": 3805,
+      "title": "M3 Mobile Cart and Checkout",
+      "is_interactive": true
+    },
+    {
+      "file": "MTracking.dc.html",
+      "x": 1410,
+      "y": 34154,
+      "w": 390,
+      "h": 2880,
+      "title": "M4 Mobile Order Tracking",
+      "is_interactive": true
+    },
+    {
+      "file": "MCategory.dc.html",
+      "x": 1880,
+      "y": 34154,
+      "w": 390,
+      "h": 14930,
+      "title": "M5 Mobile Category",
+      "is_interactive": true
+    },
+    {
+      "file": "MPrescription.dc.html",
+      "x": 2350,
+      "y": 34154,
+      "w": 390,
+      "h": 2820,
+      "title": "M6 Mobile Upload Prescription",
+      "is_interactive": true
+    },
+    {
+      "file": "MAccount.dc.html",
+      "x": 2820,
+      "y": 34154,
+      "w": 390,
+      "h": 2392,
+      "title": "M7 Mobile Account",
+      "is_interactive": true
+    },
+    {
+      "file": "MMenu.dc.html",
+      "x": 3290,
+      "y": 34154,
+      "w": 390,
+      "h": 2428,
+      "title": "M8 Mobile Menu",
+      "is_interactive": true
+    },
+    {
+      "file": "MLogin.dc.html",
+      "x": 3760,
+      "y": 34154,
+      "w": 390,
+      "h": 895,
+      "title": "M9 Mobile Login",
+      "is_interactive": true
+    },
+    {
+      "file": "MDoctors.dc.html",
+      "x": 4230,
+      "y": 34154,
+      "w": 390,
+      "h": 6796,
+      "title": "M10 Mobile Doctors",
+      "is_interactive": true
+    },
+    {
+      "file": "MLabTests.dc.html",
+      "x": 4700,
+      "y": 34154,
+      "w": 390,
+      "h": 7967,
+      "title": "M11 Mobile Lab Tests",
+      "is_interactive": true
+    },
+    {
+      "file": "MLabTestDetail.dc.html",
+      "x": 5170,
+      "y": 34154,
+      "w": 390,
+      "h": 2137,
+      "title": "M12 Mobile Lab Test Detail",
+      "is_interactive": true
+    },
+    {
+      "file": "MCheckout.dc.html",
+      "x": 5640,
+      "y": 34154,
+      "w": 390,
+      "h": 3719,
+      "title": "M13 Mobile Checkout",
+      "is_interactive": true
+    },
+    {
+      "file": "MPaymentStatus.dc.html",
+      "x": 6110,
+      "y": 34154,
+      "w": 390,
+      "h": 2190,
+      "title": "M14 Mobile Payment Status",
+      "is_interactive": true
+    },
+    {
+      "file": "MOrders.dc.html",
+      "x": 6580,
+      "y": 34154,
+      "w": 390,
+      "h": 1972,
+      "title": "M15 Mobile My Orders",
+      "is_interactive": true
+    },
+    {
+      "file": "MDoctorProfile.dc.html",
+      "x": 7050,
+      "y": 34154,
+      "w": 390,
+      "h": 2857,
+      "title": "M16 Mobile Doctor Profile",
+      "is_interactive": true
+    },
+    {
+      "file": "MHomeCall.dc.html",
+      "x": 7520,
+      "y": 34154,
+      "w": 390,
+      "h": 3400,
+      "title": "M17 Mobile Home Call",
+      "is_interactive": true
+    },
+    {
+      "file": "MSignup.dc.html",
+      "x": 7990,
+      "y": 34154,
+      "w": 390,
+      "h": 895,
+      "title": "M18 Mobile Complete Profile",
+      "is_interactive": true
+    },
+    {
+      "file": "HomeCall.dc.html",
+      "x": 12160,
+      "y": 29218,
+      "w": 1440,
+      "h": 3042,
+      "title": "34 Home Call Service (standalone)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Store.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 7128,
+      "title": "01b Store (medicine-first)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "HealthProduct.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 2430,
+      "title": "03b Healthcare product detail",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "DoctorRx.dc.html",
+      "x": 9120,
+      "y": 12960,
+      "w": 1440,
+      "h": 2904,
+      "title": "35 PrimeRx prescription (order and book)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "MHealthProduct.dc.html",
+      "x": 8460,
+      "y": 34154,
+      "w": 390,
+      "h": 3977,
+      "title": "M19 Mobile Healthcare product detail",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "MDoctorRx.dc.html",
+      "x": 8930,
+      "y": 34154,
+      "w": 390,
+      "h": 3940,
+      "title": "M20 Mobile PrimeRx prescription",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t1",
+      "x": -1520,
+      "y": -330,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Desktop: discover and buy",
+      "kind": "title1"
+    },
+    {
+      "id": "t2",
+      "x": 0,
+      "y": 12630,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Desktop: prescription, orders, account and services",
+      "kind": "title1"
+    },
+    {
+      "id": "t4",
+      "x": 0,
+      "y": 18777,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Desktop: sub pages",
+      "kind": "title1"
+    },
+    {
+      "id": "t5",
+      "x": 0,
+      "y": 23287,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Desktop: company and help",
+      "kind": "title1"
+    },
+    {
+      "id": "t3",
+      "x": 0,
+      "y": 33824,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Mobile web",
+      "kind": "title1"
+    },
+    {
+      "id": "t6",
+      "x": 0,
+      "y": 28888,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Desktop: account, checkout and content extras",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

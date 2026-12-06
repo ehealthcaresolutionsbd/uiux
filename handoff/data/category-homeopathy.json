@@ -1,0 +1,988 @@
+{
+ "key": "homeopathy",
+ "title": "Homeopathy",
+ "banner": {
+  "headline": "Gentle care, the natural way",
+  "sub": "Homeopathic and Ayurvedic remedies for everyday health concerns.",
+  "tone": "rose"
+ },
+ "catTiles": [
+  {
+   "name": "Homeopathic Dilution",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2NjUzLzg2NjUzLUx5Y29wb2RpdW0tMU0tMzBtbC1ab2hhLUhvbWVvLXluczQ4bS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Ayurvedic",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MzYxLzc3MzYxLWJyb24tY3VyZS1iaWtqaXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Sexual & Reproductive Health",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5NDY1Lzc5NDY1LUdpbnNlbmctTW9kZXJuLTVkbHk1Mi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Digestive & Gut Health",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3Mjc4Lzc3Mjc4LWRlb2xheC1qNjNrY2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Bone & Joint Health",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU1MDc3LzU1MDc3LVJJVEUtSElURS0yNWdtLXZ2dWVnbC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Skin & Dermatology",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODE4Lzc2ODE4LVNlbGVuaXVtLUQ4LTMwbWwtYmFuZ2xhLWNvcHktYmIwdTY2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Anemia & Blood Disorders",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyNDI3LzgyNDI3LURyLWZrMXkxaC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Respiratory & Allergy Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODQ3Lzc2ODQ3LVVydGljYS1VcmVucy02WC1EUDMtMzBtbC1jb3B5LThzaHN0ZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "General Health",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjIxLzc3MjIxLXZpdGEtZmluZS11YjgwNGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Mental Health & Neurology",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3Mzc1Lzc3Mzc1LW1pZ3JhbGFpZC1yaWdqbjMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Chronic Gastrointestinal Disorders",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MzYyLzc3MzYyLXBpbGVzLUN1cmUtMjBnLWNvcHktdWJoa3A5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Diabetes & Blood Sugar Control",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjEyLzc3MjEyLXN5enlnaXVtLWd6Z3BpdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Fever & Flu",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNjY5LzgzNjY5LUtPRkNPT0wtU3lydXAtRWZmZWN0aXZlLUV4cGVjdG9yYW50LWFuZC1BbnRpdHVzc2l2ZS01bzlqMGoud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Gynecological",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MzY4Lzc3MzY4LWpvbm9zaWEtYXNob2thLWd6d20xcy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Heart & Blood Pressure Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3Mjg0Lzc3Mjg0LXRlc3Rpcy0zeC03Zm8xcDYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "ENT & Eye Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODQ2Lzc2ODQ2LUxFbW5hLU1pbm9yLTYtRFAtMTYtY29weS1wbTVhaDAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Fever & Flu",
+   "tint": false,
+   "products": [
+    {
+     "id": "77174",
+     "name": "Feverzen",
+     "pack": "Strip",
+     "price": 20,
+     "mrp": 25,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzE3NFwvNzcxNzQtRmV2ZXJ6ZW4tY29weS01cHJ6amkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unison Homoeo Laboratories",
+     "rx": false
+    },
+    {
+     "id": "85352",
+     "name": "Nifeel Tablet (Habb-E-Sual)",
+     "pack": "Box",
+     "price": 450,
+     "mrp": 500,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTM1MlwvODUzNTItTmlmZWVsLVRhYmxldC1IYWJiLUUtU3VhbC13MGpvNjEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unifeel Pharmaceuticals (Unani)",
+     "rx": false
+    },
+    {
+     "id": "93408",
+     "name": "Hyland's Kids Cold & Cough Combo Pack (2-12 Years)",
+     "pack": "118ml X 2",
+     "price": 2300,
+     "mrp": 2990,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzQwOFwvOTM0MDgtMzMwTUwtOTMtZzA0MHRxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hyland's Naturals",
+     "rx": false
+    },
+    {
+     "id": "83669",
+     "name": "KOFCOOL Syrup – Effective Expectorant and Antitussive",
+     "pack": "200ml Bottle",
+     "price": 126,
+     "mrp": 140,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNjY5LzgzNjY5LUtPRkNPT0wtU3lydXAtRWZmZWN0aXZlLUV4cGVjdG9yYW50LWFuZC1BbnRpdHVzc2l2ZS01bzlqMGoud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Hamza Laboratories -(Unani)",
+     "rx": false
+    },
+    {
+     "id": "83668",
+     "name": "Broncho-Fala Effective Expectorant & Anti-Cough Syrup",
+     "pack": "200ml Bottle",
+     "price": 121.5,
+     "mrp": 135,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNjY4LzgzNjY4LUJyb25jaG8tRmFsYS1FZmZlY3RpdmUtRXhwZWN0b3JhbnQtQW50aS1Db3VnaC1TeXJ1cC1qeWU2MXEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Surma Laboratories Ltd",
+     "rx": false
+    },
+    {
+     "id": "79468",
+     "name": "Special Fever (Modern)",
+     "pack": "Strip",
+     "price": 63,
+     "mrp": 70,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5NDY4Lzc5NDY4LVNwZWNpYWwtRmV2ZXItY29weS04NnZxM2cuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Modern Herbal Food Ltd",
+     "rx": false
+    },
+    {
+     "id": "77209",
+     "name": "Holarina Anti Dysentrica 100ml",
+     "pack": "100ml Bottle",
+     "price": 72,
+     "mrp": 80,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjA5Lzc3MjA5LUhvbGFyaW5hLUFudGktRHlzZW50cmljYS0xMDBtbC1jb3B5LThndDlreC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Zoha Homoeo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "77398",
+     "name": "DP Belladona 60ml",
+     "pack": "60ml Bottle",
+     "price": 72,
+     "mrp": 80,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3Mzk4Lzc3Mzk4LWJlbGxhZG9uYS02MG1sLTcyNzFvOC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Deeplaid",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "ENT & Eye Care",
+   "tint": false,
+   "products": [
+    {
+     "id": "76829",
+     "name": "Sanguinaria Nitri-3X F 20gm",
+     "pack": "1's Pack",
+     "price": 225,
+     "mrp": 250,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjgyOVwvNzY4MjktU2FuZ3VpbmFyaWEtTml0cmktM3gtRi0yMGdtLWNvcHktOTJtbmVxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "76846",
+     "name": "Lemna Minor 6 Nasal Polyps 30ml",
+     "pack": "1's Pack",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODQ2Lzc2ODQ2LUxFbW5hLU1pbm9yLTYtRFAtMTYtY29weS1wbTVhaDAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Deeplaid",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "77255",
+     "name": "Sanguinaria Nitri-3X 30ml",
+     "pack": "30ml Bottle",
+     "price": 126,
+     "mrp": 140,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjU1Lzc3MjU1LVNhbmd1aW5hcmlhLU5pdHJpLTN4LTMwbWwtY29weS1qaDFmNm0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 4
+    },
+    {
+     "id": "77254",
+     "name": "Thuja OCC Sinorin Nasal Drop",
+     "pack": "10ml drop",
+     "price": 72,
+     "mrp": 80,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjU0Lzc3MjU0LVRodWphLU9jYy1TaW5vcmluLTEwbWwtY29weS01YWNxNTkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "76835",
+     "name": "Cyno Cure 30ml",
+     "pack": "1's Pack",
+     "price": 108,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODM1Lzc2ODM1LUN5bm8tQ3VyZS1jb3B5LXpmcjh6Zy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pragati",
+     "rx": false
+    },
+    {
+     "id": "82554",
+     "name": "Euphrasia (Φ) Eye Drop (UNISON)",
+     "pack": "20ml Bottle",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyNTU0LzgyNTU0LUV1cGhyYXNpYS1FeWUtRHJvcC1VTklTT04tY29weS1mY2FyOGYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unison Homoeo Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "82555",
+     "name": "Seneci Cinera Eye Drop",
+     "pack": "10ml Bottle",
+     "price": 63,
+     "mrp": 70,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyNTU1LzgyNTU1LVNlbmVjaS1DaW5lcmEtRXllLURyb3AtMi1oYmxlcmgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unison Homoeo Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "77211",
+     "name": "Cineraria Maritima 4X 5ml",
+     "pack": "5ml drop",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjExLzc3MjExLWNpbmVyYXJpYS1vajZ6MXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Vertex Pharmaceuticals (Homoeo)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Digestive & Gut Health",
+   "tint": false,
+   "products": [
+    {
+     "id": "76813",
+     "name": "Gastric Complex 5 30ml",
+     "pack": "1's Pack",
+     "price": 117,
+     "mrp": 130,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjgxM1wvNzY4MTMtR0FzdHJpYy1Db21wbGV4LTMwbWwtYmFuZ2xhLWNvcHktaGIwYTgxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "GHP Laboratory Pvt.Ltd",
+     "rx": false
+    },
+    {
+     "id": "77757",
+     "name": "Super Alfa 100ml (National Homoeo)",
+     "pack": "100ml Bottle",
+     "price": 157.5,
+     "mrp": 175,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83Nzc1N1wvNzc3NTctU3VwZXItQWxmYS0xMDBtbC1jb3B5LXBwaTZjZi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "National Homoeo Hall & Laboratory",
+     "rx": false
+    },
+    {
+     "id": "77261",
+     "name": "Lexgin-J 500",
+     "pack": "Strip",
+     "price": 20,
+     "mrp": 30,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzI2MVwvNzcyNjEtTEV4Z2luLUotNTAwZ20tY29weS05ZWR4YnQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false
+    },
+    {
+     "id": "89141",
+     "name": "Livogin-J 200ml – Digestive System & Liver Function Support Syrup",
+     "pack": "200ml Bottle",
+     "price": 189,
+     "mrp": 210,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTE0MVwvODkxNDEtTGl2b2dpbi1KLTIwMG1sLURpZ2VzdGl2ZS1TeXN0ZW0tTGl2ZXItRnVuY3Rpb24tU3VwcG9ydC1TeXJ1cC1tMTRvZ3kud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false
+    },
+    {
+     "id": "80510",
+     "name": "Luzex",
+     "pack": "Strip",
+     "price": 180,
+     "mrp": 200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDUxMFwvODA1MTAtTHV6ZXgtY29weS1oNjExNnAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Warsan Homeopathic Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "79630",
+     "name": "Dr.Reckeweg Pleurasin (R24)",
+     "pack": "22ml Bottle",
+     "price": 349,
+     "mrp": 450,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTYzMFwvNzk2MzAtVW50aXRsZWQtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtNDAwLXgtNDAwLXB4LTE4MDAteC05NDUtcHgtMTAwMC14LTEwMDAtcHgtNDAwLXgtNDAwLXB4LTE4MDAteC05NDUtcHgtMTAwMC14LTEwMDAtcHgtMTUwMC14LTE1MDAtcHgtNDAwLXgtNDAwLXB4LTE4LTIwMjUtMDQtMjNUMjM0MzA1LTNybmN3cS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr.Reckeweg & Co. Gmbh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": true,
+   "products": [
+    {
+     "id": "94773",
+     "name": "B-Tex White Ointment 14g",
+     "pack": "14g",
+     "price": 90,
+     "mrp": 180,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDc3M1wvOTQ3NzMtMy1tZG52cjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "B-Tex",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "93699",
+     "name": "Pelargo 20 Capsule (Pelargonium Extract)",
+     "pack": "Strip",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzY5OVwvOTM2OTktUGVsYXJnby0yMC1DYXBzdWxlLVBlbGFyZ29uaXVtLUV4dHJhY3QtY29weS1jbnYyeTEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "IBN HAISAM Herbal & Nutraceuticals",
+     "rx": false
+    },
+    {
+     "id": "93408",
+     "name": "Hyland's Kids Cold & Cough Combo Pack (2-12 Years)",
+     "pack": "118ml X 2",
+     "price": 2300,
+     "mrp": 2990,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzQwOFwvOTM0MDgtMzMwTUwtOTMtZzA0MHRxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hyland's Naturals",
+     "rx": false
+    },
+    {
+     "id": "91822",
+     "name": "Ulcerex Powder Sachet 30gm (Sufoof Glycin)",
+     "pack": "1's Pack",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTgyMlwvOTE4MjItVWxjZXJleC1Qb3dkZXItU2hhY2V0LTMwZ20tU3Vmb29mLUdseWNpbi1naGxheGYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unidrug Unani Laboratories",
+     "rx": false
+    },
+    {
+     "id": "91788",
+     "name": "N.Lead 30's Tablet",
+     "pack": "Box",
+     "price": 513,
+     "mrp": 570,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTc4OFwvOTE3ODgtTi1qeGp0ankud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Neon Unani Laboratories Ltd.",
+     "rx": false
+    },
+    {
+     "id": "91787",
+     "name": "Lemocin Capsule 60's",
+     "pack": "Box",
+     "price": 432,
+     "mrp": 480,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTc4N1wvOTE3ODctTGVtb2Npbi1DYXBzdWxlLTYwLXMtZndjZHZnLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Neon Unani Laboratories Ltd.",
+     "rx": false
+    },
+    {
+     "id": "91786",
+     "name": "Digecare Gas Relief Syrup 100ml",
+     "pack": "100ml Bottle",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTc4NlwvOTE3ODYtRGlnZWNhcmUtR2FzLVJlbGllZi1TeXJ1cC0xMDBtbC02ajdxdWoud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Neon Unani Laboratories Ltd.",
+     "rx": false
+    },
+    {
+     "id": "91736",
+     "name": "SKIBEON 30's – Neem Extract, Curcumin, Black Pepper & Long Pepper Capsules",
+     "pack": "Box",
+     "price": 891,
+     "mrp": 990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTczNlwvOTE3MzYtU0tJQkVPTi0zMC1zLU5lZW0tRXh0cmFjdC1DdXJjdW1pbi1CbGFjay1QZXBwZXItTG9uZy1QZXBwZXItQ2Fwc3VsZXMtdXYzNml4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Best One Ayurvedic",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Ayurvedic",
+   "tint": false,
+   "products": [
+    {
+     "id": "77355",
+     "name": "Ginseng Plus",
+     "pack": "Strip",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzM1NVwvNzczNTUtR2luc2VuZy1QbHVzLTEtY29weS1jZmFxOTcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Pragati",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81259",
+     "name": "Dibicure 250",
+     "pack": "Strip",
+     "price": 195,
+     "mrp": 399,
+     "disc": 51,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTI1OVwvODEyNTktZGliaWN1cmUtMjUwbWctOXl5cDVyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "GS Ayurvedic Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "91736",
+     "name": "SKIBEON 30's – Neem Extract, Curcumin, Black Pepper & Long Pepper Capsules",
+     "pack": "Box",
+     "price": 891,
+     "mrp": 990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTczNlwvOTE3MzYtU0tJQkVPTi0zMC1zLU5lZW0tRXh0cmFjdC1DdXJjdW1pbi1CbGFjay1QZXBwZXItTG9uZy1QZXBwZXItQ2Fwc3VsZXMtdXYzNml4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Best One Ayurvedic",
+     "rx": false
+    },
+    {
+     "id": "80188",
+     "name": "Antique Brahmi Rasayan 450ml",
+     "pack": "450ml Bottle",
+     "price": 324,
+     "mrp": 360,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDE4OFwvODAxODgtQW50aXF1ZS1CcmFobWktUmFzYXlhbi00NTBtbC1jb3B5LTFrbWR2ay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Antique",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "83657",
+     "name": "Slimax Natural Weight Loss Capsules – 100% Herbal Fat Burner for Slim & Fit – 30 Capsules",
+     "pack": "Box",
+     "price": 908.7,
+     "mrp": 1009.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MzY1N1wvODM2NTctU2xpbWF4LU5hdHVyYWwtV2VpZ2h0LUxvc3MtQ2Fwc3VsZXMtMTAwLUhlcmJhbC1GYXQtQnVybmVyLWZvci1TbGltLUZpdC0zMC1DYXBzdWxlcy00ZXZ0bTYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Ampex Laboratories Ltd",
+     "rx": false
+    },
+    {
+     "id": "94773",
+     "name": "B-Tex White Ointment 14g",
+     "pack": "14g",
+     "price": 90,
+     "mrp": 180,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NDc3M1wvOTQ3NzMtMy1tZG52cjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "B-Tex",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "77352",
+     "name": "Rheumasol",
+     "pack": "Strip",
+     "price": 58,
+     "mrp": 60,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzM1MlwvNzczNTItcmhldW1hc29sLTdrMWlidC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pragati",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "93699",
+     "name": "Pelargo 20 Capsule (Pelargonium Extract)",
+     "pack": "Strip",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzY5OVwvOTM2OTktUGVsYXJnby0yMC1DYXBzdWxlLVBlbGFyZ29uaXVtLUV4dHJhY3QtY29weS1jbnYyeTEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "IBN HAISAM Herbal & Nutraceuticals",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "General Health",
+   "tint": false,
+   "products": [
+    {
+     "id": "77483",
+     "name": "DP Alfa 450ml",
+     "pack": "450ml Bottle",
+     "price": 315,
+     "mrp": 350,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzQ4M1wvNzc0ODMtYWxmYS16b3BtM2UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Deeplaid",
+     "rx": false
+    },
+    {
+     "id": "79621",
+     "name": "Dr.Reckeweg Laryngin (R45)",
+     "pack": "22ml Bottle",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83OTYyMVwvNzk2MjEtVW50aXRsZWQtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtNDAwLXgtNDAwLXB4LTE4MDAteC05NDUtcHgtMTAwMC14LTEwMDAtcHgtNDAwLXgtNDAwLXB4LTE4MDAteC05NDUtcHgtMTAwMC14LTEwMDAtcHgtMTUwMC14LTE1MDAtcHgtNDAwLXgtNDAwLXB4LTE4LTIwMjUtMDQtMjNUMjM0MTExLXN4eWs5OS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr.Reckeweg & Co. Gmbh",
+     "rx": false
+    },
+    {
+     "id": "82421",
+     "name": "Dr. Reckeweg Natrum Sulphuricum 12X Tablet 20g",
+     "pack": "1's Pack",
+     "price": 427,
+     "mrp": 550,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjQyMVwvODI0MjEtRHItYTBncnU2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr.Reckeweg & Co. Gmbh",
+     "rx": false
+    },
+    {
+     "id": "77392",
+     "name": "Oleum Jac A 3X",
+     "pack": "Box",
+     "price": 50,
+     "mrp": 80,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NzM5MlwvNzczOTItb2xldW0tamFjLTBkMWJ5dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Deeplaid",
+     "rx": false
+    },
+    {
+     "id": "80501",
+     "name": "N-13 Hamamelis CP Drop 20ml",
+     "pack": "1's Pack",
+     "price": 495,
+     "mrp": 550,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDUwMVwvODA1MDEtbi0xMy1oYW1hbWVsaXMtMjBtbC1iemlmZTkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Al-Noor Medica (Pvt) Ltd",
+     "rx": false
+    },
+    {
+     "id": "77221",
+     "name": "Vita-Fine 450ml",
+     "pack": "450ml Bottle",
+     "price": 310.5,
+     "mrp": 345,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjIxLzc3MjIxLXZpdGEtZmluZS11YjgwNGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Refine Laboratory",
+     "rx": false
+    },
+    {
+     "id": "77271",
+     "name": "Embelica 450ml",
+     "pack": "450ml Bottle",
+     "price": 360,
+     "mrp": 400,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjcxLzc3MjcxLWdtYmVsaWNhLXEzM3RkbC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "77225",
+     "name": "Alfalfa Grow 500ml",
+     "pack": "450ml Bottle",
+     "price": 477,
+     "mrp": 530,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjI1Lzc3MjI1LWFsZmFsZmEtZ3Jvdy00aXkxYnUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "GHP Laboratory Pvt.Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "79465",
+     "name": "Ginseng (Modern)",
+     "pack": "Strip",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5NDY1Lzc5NDY1LUdpbnNlbmctTW9kZXJuLTVkbHk1Mi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Modern Herbal Food Ltd",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 7
+    },
+    {
+     "id": "84330",
+     "name": "Ambari-P (Habb-e Ambari)",
+     "pack": "Box",
+     "price": 528,
+     "mrp": 600,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0MzMwLzg0MzMwLUFtYmFyaS1QLUhhYmItZS1BbWJhcmktZ24wOHhnLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Parent Unani Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "39305",
+     "name": "UniFort",
+     "pack": "Strip",
+     "price": 247.5,
+     "mrp": 275,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM5MzA1LzM5MzA1LVVuaS1Gb3J0LWNvcHktZjlnaHFjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Unison Homoeo Laboratories",
+     "rx": false
+    },
+    {
+     "id": "77763",
+     "name": "Damiana Plus 100ml (National Homoeo)",
+     "pack": "100ml Bottle",
+     "price": 144,
+     "mrp": 160,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3NzYzLzc3NzYzLURhbWlhbmEtUGx1cy0xMDBtbC1jb3B5LWRodWM5My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "National Homoeo Hall & Laboratory",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "77214",
+     "name": "Trituration Titanium 3X",
+     "pack": "Box",
+     "price": 144,
+     "mrp": 160,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjE0Lzc3MjE0LXRyaXR1cmF0aW9uLXRpdGFuaXVtLTA5a3o4ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Maxfair & Company Ltd",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "77355",
+     "name": "Ginseng Plus",
+     "pack": "Strip",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MzU1Lzc3MzU1LUdpbnNlbmctUGx1cy0xLWNvcHktY2ZhcTk3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pragati",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81259",
+     "name": "Dibicure 250",
+     "pack": "Strip",
+     "price": 195,
+     "mrp": 399,
+     "disc": 51,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMjU5LzgxMjU5LWRpYmljdXJlLTI1MG1nLTl5eXA1ci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "GS Ayurvedic Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "89115",
+     "name": "J.Ambra Forte 500mg For Sex Stimulant (J. Buksh & Co. Ltd.)",
+     "pack": "Strip",
+     "price": 247.5,
+     "mrp": 275,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5MTE1Lzg5MTE1LUotbW5xazFyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false
+    },
+    {
+     "id": "91736",
+     "name": "SKIBEON 30's – Neem Extract, Curcumin, Black Pepper & Long Pepper Capsules",
+     "pack": "Box",
+     "price": 891,
+     "mrp": 990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkxNzM2LzkxNzM2LVNLSUJFT04tMzAtcy1OZWVtLUV4dHJhY3QtQ3VyY3VtaW4tQmxhY2stUGVwcGVyLUxvbmctUGVwcGVyLUNhcHN1bGVzLXV2MzZpeC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Best One Ayurvedic",
+     "rx": false
+    },
+    {
+     "id": "80188",
+     "name": "Antique Brahmi Rasayan 450ml",
+     "pack": "450ml Bottle",
+     "price": 324,
+     "mrp": 360,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwMTg4LzgwMTg4LUFudGlxdWUtQnJhaG1pLVJhc2F5YW4tNDUwbWwtY29weS0xa21kdmsuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Antique",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "83657",
+     "name": "Slimax Natural Weight Loss Capsules – 100% Herbal Fat Burner for Slim & Fit – 30 Capsules",
+     "pack": "Box",
+     "price": 908.7,
+     "mrp": 1009.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNjU3LzgzNjU3LVNsaW1heC1OYXR1cmFsLVdlaWdodC1Mb3NzLUNhcHN1bGVzLTEwMC1IZXJiYWwtRmF0LUJ1cm5lci1mb3ItU2xpbS1GaXQtMzAtQ2Fwc3VsZXMtNGV2dG02LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ampex Laboratories Ltd",
+     "rx": false
+    },
+    {
+     "id": "94773",
+     "name": "B-Tex White Ointment 14g",
+     "pack": "14g",
+     "price": 90,
+     "mrp": 180,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0NzczLzk0NzczLTMtbWRudnI2LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "B-Tex",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "77744",
+     "name": "Diarex (Qurs Ziabit)",
+     "pack": "Box",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3NzQ0Lzc3NzQ0LURpYXJleC1RdXJzLVppYWJpdC1oZzRqZTYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unidrug Unani Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "84327",
+     "name": "Calendula Antiseptic Ointment – 10gm (Pragati Homoeo)",
+     "pack": "10gm Tube",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0MzI3Lzg0MzI3LUNhbGVuZHVsYS1BbnRpY2VwdGljLU9pbnRtZW50LTEwZ20tUHJhZ2F0aS1Ib21vZW8tazVvbGoyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pragati",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "77352",
+     "name": "Rheumasol",
+     "pack": "Strip",
+     "price": 58,
+     "mrp": 60,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MzUyLzc3MzUyLXJoZXVtYXNvbC03azFpYnQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Pragati",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "77258",
+     "name": "Niloy Spot Cream 75gm",
+     "pack": "75gm Jar",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjU4Lzc3MjU4LU5pbG95LTc1Z20tY29weS00Y3NleHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "86653",
+     "name": "Lycopodium 1M 30ml (Zoha Homeo)",
+     "pack": "30ml Bottle",
+     "price": 135,
+     "mrp": 150,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2NjUzLzg2NjUzLUx5Y29wb2RpdW0tMU0tMzBtbC1ab2hhLUhvbWVvLXluczQ4bS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Zoha Homoeo",
+     "rx": false
+    },
+    {
+     "id": "77483",
+     "name": "DP Alfa 450ml",
+     "pack": "450ml Bottle",
+     "price": 315,
+     "mrp": 350,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3NDgzLzc3NDgzLWFsZmEtem9wbTNlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Deeplaid",
+     "rx": false
+    },
+    {
+     "id": "76829",
+     "name": "Sanguinaria Nitri-3X F 20gm",
+     "pack": "1's Pack",
+     "price": 225,
+     "mrp": 250,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2ODI5Lzc2ODI5LVNhbmd1aW5hcmlhLU5pdHJpLTN4LUYtMjBnbS1jb3B5LTkybW5lcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "93699",
+     "name": "Pelargo 20 Capsule (Pelargonium Extract)",
+     "pack": "Strip",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkzNjk5LzkzNjk5LVBlbGFyZ28tMjAtQ2Fwc3VsZS1QZWxhcmdvbml1bS1FeHRyYWN0LWNvcHktY252MnkxLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "IBN HAISAM Herbal & Nutraceuticals",
+     "rx": false
+    },
+    {
+     "id": "77264",
+     "name": "Diabuksh 500",
+     "pack": "Box",
+     "price": 432,
+     "mrp": 480,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3MjY0Lzc3MjY0LURpYWJ1a2hzLWNvcHktanlicTQ4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "J. Buksh & co. Ltd",
+     "rx": false
+    },
+    {
+     "id": "77394",
+     "name": "DP Dianil Syzygium 30ml",
+     "pack": "30ml Bottle",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc3Mzk0Lzc3Mzk0LURQLURpYW5pbC0zMG1sLWNvcHktMG1pbGZsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Deeplaid",
+     "rx": false
+    },
+    {
+     "id": "40005",
+     "name": "Diakit",
+     "pack": "Box",
+     "price": 405,
+     "mrp": 450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQwMDA1LzQwMDA1LURheWFraXQtY29weS13aTBqbWguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Biomedics Pharmaceuticals",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "79586",
+     "name": "Chelidonium Majus 3x (Modern)",
+     "pack": "Box",
+     "price": 152,
+     "mrp": 160,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5NTg2Lzc5NTg2LUNoZWxpZG9uaXVtLU1hanVzLTNYLUNoaXJvdGEtY29weS00aDMzeXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Modern Herbal Food Ltd",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Homeopathy",
+   "paragraphs": [
+    "Shop homeopathic dilutions, mother tinctures and Ayurvedic remedies grouped by health concern, from fever and flu to digestion, skin and joint care.",
+    "These remedies are not a substitute for medical treatment. See a doctor if symptoms are severe, last more than a few days or keep coming back."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is a homeopathic dilution?",
+     "a": "It is a remedy prepared by repeated dilution, shown with a potency such as 30C or 200C on the label."
+    },
+    {
+     "q": "Can I take homeopathy with other medicines?",
+     "a": "Many people do, but tell your doctor about every remedy you take."
+    },
+    {
+     "q": "Are Ayurvedic products listed here too?",
+     "a": "Yes. Ayurvedic remedies have their own category and row on this page."
+    },
+    {
+     "q": "How should I store remedies?",
+     "a": "Keep them in a cool, dry place away from sunlight and strong smells."
+    }
+   ]
+  }
+ ]
+}

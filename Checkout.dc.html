@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Connect Checkout</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Hind+Siliguri:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F7F7F4;font-family:'Inter','Hind Siliguri',system-ui,sans-serif;color:#14231B}
+a{color:#1E6B43;text-decoration:none}a:hover{color:#123A29}
+button{font-family:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+input,select,textarea{font-family:inherit}
+:focus-visible{outline:2px solid #1E6B43;outline-offset:2px}
+.hc-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.hc-burger{display:none}
+@media (max-width: 767px){
+  .hc-nav{display:none !important}
+  .hc-burger{display:flex !important}
+  .hc-hide-sm{display:none !important}
+  .hc-stack-sm{flex-direction:column !important;grid-template-columns:1fr !important}
+  .hc-sidebar-sm{order:2}
+  .hc-table-cards table, .hc-table-cards thead, .hc-table-cards tbody, .hc-table-cards tr, .hc-table-cards td, .hc-table-cards th{display:block;width:100% !important;min-width:0 !important}
+  .hc-table-cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .hc-table-cards tr{border:1px solid #E6E8E2;border-radius:14px;padding:12px;margin-bottom:10px;background:#FFFFFF}
+  .hc-table-cards td{border:none !important;padding:4px 0 !important}
+  .hc-table-cards td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;color:#636F68}
+}
+/* checkout page */
+.hc-co-bar{display:none}
+@media (max-width: 767px){
+  .hc-co-steps{display:none !important}
+  .hc-co-bar.hc-show-sm{display:flex !important;align-items:center;gap:12px;bottom:0 !important;padding-bottom:calc(12px + env(safe-area-inset-bottom)) !important}
+  .hc-co-main{padding-bottom:112px !important;gap:16px !important}
+  .hc-co-h1{font-size:24px !important;margin-bottom:12px !important}
+  .hc-co-top{padding-top:16px !important}
+  .hc-burger.hc-co-noburger{display:none !important}
+  .hc-co-hdr > div{flex-wrap:nowrap !important;gap:8px !important}
+  .hc-co-logo img{height:40px !important}
+  .hc-co-help{padding:0 !important}
+  .hc-co-hdr{flex-wrap:nowrap !important;gap:8px !important}
+  .hc-co-main dd{white-space:nowrap}
+}
+
+
+/* hc-pk:start — LocationPicker / CentrePicker (BRIEF6) */
+.hc-pk-pop{position:absolute;top:calc(100% + 6px);left:0;z-index:60;width:360px;max-width:calc(100vw - 32px);max-height:440px;overflow-y:auto;background:#FFFFFF;border:1px solid #E6E8E2;border-radius:16px;box-shadow:0 16px 40px rgba(20,35,27,0.16);box-sizing:border-box;text-align:left}
+.hc-pk-pop.hc-pk-end{left:auto;right:0}
+.hc-pk-pop .hc-pk-head{position:sticky;top:0;background:#FFFFFF;z-index:1;border-radius:16px 16px 0 0}
+.hc-pk-inline{background:#FFFFFF;border:1px solid #E6E8E2;border-radius:18px;box-shadow:0 12px 32px rgba(20,35,27,0.08);box-sizing:border-box;margin-top:8px}
+.hc-pk-bg{display:none}
+.hc-pk-row:hover{box-shadow:inset 0 0 0 1px #D6E2D8}
+.hc-pk-row[aria-disabled="true"]:hover{box-shadow:none}
+@media (max-width: 767px){
+  .hc-pk-pop{position:fixed !important;left:0 !important;right:0 !important;top:auto !important;bottom:0 !important;width:auto !important;max-width:none !important;max-height:86vh !important;border-radius:20px 20px 0 0 !important;z-index:90 !important;padding-bottom:env(safe-area-inset-bottom)}
+  .hc-pk-pop .hc-pk-head{border-radius:20px 20px 0 0}
+  .hc-pk-bg{display:block;position:fixed;inset:0;background:rgba(20,35,27,0.45);z-index:89}
+  body *:has(.hc-pk-pop){z-index:95 !important}
+}
+/* hc-pk:end */
+/* a11y-touch:start (mobile hit area >= 44px for text links; layout neutral) */
+@media (max-width: 767px){a:is(:not([class]),.hc-desk):not(:has(*)):not([style*="display"]):not([style^="height"]):not([style*=" height:"]):not([style*="min-height"]):not([style*="padding"]):not([style*="background"]):not([style*="border"]){padding-top:14px;padding-bottom:14px;margin-top:-14px;margin-bottom:-14px}}
+/* a11y-touch:end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* hc-shell:start */
+.hc-burger{display:none}
+.hc-bottom{display:none}
+.hc-show-sm{display:none !important}
+img{max-width:100%}
+.hc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hc-header{background:#FFFFFF;border-bottom:1px solid #E9ECE7;position:sticky;top:0;z-index:40;box-shadow:0 2px 10px rgba(20,35,27,0.04)}
+.hc-header a:hover{color:inherit}
+.hc-hrow{max-width:1280px;margin:0 auto;padding:12px 24px;display:flex;gap:10px 18px;align-items:center;box-sizing:border-box}
+.hc-burger{width:44px;height:44px;border-radius:12px;border:1px solid #E6E8E2;align-items:center;justify-content:center;color:#14231B;flex:none}
+.hc-logo{display:flex;align-items:center;flex:none}
+.hc-logo img{height:44px;width:auto;display:block}
+.hc-loc{display:flex;align-items:center;gap:8px;background:transparent;border:none;padding:4px 8px;min-height:48px;text-align:left;flex:none;border-radius:12px;cursor:pointer;font:inherit;color:#14231B}
+.hc-loc:hover{background:#F4F7F4}
+.hc-loc small,.hc-act small{display:block;font-size:12px;line-height:1.2;color:#636F68}
+.hc-loc b{display:flex;align-items:center;gap:2px;font-size:14px;line-height:1.3;color:#14231B}
+.hc-search{flex:1 1 360px;min-width:0;display:flex;align-items:center;background:#F5F7F5;border:1px solid #DCE3DD;border-radius:14px;height:50px;box-sizing:border-box;position:relative}
+.hc-search input:focus-visible{outline:none}
+.hc-search:focus-within{border-color:#2E7D55;background:#FFFFFF;box-shadow:0 0 0 3px rgba(30,107,67,0.12)}
+.hc-s-ic{display:flex;margin-left:14px;color:#636F68;flex:none}
+.hc-search input{flex:1;border:none;background:transparent;padding:0 10px;font-size:15px;color:#14231B;min-width:0;height:100%;outline:none}
+.hc-search button{border:none;background:#2E7D55;color:#FFFFFF;height:40px;margin:0 4px;padding:0 20px;border-radius:10px;font-weight:700;font-size:15px;flex:none;cursor:pointer}
+.hc-act{display:flex;align-items:center;gap:8px;color:#14231B;min-height:48px;min-width:44px;flex:none;border-radius:12px}
+.hc-act-ic{width:38px;height:38px;border-radius:12px;background:#EEF6F0;color:#2E7D55;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-act b{display:block;font-size:14px;font-weight:700;line-height:1.25}
+.hc-cart{display:flex;align-items:flex-end;gap:2px;color:#14231B;min-height:48px;min-width:48px;flex:none;padding:0 2px 4px;box-sizing:border-box}
+.hc-cart-i{position:relative;display:block;width:44px;height:34px;flex:none}
+.hc-cart-i svg{position:absolute;left:0;bottom:0}
+.hc-cart-n{position:absolute;left:26px;top:-1px;transform:translateX(-50%);min-width:18px;text-align:center;font-size:17px;font-weight:800;line-height:1;color:#E3262B}
+.hc-cart-t{font-size:15px;font-weight:700;line-height:1;padding-bottom:4px}
+.hc-tabs{max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;box-sizing:border-box}
+.hc-tabs-c{display:flex;gap:4px;justify-content:center}
+.hc-tab{display:flex;align-items:center;gap:8px;height:52px;padding:0 18px;font-size:15px;font-weight:600;color:#3F4D45;position:relative;white-space:nowrap}
+.hc-tab-ic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#F2F5F2;color:#3F4D45;flex:none}
+.hc-tab:hover{color:#2E7D55}
+.hc-tab[aria-current]{color:#2E7D55;font-weight:700}
+.hc-tab[aria-current] .hc-tab-ic{background:#E1F1E6;color:#2E7D55}
+.hc-tab[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-offer{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#3F4D45;justify-self:start;min-height:44px;min-width:0}
+.hc-offer-ic{width:28px;height:28px;border-radius:14px;background:#FFF4DC;color:#A66A00;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-tabs-r{display:flex;justify-content:flex-end;gap:20px;min-width:0}
+.hc-tabs-r a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#3F4D45;min-height:44px;white-space:nowrap}
+.hc-tabs-r a:hover,.hc-offer:hover{color:#2E7D55}
+.hc-cats{border-top:1px solid #EEF0EB;position:relative}
+.hc-cats-in{max-width:1280px;margin:0 auto;padding:0 14px;display:flex;align-items:center;gap:4px;height:48px;box-sizing:border-box}
+.hc-cats-sc{flex:1 1 auto;min-width:0;height:48px;display:flex;align-items:center;gap:2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-behavior:smooth}
+.hc-cats-sc::-webkit-scrollbar{display:none}
+.hc-cats-arr{flex:none;width:44px;height:44px;border-radius:22px;border:1px solid #E6E8E2;background:#FFFFFF;color:#14231B;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;font:inherit}
+.hc-cats-arr:hover{background:#F2F8F4;color:#1F6B45}
+.hc-cat{display:inline-flex;align-items:center;gap:4px;height:48px;padding:0 10px;font-size:14px;font-weight:500;color:#3F4D45;white-space:nowrap;position:relative;flex:none;box-sizing:border-box}
+.hc-cat:hover,.hc-mm:hover > .hc-cat,.hc-mm:focus-within > .hc-cat{color:#1F6B45}
+.hc-cat[aria-current]{color:#1F6B45;font-weight:700}
+.hc-cat[aria-current]::after,.hc-mm:hover > .hc-cat::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-mm{position:static;flex:none;display:flex;height:48px}
+.hc-mm-p{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(1160px, calc(100% - 32px));max-height:calc(100vh - 200px);overflow-y:auto;background:#FFFFFF;border:1px solid #E6E8E2;border-radius:0 0 16px 16px;box-shadow:0 18px 40px rgba(20,35,27,0.12);padding:8px;z-index:60;box-sizing:border-box;text-align:left}
+.hc-mm:hover > .hc-mm-p,.hc-mm:focus-within > .hc-mm-p{display:block}
+.hc-mm-p a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;border-radius:10px;font-size:14px;color:#14231B}
+.hc-mm-p a:hover,.hc-mm-p a:focus-visible{background:#F2F8F4;color:#1F6B45}
+.hc-mm-p a svg:last-child{margin-left:auto}
+.hc-mm-med{left:max(16px, calc(50% - 626px));transform:none;width:min(780px, calc(100% - 32px));min-height:420px;padding:8px}
+.hc-mm-med > .hc-mm-i > a,.hc-mm-med > .hc-hc-all{width:300px;box-sizing:border-box}
+.hc-mm-i{position:static}
+.hc-mm-s{display:none;position:absolute;left:316px;top:8px;right:8px;bottom:8px;padding:4px 16px 8px;border-left:1px solid #EEF0EB;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:0 16px;box-sizing:border-box}
+.hc-mm-st{grid-column:1 / -1;display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;color:#14231B;padding:0 10px}
+.hc-mm-i:hover > .hc-mm-s,.hc-mm-i:focus-within > .hc-mm-s{display:grid}
+.hc-mm-med:not(:has(.hc-mm-i:hover, .hc-mm-i:focus-within)) > .hc-mm-i:first-child > .hc-mm-s{display:grid}
+.hc-mm-med:not(:has(.hc-mm-i:hover, .hc-mm-i:focus-within)) > .hc-mm-i:first-child > a,.hc-mm-i:hover > a,.hc-mm-i:focus-within > a{background:#F2F8F4;color:#1F6B45;font-weight:700}
+.hc-hc-p{padding:18px 20px 12px}
+.hc-hc-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px 18px}
+.hc-hc-c{display:flex;flex-direction:column}
+.hc-hc-p .hc-hc-c a{min-height:40px;padding:0 6px;font-size:14px;color:#3F4D45}
+.hc-hc-p .hc-hc-c a.hc-hc-h{min-height:44px;font-weight:700;color:#14231B;font-size:15px}
+.hc-mm-p .hc-hc-all{margin-top:8px;border-top:1px solid #EEF0EB;border-radius:0;padding-top:4px;justify-content:flex-start;gap:8px;font-weight:700;color:#1F6B45}
+.hc-mm-p .hc-hc-all svg:last-child{margin-left:0}
+.hc-act[aria-current]{color:#1F6B45}
+.hc-act[aria-current] .hc-act-ic{background:#E1F1E6}
+.hc-act-o b{color:#14231B}
+.hc-cat-sep{width:1px;height:22px;background:#DCE3DD;margin:0 8px;flex:none}
+.hc-cat-q{display:inline-flex;align-items:center;gap:6px}
+.hc-cat-qi{color:#2E7D55;display:inline-flex}
+.hc-actb{background:none;border:none;font-family:inherit;cursor:pointer;padding:0;text-align:left}
+.hc-qsel{position:relative;flex:none}
+.hc-qsel-b{display:flex;align-items:center;gap:10px;height:54px;min-width:220px;padding:0 12px 0 14px;border:1px solid #DCE3DD;border-radius:14px;background:#FFFFFF;font-family:inherit;color:#14231B;cursor:pointer;text-align:left;box-sizing:border-box}
+.hc-qsel-b span{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.2}
+.hc-qsel-b small{font-size:12px;color:#636F68;font-weight:600}
+.hc-qsel-b b{font-size:15px;white-space:nowrap}
+.hc-qsel-b:hover{border-color:#B9C2BC}
+.hc-qsel-l{position:absolute;left:0;bottom:calc(100% + 6px);z-index:40;list-style:none;margin:0;padding:6px;width:100%;min-width:240px;max-height:300px;overflow-y:auto;background:#FFFFFF;border:1px solid #E6E8E2;border-radius:14px;box-shadow:0 18px 40px rgba(20,35,27,0.16);box-sizing:border-box}
+.hc-qsel-l button{width:100%;min-height:44px;text-align:left;padding:0 12px;border:none;border-radius:10px;background:none;font-family:inherit;font-size:14px;color:#14231B;cursor:pointer}
+.hc-qsel-l button:hover{background:#F4F7F4}
+.hc-qsel-l button[aria-selected="true"]{background:#F1F4F2;font-weight:700}
+.hc-qsel-m{flex:1;min-width:0}
+@media (max-width: 767px){ .hc-buybar .hc-qsel{flex:1 1 0;min-width:0} .hc-buybar .hc-qsel-b{min-width:0;width:100%;padding:0 8px 0 10px} .hc-buybar .hc-qsel-b b{font-size:13px;overflow:hidden;text-overflow:ellipsis} }
+.hc-qsel-m .hc-qsel-b{min-width:0;width:100%;height:48px;padding:0 8px 0 10px;gap:4px}
+.hc-qsel-m .hc-qsel-b b{font-size:13px;overflow:hidden;text-overflow:ellipsis}
+.hc-cart{background:transparent;border:none;font:inherit;cursor:pointer}
+.hc-sd{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);background:#FFFFFF;border:1px solid #E6E8E2;border-radius:16px;box-shadow:0 18px 40px rgba(20,35,27,0.14);padding:12px 16px 14px;z-index:70;max-height:70vh;overflow-y:auto;box-sizing:border-box}
+.hc-search:focus-within .hc-sd{display:block}
+.hc-sd-tabs{display:flex;gap:4px;border-bottom:1px solid #EEF0EB;margin-bottom:10px}
+.hc-sd-tabs a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;font-size:14px;font-weight:600;color:#3F4D45;position:relative}
+.hc-sd-tabs a[aria-current]{color:#2E7D55;font-weight:700}
+.hc-sd-tabs a[aria-current]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-sd-h{display:flex;justify-content:space-between;align-items:center}
+.hc-sd-h b,.hc-sd-t{font-size:13px;font-weight:700;color:#636F68}
+.hc-sd-h a{font-size:13px;font-weight:600;color:#2E7D55;min-height:44px;display:inline-flex;align-items:center}
+.hc-sd-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.hc-sd-chips a{height:36px;padding:0 14px;border-radius:18px;background:#F2F5F2;display:inline-flex;align-items:center;font-size:14px;color:#14231B}
+.hc-sd-t{display:block;margin:8px 0 2px}
+.hc-sd ul{list-style:none;margin:0 0 4px;padding:0}
+.hc-sd li a{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;color:#14231B;border-radius:8px;padding:0 6px}
+.hc-sd li a:hover{background:#F4F7F4}
+.hc-sd li a svg:last-child{margin-left:auto}
+.hc-mm-ic{width:28px;height:28px;border-radius:8px;background:#EEF6F0;color:#2E7D55;display:flex;align-items:center;justify-content:center;flex:none}
+.hc-bn{background:none;border:none;font-family:inherit;cursor:pointer;padding:0;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;font-size:12px;font-weight:600;color:#636F68}
+.hc-bn[aria-current]{color:#2E7D55;font-weight:700}
+.hc-bn-i{position:relative;display:flex}
+.hc-bn-n{position:absolute;left:14px;top:-6px;min-width:18px;height:18px;border-radius:9px;background:#E3262B;color:#FFFFFF;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px;box-sizing:border-box}
+.hc-mtabs{display:flex;background:#FFFFFF;border-bottom:1px solid #E9ECE7;padding:0 8px}
+.hc-mtabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0 10px;font-size:13px;font-weight:600;color:#3F4D45;position:relative;min-height:44px}
+.hc-mtabs a .hc-tab-ic{width:36px;height:36px;border-radius:12px}
+.hc-mtabs a[aria-current]{color:#2E7D55;font-weight:700}
+.hc-mtabs a[aria-current] .hc-tab-ic{background:#E1F1E6;color:#2E7D55}
+.hc-mtabs a[aria-current]::after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#2E7D55}
+.hc-mcats{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;background:#FFFFFF;border-bottom:1px solid #E9ECE7;scrollbar-width:none}
+.hc-mcats::-webkit-scrollbar{display:none}
+.hc-mcats{align-items:center}
+.hc-mcats a{flex:none;display:inline-flex;align-items:center;height:44px !important;min-height:44px !important;padding:0 16px !important;border-radius:22px;box-sizing:border-box;line-height:1;background:#F2F5F2;color:#3F4D45;font-size:13px;font-weight:600;white-space:nowrap}
+.hc-mcats a[aria-current]{background:#2E7D55;color:#FFFFFF}
+@media (max-width: 1279px){
+  .hc-tabs-r a[href^="tel"]{display:none}
+  .hc-hrow{gap:10px 12px}
+  .hc-act-o .hc-act-tx,.hc-hrow > a[href="Prescription.dc.html"] > span:last-child{display:none}
+  .hc-loc b{font-size:13px}
+}
+@media (max-width: 1023px){
+  .hc-header .hc-desk{display:none !important}
+  .hc-tabs{display:flex;justify-content:center}
+  .hc-mm-p{display:none !important}
+  .hc-cat::after{display:none}
+  .hc-cat[aria-current]::after{display:block}
+}
+@media (max-width: 767px){
+  .hc-act-o{display:none !important}
+  .hc-cats-arr{display:none}
+}
+@media (max-width: 767px){
+  body:has(.hc-bottom){padding-bottom:72px}
+  .hc-header{position:relative}
+  .hc-hrow{flex-wrap:wrap !important;padding:10px 16px !important;gap:10px !important}
+  .hc-logo{margin-right:auto}
+  .hc-logo img{height:38px !important}
+  .hc-search{order:10;flex:1 1 100% !important;height:48px !important}
+  .hc-search button{padding:0 14px}
+  .hc-tabs{padding:0 8px}
+  .hc-tabs-c{width:100%;gap:0}
+  .hc-tab{flex:1;flex-direction:column;height:auto;padding:6px 0 10px;gap:4px;font-size:13px}
+  .hc-tab-ic{width:36px;height:36px;border-radius:12px}
+  .hc-tab[aria-current]::after{left:22%;right:22%}
+  .hc-cats-in{padding:0 8px;height:44px}
+  .hc-cats-sc,.hc-mm{height:44px}
+  .hc-cat{height:44px;font-size:13px}
+  .hc-burger{display:flex !important}
+  .hc-bottom{display:flex !important;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FFFFFF;border-top:1px solid #E6E8E2;padding:4px 4px calc(4px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(20,35,27,0.06)}
+  .hc-hide-sm{display:none !important}
+  .hc-show-sm{display:block !important}
+  .hc-stack-sm{flex-direction:column !important;grid-template-columns:1fr !important}
+  .hc-g1-sm{grid-template-columns:minmax(0,1fr) !important}
+  .hc-g2-sm{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  .hc-g3-sm{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+  .hc-g4-sm{grid-template-columns:repeat(4,minmax(0,1fr)) !important}
+  .hc-rail-sm{display:grid !important;grid-auto-flow:column !important;grid-auto-columns:minmax(156px,44%) !important;grid-template-columns:none !important;overflow-x:auto !important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .hc-rail-sm > *{scroll-snap-align:start}
+  .hc-px-sm{padding-left:16px !important;padding-right:16px !important}
+  .hc-sec-sm{padding-top:32px !important}
+  .hc-card-sm{padding:16px !important;border-radius:16px !important}
+  .hc-full-sm{width:100% !important;flex:1 1 100% !important}
+  .hc-h1-sm{font-size:26px !important;line-height:1.2 !important}
+  .hc-h2-sm{font-size:20px !important}
+  .hc-sticky-cta-sm{position:fixed !important;left:0;right:0;bottom:64px;z-index:45;margin:0 !important;border-radius:0 !important;padding:12px 16px !important;background:#FFFFFF;border-top:1px solid #E6E8E2;box-shadow:0 -4px 16px rgba(20,35,27,0.08)}
+  .hc-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .hc-table-cards table, .hc-table-cards thead, .hc-table-cards tbody, .hc-table-cards tr, .hc-table-cards td, .hc-table-cards th{display:block;width:100% !important;min-width:0 !important}
+  .hc-table-cards thead{position:absolute !important;width:1px !important;height:1px !important;overflow:hidden !important;clip:rect(0 0 0 0)}
+  .hc-table-cards tr{border:1px solid #E6E8E2;border-radius:14px;padding:12px;margin-bottom:10px;background:#FFFFFF}
+  .hc-table-cards td{border:none !important;padding:4px 0 !important}
+  .hc-table-cards td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;color:#66726B}
+  footer a{min-height:44px;display:inline-flex;align-items:center}
+}
+@media (max-width: 389px){
+  div[style*="max-width: 390px; margin: 0 auto; height"]{height:auto !important}
+}
+/* hc-shell:end */
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F7F7F4; font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif; color: #14231B">
+
+<div style="background: #123A29; color: #E6F2E8; font-size: 13px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 8px clamp(16px, 3vw, 24px); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center">
+<span>Genuine medicine, checked by a pharmacist before it leaves us</span>
+<div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: center">
+<a href="tel:09606990000" style="color: #FFFFFF; font-weight: 600">Hotline 09606-990000</a>
+<a href="https://wa.me/8801313362101" style="color: #FFFFFF; font-weight: 600">WhatsApp order</a>
+</div>
+</div>
+</div>
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E6E8E2">
+<div class="hc-co-hdr" style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(16px, 3vw, 24px); display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap">
+<a href="Main.dc.html" aria-label="Health Connect home" class="hc-co-logo" style="display: flex; align-items: center"><img src="./assets/8d9a2ac4bfc3cdd70a4b7673fa030c3e.png" alt="Health Connect" style="height: 48px; width: auto; display: block"></a>
+<a href="MMenu.dc.html" class="hc-burger hc-co-noburger" aria-label="Open menu" style="width:44px;height:44px;border-radius:12px;border:1px solid #E6E8E2;align-items:center;justify-content:center;color:#14231B"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></a>
+<span class="hc-hide-sm" style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; color: #123A29; padding-left: 20px; border-left: 1px solid #E6E8E2"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Secure checkout</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap">
+<a href="Cart.dc.html" style="font-weight: 600; font-size: 14px; color: #3F4D45; display: flex; align-items: center; gap: 6px; min-height: 44px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back to cart</a>
+<a href="tel:09606990000" aria-label="Need help? Call 09606-990000" class="hc-co-help" style="display: flex; align-items: center; justify-content: center; gap: 8px; background: #EEF4EF; color: #123A29; font-weight: 700; font-size: 14px; padding: 0 16px; border-radius: 12px; height: 46px; min-width: 46px; box-sizing: border-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span class="hc-hide-sm">Need help? 09606-990000</span></a>
+</div>
+</div>
+</header>
+
+<main>
+<section aria-label="Checkout steps" class="hc-co-top" style="max-width: 1280px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 24px) 0">
+<nav aria-label="Breadcrumb" class="hc-hide-sm" style="font-size: 13px; color: #636F68; margin-bottom: 10px"><a href="Main.dc.html" style="color: #3F4D45">Home</a> <span aria-hidden="true">/</span> <a href="Cart.dc.html" style="color: #3F4D45">Cart</a> <span aria-hidden="true">/</span> <span>Checkout</span></nav>
+<h1 class="hc-co-h1" style="margin: 0 0 18px; font-size: clamp(30px, 4.2vw, 40px); font-weight: 700; letter-spacing: -0.02em">Checkout</h1>
+<div class="hc-show-sm" role="status" style="background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 14px; padding: 12px 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap"><span style="font-size: 14px; font-weight: 700; color: #14231B">Step {{stepNow}} of 5 · {{stepName}}</span><span style="font-size: 12px; color: #636F68">{{stepNextText}}</span></div>
+<div aria-hidden="true" style="height: 4px; border-radius: 999px; background: #E6E8E2; margin-top: 10px; overflow: hidden"><div style="width: {{stepPct}}; height: 4px; border-radius: 999px; background: #1E6B43"></div></div>
+</div>
+<ol class="hc-co-steps" style="list-style: none; margin: 0; padding: 10px; background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 8px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<li style="display: flex">
+<button type="button" onClick="{{s.go}}" aria-current="{{s.current}}" style="flex: 1; display: flex; align-items: center; gap: 12px; border: none; border-radius: 12px; background: {{s.bg}}; padding: 10px 14px; min-height: 56px; text-align: left">
+<span style="width: 32px; height: 32px; border-radius: 16px; flex: none; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; background: {{s.dotBg}}; color: {{s.dotFg}}; border: 2px solid {{s.dotBorder}}"><sc-if value="{{s.done}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></sc-if><sc-if value="{{s.notDone}}" hint-placeholder-val="{{true}}">{{s.n}}</sc-if></span>
+<span style="display: flex; flex-direction: column; gap: 1px; min-width: 0"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{s.label}}</span><span style="font-size: 12px; color: {{s.stateColor}}; font-weight: 600">{{s.state}}</span></span>
+</button>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<section class="hc-co-main" style="max-width: 1280px; margin: 0 auto; padding: 20px clamp(16px, 3vw, 24px) 64px; display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+<section aria-labelledby="who-h" style="background: #FFFFFF; border: 1px solid #D6E2D8; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="who-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{whoNumBg}}; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span>Your details</h2>
+<sc-if value="{{verified}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{changeWho}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">{{changeWhoLabel}}</button></sc-if>
+</div>
+<sc-if value="{{signedIn}}" hint-placeholder-val="{{false}}">
+<p role="status" style="margin: 0; font-size: 15px; line-height: 1.5; color: #3F4D45"><strong style="color: #14231B">Signed in as Rahim Uddin</strong> · {{whoPhone}} · 2 patients on this account</p>
+</sc-if>
+<sc-if value="{{isGuest}}" hint-placeholder-val="{{false}}">
+<div role="status" style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3F4D45"><strong style="color: #14231B">Guest · {{guestName}}</strong> · {{whoPhone}} · <span style="color: #1E6B43; font-weight: 700">Verified</span></p>
+<span style="font-size: 13px; line-height: 1.5; color: #636F68">We'll save this booking to your phone number. Sign in later with the same number to see your reports and Patient ID.</span>
+</div>
+</sc-if>
+<sc-if value="{{whoOpen}}" hint-placeholder-val="{{true}}">
+<div role="radiogroup" aria-label="How do you want to check out" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 12px">
+<sc-for list="{{whoTabs}}" as="wt" hint-placeholder-count="2">
+<button type="button" role="radio" aria-checked="{{wt.checked}}" onClick="{{wt.pick}}" style="display: flex; gap: 12px; align-items: flex-start; text-align: left; background: {{wt.bg}}; border: 1.5px solid {{wt.border}}; border-radius: 16px; padding: 14px 16px; min-height: 44px">
+<span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid {{wt.dot}}; flex: none; display: flex; align-items: center; justify-content: center; margin-top: 1px; background: #FFFFFF"><sc-if value="{{wt.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 5px; background: #1E6B43"></span></sc-if></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{wt.title}}</span><span style="font-size: 13px; line-height: 1.45; color: #636F68">{{wt.text}}</span></span>
+</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px">
+<sc-if value="{{guestTab}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="g-name" style="font-size: 12px; font-weight: 700; color: #3F4D45">Your name</label>
+<input id="g-name" type="text" autocomplete="name" value="{{idName}}" onInput="{{onIdName}}" aria-invalid="{{idNameInvalid}}" placeholder="e.g. Rahim Uddin" style="height: 46px; border: 1px solid {{idNameBorder}}; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0">
+<sc-if value="{{idNameErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Enter your name.</span></sc-if>
+</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="g-phone" style="font-size: 12px; font-weight: 700; color: #3F4D45">Mobile number</label>
+<input id="g-phone" type="tel" autocomplete="tel" inputmode="numeric" value="{{idPhone}}" onInput="{{onIdPhone}}" aria-invalid="{{idPhoneInvalid}}" placeholder="01711-234567" style="height: 46px; border: 1px solid {{idPhoneBorder}}; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0">
+<sc-if value="{{idPhoneErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Enter an 11-digit mobile number starting with 01.</span></sc-if>
+</div>
+</div>
+<sc-if value="{{idExists}}" hint-placeholder-val="{{false}}">
+<div role="alert" data-dev-note="Sample: any number starting 01711 is treated as an existing account." style="display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: #FBF4E4; border-radius: 12px; padding: 12px 16px">
+<span style="flex: 1 1 240px; min-width: 0; font-size: 14px; line-height: 1.5; color: #7A5300"><strong style="color: #14231B">This number already has an account — continue to sign in.</strong> We'll send a code to {{whoPhone}}. Your saved patients and addresses will load.</span>
+<button type="button" onClick="{{continueSignIn}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 14px">Continue to sign in</button>
+</div>
+</sc-if>
+<sc-if value="{{idNotSent}}" hint-placeholder-val="{{true}}">
+<div><button type="button" onClick="{{sendOtp}}" style="height: 50px; padding: 0 24px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Send code by SMS</button></div>
+</sc-if>
+<sc-if value="{{idSent}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
+<div style="flex: 0 1 220px; display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="g-otp" style="font-size: 12px; font-weight: 700; color: #3F4D45">6-digit code sent to {{whoPhone}}</label>
+<input id="g-otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" value="{{idOtp}}" onInput="{{onIdOtp}}" aria-invalid="{{idOtpInvalid}}" placeholder="••••••" style="height: 46px; border: 1px solid {{idOtpBorder}}; border-radius: 12px; padding: 0 14px; font-size: 18px; letter-spacing: 0.3em; color: #14231B; background: #FFFFFF; min-width: 0">
+</div>
+<button type="button" onClick="{{verifyOtp}}" style="height: 46px; padding: 0 22px; border-radius: 12px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Verify</button>
+<button type="button" onClick="{{sendOtp}}" style="height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Resend code</button>
+</div>
+<sc-if value="{{idOtpErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Enter the 6-digit code from the SMS.</span></sc-if>
+</sc-if>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #636F68">{{whoCopy}}</p>
+</sc-if>
+</section>
+
+<section aria-labelledby="addr-h" style="background: #FFFFFF; border: 1px solid {{sec1.border}}; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="addr-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{sec1.numBg}}; color: {{sec1.numFg}}; font-size: 14px; display: flex; align-items: center; justify-content: center">1</span>Delivery address</h2>
+<sc-if value="{{sec1.done}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{go1}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Change</button></sc-if>
+<sc-if value="{{sec1.open}}" hint-placeholder-val="{{true}}"><span style="font-size: 13px; color: #636F68">For medicine delivery and Home collection</span></sc-if>
+</div>
+<sc-if value="{{sec1.done}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3F4D45"><strong style="color: #14231B">{{addrTitle}}</strong> · {{addrLine}}</p>
+</sc-if>
+<sc-if value="{{sec1.open}}" hint-placeholder-val="{{true}}">
+<div role="radiogroup" aria-label="Delivery address" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 12px">
+<sc-for list="{{addresses}}" as="a" hint-placeholder-count="4">
+<button type="button" role="radio" aria-checked="{{a.checked}}" onClick="{{a.pick}}" style="display: flex; gap: 12px; align-items: flex-start; text-align: left; background: {{a.bg}}; border: 1.5px solid {{a.border}}; border-radius: 16px; padding: 16px; min-height: 44px">
+<span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid {{a.dot}}; flex: none; display: flex; align-items: center; justify-content: center; margin-top: 1px; background: #FFFFFF"><sc-if value="{{a.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 5px; background: #1E6B43"></span></sc-if></span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{a.label}}</span><span style="background: {{a.tagBg}}; color: {{a.tagFg}}; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px">{{a.zone}}</span></span>
+<span style="font-size: 14px; color: #3F4D45; font-weight: 600">{{a.name}}</span>
+<span style="font-size: 13px; line-height: 1.45; color: #636F68">{{a.line}}</span>
+</span>
+</button>
+</sc-for>
+</div>
+
+<sc-if value="{{isNewAddr}}" hint-placeholder-val="{{false}}">
+<div style="border-top: 1px solid #E6E8E2; padding-top: 18px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 16px; font-weight: 700">New address</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">Full name<input type="text" autocomplete="name" placeholder="e.g. Rahim Uddin" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">Mobile number<input type="tel" autocomplete="tel" inputmode="numeric" placeholder="01711-234567" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">Division<select onChange="{{onDiv}}" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 12px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"><sc-for list="{{divOptions}}" as="o" hint-placeholder-count="8"><option value="{{o}}">{{o}}</option></sc-for></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">District<select onChange="{{onDist}}" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 12px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"><sc-for list="{{distOptions}}" as="o" hint-placeholder-count="5"><option value="{{o}}">{{o}}</option></sc-for></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">Upazila / Area<select onChange="{{onUpz}}" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 12px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"><sc-for list="{{upzOptions}}" as="o" hint-placeholder-count="7"><option value="{{o}}">{{o}}</option></sc-for></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">House, road, block<input type="text" autocomplete="address-line1" placeholder="House 12, Road 4, Block C" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45">Note for the rider (optional)<input type="text" placeholder="e.g. Call before coming, 3rd floor" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"></label>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #3F4D45; min-height: 44px"><input type="checkbox" checked="" style="width: 20px; height: 20px; accent-color: #1E6B43">Save this address for next time</label>
+</div>
+</sc-if>
+
+<div aria-live="polite" style="display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: {{zoneBg}}; border-radius: 12px; padding: 12px 16px">
+<span style="background: #FFFFFF; color: {{zoneFg}}; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px">{{zoneLabel}}</span>
+<span style="font-size: 15px; color: #14231B; flex: 1 1 240px; min-width: 0"><strong>Delivery charge {{regularCharge}}</strong> <span style="color: #3F4D45">for {{areaShort}}</span></span>
+<span style="font-size: 13px; color: #3F4D45">{{zoneNote}}</span>
+</div>
+<div style="display: flex; justify-content: flex-end"><button type="button" onClick="{{go2}}" style="height: 50px; padding: 0 24px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Continue to prescription</button></div>
+</sc-if>
+</section>
+
+<section aria-labelledby="rx-h" style="background: #FFFFFF; border: 1px solid {{sec2.border}}; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="rx-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: {{sec2.titleColor}}"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{sec2.numBg}}; color: {{sec2.numFg}}; font-size: 14px; display: flex; align-items: center; justify-content: center">2</span>Prescription</h2>
+<sc-if value="{{sec2.done}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{go2}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Change</button></sc-if>
+<sc-if value="{{sec2.open}}" hint-placeholder-val="{{false}}"><span style="display: flex; gap: 8px; align-items: center; font-size: 13px; color: #3F4D45"><span style="background: #FFFFFF; color: #8E2A1E; border: 1px solid #FBEEEA; font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 6px">Rx</span>Needed for Seclo 20 mg</span></sc-if>
+</div>
+<sc-if value="{{sec2.done}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; color: #3F4D45"><strong style="color: #14231B">{{rxLabel}}</strong> · {{rxDetail}}</p></sc-if>
+<sc-if value="{{sec2.open}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #3F4D45">Our pharmacist checks the prescription before packing. Choose how you want to share it.</p>
+<div role="radiogroup" aria-label="How to share your prescription" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 12px">
+<sc-for list="{{rxOptions}}" as="o" hint-placeholder-count="3">
+<button type="button" role="radio" aria-checked="{{o.checked}}" onClick="{{o.pick}}" style="display: flex; gap: 12px; align-items: flex-start; text-align: left; background: {{o.bg}}; border: 1.5px solid {{o.border}}; border-radius: 16px; padding: 16px; min-height: 44px">
+<span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid {{o.dot}}; flex: none; display: flex; align-items: center; justify-content: center; margin-top: 1px; background: #FFFFFF"><sc-if value="{{o.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 5px; background: #1E6B43"></span></sc-if></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{o.title}}</span><span style="font-size: 13px; line-height: 1.45; color: #636F68">{{o.text}}</span></span>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{rxUpload}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label for="rx-file" style="position: relative; flex: 1 1 280px; min-width: 0; border: 2px dashed #D6E2D8; border-radius: 16px; background: #F7F7F4; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; cursor: pointer; min-height: 160px">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V7M7 12l5-5 5 5"></path><path d="M5 21h14"></path></svg>
+<span style="font-weight: 700; font-size: 15px; color: #14231B">Drop a photo or PDF here, or browse</span>
+<span style="font-size: 13px; color: #636F68">JPG, PNG or PDF · up to 10 MB each</span>
+<input id="rx-file" type="file" accept="image/*,application/pdf" multiple="" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">
+</label>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; font-weight: 700; color: #3F4D45">Or pick a saved prescription</span>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<sc-for list="{{savedRx}}" as="r" hint-placeholder-count="3">
+<button type="button" onClick="{{r.pick}}" aria-pressed="{{r.pressed}}" style="width: 112px; display: flex; flex-direction: column; gap: 6px; align-items: stretch; background: {{r.bg}}; border: 1.5px solid {{r.border}}; border-radius: 14px; padding: 8px; text-align: left">
+<svg aria-hidden="true" width="92" height="96" viewBox="0 0 92 96"><rect x="4" y="2" width="84" height="92" rx="6" fill="#FFFFFF" stroke="#D6E2D8"></rect><rect x="12" y="10" width="40" height="5" rx="2.5" fill="#1E6B43" opacity="0.7"></rect><rect x="12" y="19" width="26" height="4" rx="2" fill="#D6E2D8"></rect><path d="M12 34h6M15 31v12M15 38l5 6" stroke="#123A29" stroke-width="2" stroke-linecap="round"></path><rect x="26" y="34" width="50" height="4" rx="2" fill="#D6E2D8"></rect><rect x="26" y="44" width="40" height="4" rx="2" fill="#D6E2D8"></rect><rect x="26" y="54" width="46" height="4" rx="2" fill="#D6E2D8"></rect><path d="M54 80c4-6 8 2 12-3s6 2 10-1" stroke="#636F68" stroke-width="1.6" fill="none" stroke-linecap="round"></path></svg>
+<span style="font-size: 12px; font-weight: 700; color: #14231B">{{r.title}}</span>
+<span style="font-size: 12px; color: #636F68">{{r.date}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap"><button type="button" onClick="{{go1}}" style="height: 50px; padding: 0 20px; border-radius: 14px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #123A29; font-weight: 700; font-size: 15px">Back</button><button type="button" onClick="{{go3}}" style="height: 50px; padding: 0 24px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Continue to delivery</button></div>
+</sc-if>
+</section>
+
+<section aria-labelledby="speed-h" style="background: #FFFFFF; border: 1px solid {{sec3.border}}; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="speed-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: {{sec3.titleColor}}"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{sec3.numBg}}; color: {{sec3.numFg}}; font-size: 14px; display: flex; align-items: center; justify-content: center">3</span>Medicine delivery speed</h2>
+<sc-if value="{{sec3.done}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{go3}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Change</button></sc-if>
+</div>
+<sc-if value="{{sec3.done}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; color: #3F4D45"><strong style="color: #14231B">{{speedLabel}} · {{speedPrice}}</strong> · {{etaShort}}</p></sc-if>
+<sc-if value="{{sec3.open}}" hint-placeholder-val="{{false}}">
+<div role="radiogroup" aria-label="Delivery speed" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px">
+<sc-for list="{{speeds}}" as="o" hint-placeholder-count="2">
+<button type="button" role="radio" aria-checked="{{o.checked}}" aria-disabled="{{o.ariaDisabled}}" onClick="{{o.pick}}" style="display: flex; gap: 12px; align-items: flex-start; text-align: left; background: {{o.bg}}; border: 1.5px solid {{o.border}}; border-radius: 16px; padding: 16px; min-height: 44px; opacity: {{o.opacity}}">
+<span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid {{o.dot}}; flex: none; display: flex; align-items: center; justify-content: center; margin-top: 1px; background: #FFFFFF"><sc-if value="{{o.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 5px; background: #1E6B43"></span></sc-if></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{o.title}}</span><span style="font-weight: 700; font-size: 14px; color: #14231B">{{o.price}}</span></span>
+<span style="font-size: 13px; color: #3F4D45">{{o.eta}}</span>
+<span style="font-size: 12px; font-weight: 700; color: {{o.noteColor}}">{{o.note}}</span>
+</span>
+</button>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap"><button type="button" onClick="{{go2}}" style="height: 50px; padding: 0 20px; border-radius: 14px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #123A29; font-weight: 700; font-size: 15px">Back</button><button type="button" onClick="{{go4}}" style="height: 50px; padding: 0 24px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Continue to lab booking</button></div>
+</sc-if>
+</section>
+
+<section aria-labelledby="lab-h" style="background: #FFFFFF; border: 1px solid {{sec4.border}}; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap">
+<h2 id="lab-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: {{sec4.titleColor}}"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{sec4.numBg}}; color: {{sec4.numFg}}; font-size: 14px; display: flex; align-items: center; justify-content: center">4</span>Lab test booking</h2>
+<sc-if value="{{sec4.done}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{go4}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Change</button></sc-if>
+<sc-if value="{{sec4.open}}" hint-placeholder-val="{{false}}"><span style="font-size: 13px; color: #636F68">One booking per diagnostic center</span></sc-if>
+</div>
+<sc-if value="{{sec4.done}}" hint-placeholder-val="{{false}}">
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{labGroups}}" as="g" hint-placeholder-count="2">
+<li style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; color: #3F4D45"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: #EEF4EF; color: #1E6B43; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; flex: none">{{g.ini}}</span><span style="min-width: 0"><strong style="color: #14231B">{{g.long}}</strong> · {{g.summary}}</span></li>
+</sc-for>
+</ul>
+</sc-if>
+<sc-if value="{{sec4.open}}" hint-placeholder-val="{{false}}">
+<sc-for list="{{labGroups}}" as="g" hint-placeholder-count="2">
+<div style="border: 1px solid #E6E8E2; border-radius: 16px; padding: clamp(16px, 2vw, 20px); display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #EEF4EF; color: #1E6B43; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center; flex: none">{{g.ini}}</span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 0; min-width: 0">
+<span style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px"><span style="font-weight: 700; font-size: 17px; color: #14231B; min-width: 0">{{g.long}} <span style="font-weight: 500; color: #636F68">· {{g.city}}</span></span><button type="button" id="{{g.pk.triggerId}}" onClick="{{g.pk.toggle}}" aria-haspopup="dialog" aria-expanded="{{g.pk.expanded}}" aria-label="{{g.chgAria}}" style="min-height: 44px; padding: 0 2px; border: none; background: transparent; color: #1E6B43; font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 3px">Change</button>
+<!--pk:panel|g.pk|hc-pk-pop-->
+<sc-if value="{{g.pk.open}}" hint-placeholder-val="{{false}}">
+<div class="hc-pk-bg" aria-hidden="true" onClick="{{g.pk.close}}"></div>
+<div class="hc-pk-pop" role="dialog" aria-label="{{g.pk.title}}" onKeyDown="{{g.pk.onKey}}">
+<div class="hc-pk-head" style="display: flex; align-items: center; gap: 6px; padding: 8px 8px 8px 12px; border-bottom: 1px solid #F0F1EC">
+<sc-if value="{{g.pk.inDistrict}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{g.pk.back}}" aria-label="Back to centres" style="width: 44px; height: 44px; border-radius: 12px; border: none; background: transparent; color: #14231B; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></button></sc-if>
+<span style="flex: 1; min-width: 0; font-size: 15px; font-weight: 700">{{g.pk.heading}}</span>
+<button type="button" onClick="{{g.pk.close}}" aria-label="Close" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #E6E8E2; background: #FFFFFF; color: #14231B; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div style="padding: 10px 12px 14px; display: flex; flex-direction: column; gap: 8px">
+<sc-if value="{{g.pk.inCentre}}" hint-placeholder-val="{{true}}">
+<button type="button" onClick="{{g.pk.toDistricts}}" aria-haspopup="listbox" aria-label="{{g.pk.distAria}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 12px; border-radius: 12px; border: 1px solid #D6E2D8; background: #F7F7F4; text-align: left; color: #14231B"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span style="font-size: 12px; color: #636F68">District</span><span style="flex: 1; min-width: 0; font-weight: 700; font-size: 15px">{{g.pk.district}}</span><span style="font-size: 13px; font-weight: 700; color: #1E6B43">Change</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 6l6 6-6 6"></path></svg></button>
+<sc-if value="{{g.pk.hasLead}}" hint-placeholder-val="{{false}}"><span style="font-size: 13px; color: #3F4D45; padding: 2px 2px 0">{{g.pk.lead}}</span></sc-if>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-if value="{{g.pk.cp.many}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<div style="flex: 1 1 180px; min-width: 0"><div style="position: relative"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#636F68" stroke-width="2" stroke-linecap="round" style="position: absolute; left: 12px; top: 13px"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" aria-label="Search centre or area" placeholder="Search centre or area" onInput="{{g.pk.cp.onCq}}" style="width: 100%; height: 44px; box-sizing: border-box; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 12px 0 38px; font-size: 15px; color: #14231B; background: #FFFFFF"></div></div>
+<select aria-label="Sort centres" onChange="{{g.pk.cp.onSort}}" style="flex: 0 1 auto; height: 44px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 10px; font-size: 14px; color: #14231B; background: #FFFFFF; min-width: 0"><sc-for list="{{g.pk.cp.sorts}}" as="so" hint-placeholder-count="3"><option value="{{so.id}}">{{so.label}}</option></sc-for></select>
+</div>
+</sc-if>
+<div role="radiogroup" aria-label="{{g.pk.cp.aria}}" style="display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{g.pk.cp.rows}}" as="cr" hint-placeholder-count="2"><button type="button" role="radio" class="hc-pk-row" aria-checked="{{cr.checked}}" aria-disabled="{{cr.offAria}}" onClick="{{cr.pick}}" style="width: 100%; min-height: 60px; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; border: 1.5px solid {{cr.border}}; background: {{cr.bg}}; text-align: left; color: #14231B; cursor: {{cr.cursor}}; box-sizing: border-box"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9px; border: 2px solid {{cr.ring}}; display: flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box"><span style="width: 8px; height: 8px; border-radius: 4px; background: {{cr.dot}}"></span></span><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 10px; background: {{cr.tileBg}}; color: {{cr.tileFg}}; display: flex; align-items: center; justify-content: center; flex: none; font-weight: 800; font-size: 13px">{{cr.ini}}</span><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: 700; line-height: 1.3; color: {{cr.fg}}; text-wrap: balance">{{cr.name}}</span><span style="font-size: 12px; color: #636F68; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{cr.area}}</span><sc-if value="{{cr.hasSub}}" hint-placeholder-val="{{false}}"><span style="font-size: 12px; font-weight: 600; color: {{cr.subFg}}">{{cr.sub}}</span></sc-if></span><span style="flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 1px"><span style="font-size: 14px; font-weight: 800; color: {{cr.rightFg}}; white-space: nowrap">{{cr.right}}</span><sc-if value="{{cr.hasRightSub}}" hint-placeholder-val="{{false}}"><span style="font-size: 12px; color: #636F68; white-space: nowrap">{{cr.rightSub}}</span></sc-if></span></button></sc-for>
+</div>
+<sc-if value="{{g.pk.cp.none}}" hint-placeholder-val="{{false}}"><span role="status" style="font-size: 14px; color: #636F68; padding: 8px 2px">No centre matches. Clear the search to see all centres.</span></sc-if>
+<sc-if value="{{g.pk.cp.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{g.pk.cp.showMore}}" style="min-height: 44px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 6px">{{g.pk.cp.moreLabel}}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9l6 6 6-6"></path></svg></button></sc-if>
+</div>
+</sc-if>
+<sc-if value="{{g.pk.inDistrict}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="position: relative"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#636F68" stroke-width="2" stroke-linecap="round" style="position: absolute; left: 12px; top: 13px"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" aria-label="Search district" placeholder="Search district" onInput="{{g.pk.dv.onQ}}" style="width: 100%; height: 44px; box-sizing: border-box; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 12px 0 38px; font-size: 15px; color: #14231B; background: #FFFFFF"></div>
+<button type="button" class="hc-pk-row" onClick="{{g.pk.dv.useMine}}" style="width: 100%; min-height: 44px; display: flex; align-items: center; gap: 10px; padding: 0 10px; border: none; border-radius: 10px; background: transparent; text-align: left; color: #1E6B43; font-weight: 700; font-size: 14px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" style="flex: none"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg>Use my current location</button>
+<sc-if value="{{g.pk.dv.browsing}}" hint-placeholder-val="{{true}}">
+<span style="font-size: 12px; font-weight: 700; color: #636F68; letter-spacing: 0.04em; padding: 8px 10px 2px">AVAILABLE NOW</span>
+<div role="listbox" aria-label="Districts available now" style="display: flex; flex-direction: column; gap: 2px">
+<sc-for list="{{g.pk.dv.avail}}" as="dr" hint-placeholder-count="2"><button type="button" role="option" class="hc-pk-row" aria-selected="{{dr.selected}}" aria-disabled="{{dr.disabled}}" onClick="{{dr.pick}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border: none; border-radius: 10px; background: {{dr.bg}}; text-align: left; color: #14231B; cursor: {{dr.cursor}}"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: {{dr.weight}}; color: {{dr.fg}}">{{dr.name}}</span><span style="font-size: 12px; color: #636F68">{{dr.meta}}</span></span><sc-if value="{{dr.on}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></button></sc-for>
+</div>
+<span style="font-size: 12px; font-weight: 700; color: #636F68; letter-spacing: 0.04em; padding: 8px 10px 2px">ALL DISTRICTS · BY DIVISION</span>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{g.pk.dv.groups}}" as="dg" hint-placeholder-count="8">
+<div style="border-top: 1px solid #F0F1EC">
+<button type="button" aria-expanded="{{dg.expanded}}" onClick="{{dg.toggle}}" style="width: 100%; min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 10px; border: none; background: transparent; text-align: left; color: #14231B"><span style="flex: 1; min-width: 0; font-size: 14px; font-weight: 600">{{dg.name}}</span><span style="font-size: 12px; color: #636F68">{{dg.count}}</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; transform: {{dg.rot}}"><path d="M6 9l6 6 6-6"></path></svg></button>
+<sc-if value="{{dg.open}}" hint-placeholder-val="{{false}}"><div role="listbox" aria-label="{{dg.name}}" style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 6px"><sc-for list="{{dg.rows}}" as="dr" hint-placeholder-count="4"><button type="button" role="option" class="hc-pk-row" aria-selected="{{dr.selected}}" aria-disabled="{{dr.disabled}}" onClick="{{dr.pick}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border: none; border-radius: 10px; background: {{dr.bg}}; text-align: left; color: #14231B; cursor: {{dr.cursor}}"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: {{dr.weight}}; color: {{dr.fg}}">{{dr.name}}</span><span style="font-size: 12px; color: #636F68">{{dr.meta}}</span></span><sc-if value="{{dr.on}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></button></sc-for></div></sc-if>
+</div>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{g.pk.dv.searching}}" hint-placeholder-val="{{false}}">
+<div role="listbox" aria-label="Matching districts" style="display: flex; flex-direction: column; gap: 2px">
+<sc-for list="{{g.pk.dv.results}}" as="dr" hint-placeholder-count="2"><button type="button" role="option" class="hc-pk-row" aria-selected="{{dr.selected}}" aria-disabled="{{dr.disabled}}" onClick="{{dr.pick}}" style="width: 100%; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border: none; border-radius: 10px; background: {{dr.bg}}; text-align: left; color: #14231B; cursor: {{dr.cursor}}"><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 14px; font-weight: {{dr.weight}}; color: {{dr.fg}}">{{dr.name}}</span><span style="font-size: 12px; color: #636F68">{{dr.meta}}</span></span><sc-if value="{{dr.on}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if></button></sc-for>
+</div>
+<sc-if value="{{g.pk.dv.noResults}}" hint-placeholder-val="{{false}}"><span role="status" style="padding: 12px 10px; font-size: 14px; color: #636F68">No district matches your search. Try another spelling, e.g. Chittagong or Chattogram.</span></sc-if>
+</sc-if>
+</div>
+</sc-if>
+<span style="font-size: 12px; color: #636F68; text-align: center; padding-top: 4px">More districts and partners coming soon.</span>
+</div>
+</div>
+</sc-if>
+<!--/pk-->
+</span>
+<span style="font-size: 13px; line-height: 1.45; color: #636F68">{{g.area}}</span>
+<sc-if value="{{g.hasMoveNote}}" hint-placeholder-val="{{false}}"><span role="status" style="font-size: 13px; font-weight: 600; color: #1E6B43; padding-top: 4px">{{g.moveNote}}</span></sc-if>
+</span>
+</div>
+<ul aria-label="{{g.testsAria}}" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px">
+<sc-for list="{{g.testRows}}" as="lt" hint-placeholder-count="2">
+<li style="display: flex; justify-content: space-between; gap: 12px"><span style="color: #3F4D45; min-width: 0">{{lt.name}}</span><span style="font-weight: 700; white-space: nowrap">{{lt.price}}</span></li>
+</sc-for>
+</ul>
+<div role="radiogroup" aria-label="{{g.modeAria}}" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px">
+<sc-for list="{{g.modes}}" as="m" hint-placeholder-count="2">
+<button type="button" role="radio" aria-checked="{{m.checked}}" onClick="{{m.pick}}" style="display: flex; gap: 12px; align-items: center; text-align: left; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 1.5px solid {{m.border}}; background: {{m.bg}}; color: #14231B">
+<span aria-hidden="true" style="width: 20px; height: 20px; border-radius: 999px; border: 2px solid {{m.dot}}; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><sc-if value="{{m.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 999px; background: #1E6B43"></span></sc-if></span>
+<span style="flex: 1; font-weight: 700; font-size: 15px">{{m.title}}</span><span style="font-weight: 700; font-size: 14px; white-space: nowrap">{{m.fee}}</span>
+</button>
+</sc-for>
+</div>
+<div style="display: flex; gap: 10px; align-items: flex-start; background: #F7F7F4; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.5; color: #3F4D45">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+<span style="flex: 1; min-width: 0">{{g.whereText}}</span>
+<sc-if value="{{g.isHome}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{go1}}" style="background: transparent; border: none; padding: 0; min-height: 44px; color: #1E6B43; font-weight: 700; font-size: 14px">Change address</button></sc-if>
+</div>
+<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<legend style="font-size: 12px; font-weight: 700; color: #3F4D45; padding: 0; margin-bottom: 8px">{{g.dateLegend}}</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{g.dates}}" as="d" hint-placeholder-count="5">
+<button type="button" onClick="{{d.onClick}}" aria-pressed="{{d.pressed}}" style="height: 56px; min-width: 64px; padding: 0 10px; border-radius: 12px; border: 1.5px solid {{d.border}}; background: {{d.bg}}; color: {{d.fg}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><span style="font-size: 12px; font-weight: 600">{{d.day}}</span><span style="font-size: 14px; font-weight: 700">{{d.date}}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{g.dateErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Pick a date for {{g.name}}.</span></sc-if>
+</fieldset>
+<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<legend style="font-size: 12px; font-weight: 700; color: #3F4D45; padding: 0; margin-bottom: 8px">Time slot</legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px">
+<sc-for list="{{g.slots}}" as="sl" hint-placeholder-count="6">
+<sc-if value="{{sl.open}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{sl.onClick}}" aria-pressed="{{sl.pressed}}" style="width: 100%; height: 44px; border-radius: 12px; border: 1.5px solid {{sl.border}}; background: {{sl.bg}}; color: {{sl.fg}}; font-weight: 600; font-size: 13px">{{sl.label}}</button></sc-if>
+<sc-if value="{{sl.full}}" hint-placeholder-val="{{false}}"><button type="button" disabled aria-disabled="true" aria-label="{{sl.fullAria}}" style="width: 100%; height: 44px; border-radius: 12px; border: none; background: #D6E2D8; color: #636F68; font-weight: 600; font-size: 13px; cursor: not-allowed">{{sl.label}} · Full</button></sc-if>
+</sc-for>
+</div>
+<sc-if value="{{g.slotErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Pick a time slot for {{g.name}}.</span></sc-if>
+<sc-if value="{{g.fasting}}" hint-placeholder-val="{{false}}"><span style="font-size: 13px; line-height: 1.5; color: #7A5300; background: #FBF4E4; border-radius: 10px; padding: 10px 12px">One of these tests needs fasting. A morning slot is easiest.</span></sc-if>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; font-weight: 700; color: #3F4D45">Select patient</span>
+<sc-if value="{{g.showList}}" hint-placeholder-val="{{true}}">
+<div role="radiogroup" aria-label="{{g.patAria}}" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 8px">
+<sc-for list="{{g.patients}}" as="pt" hint-placeholder-count="3">
+<button type="button" role="radio" aria-checked="{{pt.checked}}" onClick="{{pt.pick}}" style="display: flex; gap: 12px; align-items: center; text-align: left; min-height: 56px; padding: 10px 14px; border-radius: 14px; border: 1.5px solid {{pt.border}}; background: {{pt.bg}}; color: #14231B">
+<span aria-hidden="true" style="width: 20px; height: 20px; border-radius: 999px; border: 2px solid {{pt.dot}}; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><sc-if value="{{pt.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 999px; background: #1E6B43"></span></sc-if></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 14px">{{pt.name}}</span><span style="font-size: 13px; color: #636F68">{{pt.meta}}</span></span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{g.showForm}}" hint-placeholder-val="{{false}}">
+<span style="font-size: 13px; line-height: 1.5; color: #636F68">{{g.formNote}}</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="{{g.nameId}}" style="font-size: 12px; font-weight: 700; color: #3F4D45">Patient name</label>
+<input id="{{g.nameId}}" type="text" autocomplete="name" value="{{g.pName}}" onInput="{{g.onName}}" onChange="{{g.onName}}" aria-invalid="{{g.nameInvalid}}" placeholder="As on the report" style="height: 46px; border: 1px solid {{g.nameBorder}}; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0">
+<sc-if value="{{g.nameErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Enter the patient’s name.</span></sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="{{g.ageId}}" style="font-size: 12px; font-weight: 700; color: #3F4D45">Age (years)</label>
+<input id="{{g.ageId}}" type="text" inputmode="numeric" value="{{g.pAge}}" onInput="{{g.onAge}}" onChange="{{g.onAge}}" aria-invalid="{{g.ageInvalid}}" placeholder="e.g. 42" style="height: 46px; border: 1px solid {{g.ageBorder}}; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0">
+<sc-if value="{{g.ageErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Enter an age between 0 and 120.</span></sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<label for="{{g.genderId}}" style="font-size: 12px; font-weight: 700; color: #3F4D45">Gender</label>
+<select id="{{g.genderId}}" value="{{g.pGender}}" onChange="{{g.onGender}}" aria-invalid="{{g.genderInvalid}}" style="height: 46px; border: 1px solid {{g.genderBorder}}; border-radius: 12px; padding: 0 12px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"><option value="">Select</option><option value="Female">Female</option><option value="Male">Male</option><option value="Other">Other</option></select>
+<sc-if value="{{g.genderErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">Select a gender.</span></sc-if>
+</div>
+</div>
+<sc-if value="{{g.canCopy}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{g.copy}}" style="align-self: flex-start; height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px">Same patient as {{g.copyFrom}}</button></sc-if>
+</sc-if>
+</div>
+</div>
+</sc-for>
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap"><button type="button" onClick="{{go3}}" style="height: 50px; padding: 0 20px; border-radius: 14px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #123A29; font-weight: 700; font-size: 15px">Back</button><button type="button" onClick="{{labContinue}}" style="height: 50px; padding: 0 24px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px">Continue to payment</button></div>
+</sc-if>
+</section>
+
+<section aria-labelledby="pay-h" style="background: #FFFFFF; border: 1px solid {{sec5.border}}; border-radius: 20px; padding: clamp(18px, 2.4vw, 24px); display: flex; flex-direction: column; gap: 18px">
+<h2 id="pay-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; color: {{sec5.titleColor}}"><span style="width: 30px; height: 30px; border-radius: 15px; background: {{sec5.numBg}}; color: {{sec5.numFg}}; font-size: 14px; display: flex; align-items: center; justify-content: center">5</span>Payment</h2>
+<sc-if value="{{sec5.open}}" hint-placeholder-val="{{false}}">
+<div role="radiogroup" aria-label="Payment method" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 12px">
+<sc-for list="{{pays}}" as="o" hint-placeholder-count="4">
+<button type="button" role="radio" aria-checked="{{o.checked}}" onClick="{{o.pick}}" style="display: flex; gap: 12px; align-items: flex-start; text-align: left; background: {{o.bg}}; border: 1.5px solid {{o.border}}; border-radius: 16px; padding: 16px; min-height: 44px">
+<span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid {{o.dot}}; flex: none; display: flex; align-items: center; justify-content: center; margin-top: 1px; background: #FFFFFF"><sc-if value="{{o.on}}" hint-placeholder-val="{{false}}"><span style="width: 10px; height: 10px; border-radius: 5px; background: #1E6B43"></span></sc-if></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 700; font-size: 15px; color: #14231B">{{o.title}}</span><span style="font-size: 13px; line-height: 1.45; color: #636F68">{{o.text}}</span></span>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{payWallet}}" hint-placeholder-val="{{false}}">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #3F4D45; max-width: 360px">{{walletLabel}}<input type="tel" inputmode="numeric" placeholder="01711-234567" style="height: 46px; border: 1px solid #D6E2D8; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; min-width: 0"></label>
+</sc-if>
+<div style="display: flex; gap: 10px; align-items: flex-start; background: #EEF2F7; color: #2E4A6B; border-radius: 12px; padding: 12px 16px; font-size: 14px; line-height: 1.5">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.01"></path></svg>
+<span>{{payNote}}</span>
+</div>
+<div style="display: flex; justify-content: flex-start"><button type="button" onClick="{{go4}}" style="height: 50px; padding: 0 20px; border-radius: 14px; border: 1px solid #D6E2D8; background: #FFFFFF; color: #123A29; font-weight: 700; font-size: 15px">Back</button></div>
+</sc-if>
+</section>
+</div>
+
+<aside aria-labelledby="sum-h" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8E2; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h2 id="sum-h" style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Order summary</h2><a href="Cart.dc.html" style="font-weight: 700; font-size: 14px; min-height: 44px; display: flex; align-items: center">Edit cart</a></div>
+<span style="font-size: 12px; font-weight: 700; color: #636F68; letter-spacing: 0.04em">MEDICINES · HOME DELIVERY</span>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{items}}" as="it" hint-placeholder-count="4">
+<li style="display: flex; gap: 12px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 10px; background: #F7F7F4; display: flex; align-items: center; justify-content: center; overflow: hidden"><img src="{{it.img}}" alt="{{it.alt}}" style="width: 100%; height: 100%; object-fit: contain; padding: 4px; box-sizing: border-box"></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 14px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap">{{it.name}}<sc-if value="{{it.rx}}" hint-placeholder-val="{{false}}"><span style="background: #FFFFFF; color: #8E2A1E; border: 1px solid #FBEEEA; font-size: 12px; font-weight: 700; padding: 0 5px; border-radius: 5px">Rx</span></sc-if></span><span style="font-size: 12px; color: #636F68">{{it.meta}}</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end"><span style="font-weight: 700; font-size: 14px">{{it.total}}</span><s style="font-size: 12px; color: #636F68">{{it.mrp}}</s></span>
+</li>
+</sc-for>
+</ul>
+<span style="font-size: 12px; font-weight: 700; color: #636F68; letter-spacing: 0.04em; padding-top: 12px; border-top: 1px dashed #E6E8E2">LAB TESTS · BY DIAGNOSTIC CENTER</span>
+<ul aria-label="Lab tests by diagnostic center" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{labSum}}" as="ls" hint-placeholder-count="2">
+<li style="display: flex; flex-direction: column; gap: 6px">
+<span style="display: flex; gap: 10px; align-items: center"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 9px; background: #EEF4EF; color: #1E6B43; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center; flex: none">{{ls.ini}}</span><span style="font-weight: 700; font-size: 14px; min-width: 0">{{ls.name}}</span></span>
+<sc-for list="{{ls.tests}}" as="lt" hint-placeholder-count="2">
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding-left: 42px"><span style="color: #3F4D45; min-width: 0">{{lt.name}}</span><span style="font-weight: 600; white-space: nowrap">{{lt.price}}</span></span>
+</sc-for>
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #636F68; padding-left: 42px"><span>{{ls.mode}}</span><span style="white-space: nowrap; font-weight: 600">{{ls.fee}}</span></span>
+</li>
+</sc-for>
+</ul>
+<dl aria-live="polite" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; padding-top: 14px; border-top: 1px solid #E6E8E2">
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45">Medicines at MRP</dt><dd style="margin: 0; font-weight: 600">{{sumMrp}}</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45">Discount (10%)</dt><dd style="margin: 0; font-weight: 600; color: #1E6B43">{{sumDiscount}}</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45; display: flex; flex-direction: column; gap: 2px">Delivery charge<span style="font-size: 12px; color: #636F68">Medicines · {{speedLabel}} · {{areaShort}}</span></dt><dd style="margin: 0; font-weight: 600">{{speedPrice}}</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45">Lab tests subtotal</dt><dd style="margin: 0; font-weight: 600">{{sumLab}}</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45; display: flex; flex-direction: column; gap: 2px">Home collection<span style="font-size: 12px; color: #636F68">{{feeNote}}</span></dt><dd style="margin: 0; font-weight: 600">{{sumFees}}</dd></div>
+<sc-if value="{{couponOn}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; justify-content: space-between; gap: 12px"><dt style="color: #3F4D45">Coupon HCWEB10</dt><dd style="margin: 0; font-weight: 600; color: #1E6B43">{{couponSave}}</dd></div>
+</sc-if>
+<div style="display: flex; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid #E6E8E2; font-size: 18px"><dt style="font-weight: 700">Total</dt><dd style="margin: 0; font-weight: 800">{{sumTotal}}</dd></div>
+</dl>
+<div style="background: #EEF4EF; color: #123A29; border-radius: 12px; padding: 10px 14px; font-weight: 700; font-size: 14px">You save {{sumSave}} on medicines</div>
+<sc-if value="{{couponOn}}" hint-placeholder-val="{{true}}">
+<div role="status" style="display: flex; align-items: center; gap: 10px; border: 1px dashed #1E6B43; border-radius: 12px; padding: 4px 4px 4px 14px">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 12V4h8l10 10-8 8z"></path><circle cx="7.5" cy="8.5" r="1.5"></circle></svg>
+<span style="flex: 1; min-width: 0; font-size: 14px; color: #3F4D45"><strong style="color: #14231B">HCWEB10</strong> applied · 10% off</span>
+<button type="button" onClick="{{removeCoupon}}" style="height: 44px; padding: 0 12px; border: none; background: transparent; color: #1E6B43; font-weight: 700; font-size: 14px">Remove</button>
+</div>
+</sc-if>
+<sc-if value="{{couponOff}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="co-coupon" style="font-size: 12px; font-weight: 700; color: #3F4D45">Coupon code</label>
+<div style="display: flex; gap: 8px">
+<input id="co-coupon" type="text" value="{{couponInput}}" onInput="{{onCoupon}}" aria-invalid="{{couponInvalid}}" placeholder="e.g. HCWEB10" style="flex: 1; min-width: 0; height: 44px; border: 1px solid {{couponBorder}}; border-radius: 12px; padding: 0 14px; font-size: 15px; color: #14231B; background: #FFFFFF; text-transform: uppercase">
+<button type="button" onClick="{{applyCoupon}}" style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1.5px solid #1E6B43; background: #FFFFFF; color: #1E6B43; font-weight: 700; font-size: 14px; flex: none">Apply</button>
+</div>
+<sc-if value="{{couponErr}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #A3341F">This code is not valid. Try HCWEB10.</span></sc-if>
+</div>
+</sc-if>
+<sc-if value="{{canPlace}}" hint-placeholder-val="{{false}}">
+<a href="{{placeHref}}" class="hc-hide-sm" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 16px; height: 54px; border-radius: 14px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>{{placeLabel}}</a>
+</sc-if>
+<sc-if value="{{cannotPlace}}" hint-placeholder-val="{{true}}">
+<button type="button" disabled aria-disabled="true" aria-describedby="place-why" class="hc-hide-sm" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #D6E2D8; color: #636F68; font-weight: 700; font-size: 16px; height: 54px; border-radius: 14px; border: none; cursor: not-allowed"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>{{placeLabel}}</button>
+<div id="place-why" style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #3F4D45; background: #F7F7F4; border-radius: 12px; padding: 10px 12px">
+<span style="font-weight: 700; color: #14231B">To place the order:</span>
+<sc-for list="{{placeReasons}}" as="pr" hint-placeholder-count="2">
+<span>· {{pr}}</span>
+</sc-for>
+</div>
+</sc-if>
+<p style="margin: 0; font-size: 12px; line-height: 1.55; color: #636F68">By placing this order you agree to our <a href="Terms.dc.html" style="font-weight: 600">Terms and conditions</a> and <a href="Refund.dc.html" style="font-weight: 600">Return and refund policy</a>.</p>
+</aside>
+</section>
+
+<div class="hc-show-sm hc-sticky-cta-sm hc-co-bar" aria-label="Order total">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="font-size: 12px; color: #636F68">Total to pay</span><span style="font-size: 20px; font-weight: 800; color: #14231B; white-space: nowrap">{{sumTotal}}</span></span>
+<sc-if value="{{canPlace}}" hint-placeholder-val="{{false}}">
+<a href="{{placeHref}}" style="display: flex; align-items: center; justify-content: center; height: 50px; padding: 0 22px; border-radius: 14px; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 16px; flex: none">Place order</a>
+</sc-if>
+<sc-if value="{{barNext}}" hint-placeholder-val="{{true}}">
+<button type="button" onClick="{{barGo}}" style="height: 50px; padding: 0 20px; border-radius: 14px; border: none; background: #1E6B43; color: #FFFFFF; font-weight: 700; font-size: 15px; flex: none">{{barLabel}}</button>
+</sc-if>
+<sc-if value="{{barBlocked}}" hint-placeholder-val="{{false}}">
+<a href="#place-why" style="display: flex; align-items: center; justify-content: center; height: 50px; padding: 0 18px; border-radius: 14px; background: #D6E2D8; color: #636F68; font-weight: 700; font-size: 15px; flex: none">Place order · {{reasonCount}} left</a>
+</sc-if>
+</div>
+</main>
+
+<footer style="background: #FFFFFF; border-top: 1px solid #E6E8E2">
+<div style="max-width: 1280px; margin: 0 auto; padding: 18px clamp(16px, 3vw, 24px) 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 13px; color: #636F68">
+<span>© 2026 Health Connect. All rights reserved.</span>
+<span style="display: flex; gap: 16px; flex-wrap: wrap"><a href="Help.dc.html" style="color: #3F4D45">Help and FAQ</a><a href="Terms.dc.html" style="color: #3F4D45">Terms</a><a href="Privacy.dc.html" style="color: #3F4D45">Privacy</a><a href="Refund.dc.html" style="color: #3F4D45">Refund policy</a></span>
+<span>Trade licence TRAD/DSCC/033977/2023 · Copyright CRA-30609</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1930}}'>
+/* hc-picker:start — LocationPicker (64 districts) + CentrePicker. Same block on every board (BRIEF6). */
+const HC_DIVISIONS = [
+  ['Dhaka', ['Dhaka', 'Faridpur', 'Gazipur', 'Gopalganj', 'Kishoreganj', 'Madaripur', 'Manikganj', 'Munshiganj', 'Narayanganj', 'Narsingdi', 'Rajbari', 'Shariatpur', 'Tangail']],
+  ['Chattogram', ['Bandarban', 'Brahmanbaria', 'Chandpur', 'Chattogram', "Cox's Bazar", 'Cumilla', 'Feni', 'Khagrachhari', 'Lakshmipur', 'Noakhali', 'Rangamati']],
+  ['Rajshahi', ['Bogura', 'Chapainawabganj', 'Joypurhat', 'Naogaon', 'Natore', 'Pabna', 'Rajshahi', 'Sirajganj']],
+  ['Khulna', ['Bagerhat', 'Chuadanga', 'Jashore', 'Jhenaidah', 'Khulna', 'Kushtia', 'Magura', 'Meherpur', 'Narail', 'Satkhira']],
+  ['Barishal', ['Barguna', 'Barishal', 'Bhola', 'Jhalokati', 'Patuakhali', 'Pirojpur']],
+  ['Sylhet', ['Habiganj', 'Moulvibazar', 'Sunamganj', 'Sylhet']],
+  ['Rangpur', ['Dinajpur', 'Gaibandha', 'Kurigram', 'Lalmonirhat', 'Nilphamari', 'Panchagarh', 'Rangpur', 'Thakurgaon']],
+  ['Mymensingh', ['Jamalpur', 'Mymensingh', 'Netrokona', 'Sherpur']]
+];
+// Districts with partners today. Adding a district = adding a row here (live app: GET /locations?withCounts=1).
+const HC_LIVE = { Dhaka: { centres: 2, doctors: 4 }, Moulvibazar: { centres: 2, doctors: 3 } };
+const HC_ALIAS = { Chattogram: 'chittagong ctg', Cumilla: 'comilla', Bogura: 'bogra', Jashore: 'jessore', Barishal: 'barisal', Moulvibazar: 'moulvi bazar maulvibazar', "Cox's Bazar": 'coxs bazar', Chapainawabganj: 'nawabganj', Jhalokati: 'jhalakathi', Netrokona: 'netrakona', Narsingdi: 'narshingdi', Brahmanbaria: 'b baria', Lakshmipur: 'laxmipur', Khagrachhari: 'khagrachari', Habiganj: 'hobiganj', Sunamganj: 'sunamgonj' };
+const hcPlural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
+const hcFocus = key => setTimeout(() => { try { const el = document.getElementById('pk-' + key); if (el) el.focus(); } catch (e) {} }, 0);
+function hcDistrictList(self, key, cur, onPick, opt) {
+  opt = opt || {};
+  const all = (self.state || {})[key] || {};
+  const set = p => self.setState({ [key]: Object.assign({}, all, p) });
+  const q = String(all.q || '').trim().toLowerCase();
+  const exp = all.exp || {};
+  const live = d => !!HC_LIVE[d];
+  const row = d => {
+    const on = d === cur, ok = live(d);
+    return { name: d, meta: ok ? hcPlural(HC_LIVE[d].centres, 'centre') + (opt.noDoctors ? '' : ' · ' + hcPlural(HC_LIVE[d].doctors, 'doctor')) : 'Coming soon',
+      on, selected: on ? 'true' : 'false', disabled: ok ? 'false' : 'true', fg: ok ? '#14231B' : '#636F68', weight: ok ? '700' : '500',
+      bg: on ? '#EEF4EF' : 'transparent', cursor: ok ? 'pointer' : 'default', pick: () => { if (ok) onPick(d); } };
+  };
+  const match = d => d.toLowerCase().indexOf(q) >= 0 || (HC_ALIAS[d] || '').indexOf(q) >= 0;
+  const flat = [].concat.apply([], HC_DIVISIONS.map(x => x[1]));
+  const results = q ? flat.filter(match).sort((a, b) => (live(b) - live(a)) || a.localeCompare(b)).map(row) : [];
+  return {
+    onQ: e => set({ q: e && e.target ? e.target.value : '' }),
+    searching: !!q, browsing: !q, results, noResults: !!q && !results.length,
+    avail: Object.keys(HC_LIVE).map(row),
+    groups: HC_DIVISIONS.map(x => {
+      const open = !!exp[x[0]]; const n = x[1].filter(live).length;
+      return { name: x[0] + ' division', count: hcPlural(x[1].length, 'district') + (n ? ' · ' + n + ' live' : ''), open, expanded: open ? 'true' : 'false', rot: open ? 'rotate(180deg)' : 'none',
+        toggle: () => set({ exp: Object.assign({}, exp, { [x[0]]: !open }) }), rows: x[1].map(row) };
+    }),
+    useMine: () => onPick('Dhaka') // sample: device location resolves to Dhaka
+  };
+}
+// rows: [{ id, ini, name, area, right, rightSub?, sub?, subFg?, off, on, price?, eta?, km?, onPick }]
+function hcCentreList(self, key, rows, opt) {
+  opt = opt || {};
+  const all = (self.state || {})[key] || {};
+  const set = p => self.setState({ [key]: Object.assign({}, all, p) });
+  const many = rows.length > 4;
+  const q = String(all.cq || '').trim().toLowerCase();
+  const sort = all.sort || (opt.sorts ? opt.sorts[0][0] : 'price');
+  let list = rows.filter(r => !q || (r.name + ' ' + r.area).toLowerCase().indexOf(q) >= 0);
+  const val = r => (sort === 'near' ? r.km : sort === 'time' || sort === 'slot' ? r.eta : r.price);
+  list = list.map((r, i) => [r, i]).sort((a, b) => ((a[0].off ? 1 : 0) - (b[0].off ? 1 : 0)) || (many ? ((val(a[0]) || 0) - (val(b[0]) || 0)) : 0) || (a[1] - b[1])).map(x => x[0]);
+  const showAll = !!all.all || !!q;
+  const shown = showAll ? list : list.slice(0, 4);
+  return {
+    many, aria: opt.aria || 'Diagnostic centres', none: !list.length,
+    onCq: e => set({ cq: e && e.target ? e.target.value : '' }),
+    onSort: e => set({ sort: e && e.target ? e.target.value : 'price' }),
+    sorts: (opt.sorts || [['price', 'Price: low to high'], ['near', 'Nearest'], ['time', 'Report time']]).map(s => ({ id: s[0], label: s[1] })),
+    hasMore: !showAll && list.length > 4, moreLabel: 'Show all ' + list.length + ' centres', showMore: () => set({ all: true }),
+    rows: shown.map(r => Object.assign({}, r, {
+      checked: r.on ? 'true' : 'false', offAria: r.off ? 'true' : 'false',
+      border: r.on ? '#1E6B43' : '#E6E8E2', bg: r.on ? '#EEF4EF' : (r.off ? '#F7F7F4' : '#FFFFFF'), ring: r.on ? '#1E6B43' : (r.off ? '#E6E8E2' : '#D6E2D8'), dot: r.on ? '#1E6B43' : 'transparent',
+      fg: r.off ? '#636F68' : '#14231B', rightFg: r.off ? '#636F68' : '#14231B', tileBg: r.off ? '#F0F1EC' : '#EEF4EF', tileFg: r.off ? '#636F68' : '#1E6B43', cursor: r.off ? 'default' : 'pointer',
+      hasSub: !!r.sub, subFg: r.subFg || '#1E6B43', hasRightSub: !!r.rightSub,
+      pick: () => { if (!r.off && r.onPick) r.onPick(); }
+    }))
+  };
+}
+// Combined panel: district row (opens the 64-district list) + centre list. opt: { district, title, lead?, centres(d) -> rows, startView? }
+function hcPanel(self, key, opt) {
+  const all = (self.state || {})[key] || {};
+  const set = p => self.setState({ [key]: Object.assign({}, all, p) });
+  const open = !!all.open || !!opt.inline;
+  const dist = open && all.dist ? all.dist : opt.district;
+  const view = all.view || 'centre';
+  const close = () => { self.setState({ [key]: {}, [key + 'D']: {}, [key + 'C']: {} }); hcFocus(key); };
+  const dv = hcDistrictList(self, key + 'D', dist, d => self.setState({ [key]: Object.assign({}, all, { dist: d, view: 'centre' }), [key + 'D']: {}, [key + 'C']: {} }), opt);
+  const rows = opt.centres(dist).map(r => Object.assign({}, r, { onPick: () => { close(); if (r.onPick) r.onPick(dist); } }));
+  const cp = hcCentreList(self, key + 'C', rows, { aria: 'Centres in ' + dist, sorts: opt.sorts });
+  const lead = typeof opt.lead === 'function' ? opt.lead(dist) : opt.lead;
+  return {
+    open, expanded: open ? 'true' : 'false', triggerId: 'pk-' + key, title: opt.title,
+    toggle: () => (open ? close() : self.setState({ [key]: { open: true, view: opt.startView || 'centre' } })),
+    close, onKey: e => { if (e && e.key === 'Escape') close(); },
+    inCentre: view === 'centre', inDistrict: view === 'district', heading: view === 'district' ? 'Choose district' : opt.title,
+    toDistricts: () => set({ view: 'district' }), back: () => set({ view: 'centre' }),
+    district: dist, distAria: 'District: ' + dist + '. Change district', hasLead: !!lead, lead: lead || '', dv, cp
+  };
+}
+// District-only LocationPicker. onPick(d) commits the district.
+function hcLoc(self, key, cur, onPick, opt) {
+  opt = opt || {};
+  const all = (self.state || {})[key] || {};
+  const open = !!all.open;
+  const close = () => { self.setState({ [key]: {}, [key + 'D']: {} }); hcFocus(key); };
+  const dv = hcDistrictList(self, key + 'D', cur, d => { close(); onPick(d); }, opt);
+  return { open, expanded: open ? 'true' : 'false', triggerId: 'pk-' + key, label: cur, aria: 'Location: ' + cur + '. Change district',
+    toggle: () => (open ? close() : self.setState({ [key]: { open: true } })), close, onKey: e => { if (e && e.key === 'Escape') close(); }, dv };
+}
+/* hc-picker:end */
+class Component extends DCLogic {
+  renderVals() {
+    const BD = {
+      'Dhaka': {
+        'Dhaka': ['Rampura', 'Badda', 'Khilgaon', 'Mohammadpur', 'Mirpur', 'Uttara', 'Dhanmondi'],
+        'Gazipur': ['Gazipur Sadar', 'Tongi', 'Kaliakair', 'Sreepur', 'Kapasia'],
+        'Narayanganj': ['Narayanganj Sadar', 'Rupganj', 'Sonargaon', 'Araihazar', 'Bandar'],
+        'Narsingdi': ['Narsingdi Sadar', 'Palash', 'Shibpur', 'Raipura'],
+        'Munshiganj': ['Munshiganj Sadar', 'Sreenagar', 'Tongibari'],
+        'Tangail': ['Tangail Sadar', 'Mirzapur', 'Madhupur', 'Gopalpur']
+      },
+      'Chattogram': {
+        'Chattogram': ['Panchlaish', 'Kotwali', 'Double Mooring', 'Hathazari', 'Patiya', 'Sitakunda'],
+        'Cox’s Bazar': ['Cox’s Bazar Sadar', 'Ramu', 'Ukhia', 'Teknaf', 'Chakaria'],
+        'Cumilla': ['Cumilla Sadar', 'Daudkandi', 'Chandina', 'Laksam', 'Debidwar'],
+        'Feni': ['Feni Sadar', 'Chhagalnaiya', 'Daganbhuiyan', 'Sonagazi'],
+        'Noakhali': ['Noakhali Sadar', 'Begumganj', 'Chatkhil', 'Hatiya']
+      },
+      'Sylhet': {
+        'Sylhet': ['Sylhet Sadar', 'Beanibazar', 'Golapganj', 'Jaintiapur', 'Companiganj'],
+        'Moulvibazar': ['Moulvibazar Sadar', 'Sreemangal', 'Kulaura', 'Kamalganj'],
+        'Habiganj': ['Habiganj Sadar', 'Madhabpur', 'Chunarughat', 'Nabiganj'],
+        'Sunamganj': ['Sunamganj Sadar', 'Chhatak', 'Jagannathpur', 'Derai']
+      },
+      'Rajshahi': {
+        'Rajshahi': ['Boalia', 'Paba', 'Godagari', 'Puthia', 'Bagha'],
+        'Bogura': ['Bogura Sadar', 'Sherpur', 'Shibganj', 'Dhunat'],
+        'Pabna': ['Pabna Sadar', 'Ishwardi', 'Sujanagar'],
+        'Natore': ['Natore Sadar', 'Singra', 'Baraigram']
+      },
+      'Khulna': {
+        'Khulna': ['Sonadanga', 'Khalishpur', 'Dumuria', 'Rupsha', 'Batiaghata'],
+        'Jashore': ['Jashore Sadar', 'Jhikargacha', 'Sharsha', 'Manirampur'],
+        'Kushtia': ['Kushtia Sadar', 'Kumarkhali', 'Bheramara'],
+        'Satkhira': ['Satkhira Sadar', 'Kalaroa', 'Shyamnagar']
+      },
+      'Barishal': {
+        'Barishal': ['Barishal Sadar', 'Bakerganj', 'Babuganj', 'Gournadi'],
+        'Patuakhali': ['Patuakhali Sadar', 'Kalapara', 'Galachipa'],
+        'Bhola': ['Bhola Sadar', 'Char Fasson', 'Lalmohan']
+      },
+      'Rangpur': {
+        'Rangpur': ['Rangpur Sadar', 'Mithapukur', 'Pirganj', 'Badarganj'],
+        'Dinajpur': ['Dinajpur Sadar', 'Birampur', 'Parbatipur', 'Phulbari'],
+        'Kurigram': ['Kurigram Sadar', 'Ulipur', 'Nageshwari']
+      },
+      'Mymensingh': {
+        'Mymensingh': ['Mymensingh Sadar', 'Trishal', 'Muktagachha', 'Bhaluka', 'Gaffargaon'],
+        'Jamalpur': ['Jamalpur Sadar', 'Islampur', 'Melandaha', 'Sarishabari', 'Dewanganj'],
+        'Netrokona': ['Netrokona Sadar', 'Mohanganj', 'Purbadhala'],
+        'Sherpur': ['Sherpur Sadar', 'Nalitabari', 'Sreebardi']
+      }
+    };
+    const st = this.state || {};
+    const step = st.step || 1;
+    const addr = st.addr || 'home';
+    const div = st.div || 'Dhaka';
+    const dist = st.dist && BD[div][st.dist] ? st.dist : Object.keys(BD[div])[0];
+    const upzList = BD[div][dist];
+    const upz = st.upz && upzList.indexOf(st.upz) >= 0 ? st.upz : upzList[0];
+    const rx = st.rx || 'upload';
+    const pay = st.pay || '';
+    const savedPick = st.savedPick || 'r1';
+    const set = (k, v) => () => { const o = {}; o[k] = v; this.setState(o); };
+    const look = on => ({
+      on, checked: on ? 'true' : 'false',
+      bg: on ? '#EEF4EF' : '#FFFFFF',
+      border: on ? '#1E6B43' : '#E6E8E2',
+      dot: on ? '#1E6B43' : '#636F68'
+    });
+    const fmt = n => '৳ ' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    // Who is checking out: signed-in account (one phone = one account) or guest verified by OTP.
+    const auth = st.auth || '';
+    const signedIn = auth === 'user', isGuest = auth === 'guest', verified = signedIn || isGuest;
+    const id = st.id || { tab: 'signin', name: '', phone: '', otp: '', sent: false, exists: false, err: {} };
+    const setId = patch => this.setState({ id: Object.assign({}, id, patch) });
+    const digits = String(id.phone || '').replace(/\D/g, '');
+    const masked = digits.length === 11 ? digits.slice(0, 5) + '-XXX-' + digits.slice(8) : '01711-XXX-567';
+    const idErr = id.err || {};
+    const sendOtp = () => {
+      const e = { phone: !/^01[3-9]\d{8}$/.test(digits), name: id.tab === 'guest' && String(id.name || '').trim().length < 2 };
+      if (e.phone || e.name) { setId({ err: e, sent: false }); return; }
+      if (id.tab === 'guest' && digits.indexOf('01711') === 0) { setId({ err: {}, exists: true, sent: false }); return; }
+      setId({ err: {}, exists: false, sent: true, otp: '' });
+    };
+    const verifyOtp = () => {
+      if (!/^\d{6}$/.test(String(id.otp || ''))) { setId({ err: { otp: true } }); return; }
+      this.setState({ auth: id.tab === 'guest' ? 'guest' : 'user', id: Object.assign({}, id, { err: {}, sent: false, exists: false }) });
+    };
+    const whoTabs = [
+      { id: 'signin', title: 'Sign in', text: 'Use your mobile number and a one-time code.' },
+      { id: 'guest', title: 'Guest checkout', text: 'No account needed. Verify your number by SMS code.' }
+    ].map(o => Object.assign({}, o, look(o.id === id.tab), { pick: () => setId({ tab: o.id, err: {}, exists: false, sent: false, otp: '' }) }));
+
+    const addrDefs = [
+      { id: 'home', label: 'Home', name: 'Rahim Uddin · 01711-234567', line: 'House 12, Road 5, Block C, Banasree, Dhaka-1219', area: 'Banasree, Dhaka', inside: true },
+      { id: 'office', label: 'Office', name: 'Rahim Uddin · 01711-234567', line: 'Level 6, 34 Kemal Ataturk Avenue, Banani, Dhaka-1213', area: 'Banani, Dhaka', inside: true },
+      { id: 'parents', label: 'Parents', name: 'Abdul Karim · 01711-234567', line: 'Station Road, Islampur, Jamalpur', area: 'Islampur, Jamalpur', inside: false },
+      { id: 'new', label: 'New address', name: 'Add a different address', line: 'Pick division, district and area', area: '', inside: false }
+    ];
+    const newInside = div === 'Dhaka' && dist === 'Dhaka';
+    const addrList = signedIn ? addrDefs : addrDefs.filter(a => a.id === 'new');
+    const cur = addrList.find(a => a.id === addr) || addrList[addrList.length - 1];
+    const addrId = cur.id;
+    const inside = addrId === 'new' ? newInside : cur.inside;
+    const areaShort = addrId === 'new' ? upz + ', ' + dist : cur.area;
+    const addresses = addrList.map(a => Object.assign({}, a, look(a.id === addrId), {
+      zone: a.id === 'new' ? 'Any district' : (a.inside ? 'Inside Dhaka' : 'Outside Dhaka'),
+      tagBg: a.id === 'new' ? '#F1F2EE' : (a.inside ? '#EEF4EF' : '#FBF4E4'),
+      tagFg: a.id === 'new' ? '#4D5A52' : (a.inside ? '#1E6B43' : '#7A5300'),
+      pick: set('addr', a.id)
+    }));
+
+    const val = e => (e && e.target ? e.target.value : '');
+    const items = [
+      { id: 'seclo', name: 'Seclo 20 mg', pack: 'Strip of 10', q: 2, mrp: 60, rx: true, img: './assets/59f47b1eb77502e7fd35635fe36f1aa4.jpg' },
+      { id: 'napa', name: 'Napa 500 mg', pack: 'Strip of 10', q: 1, mrp: 12, rx: false, img: './assets/8e4761953c7b5018f8d81fe058f54c8d.jpg' }
+    ];
+    let sumMrp = 0, sumPrice = 0;
+    const itemRows = items.map(i => {
+      const p = Math.round(i.mrp * 0.9 * 100) / 100;
+      sumMrp += i.mrp * i.q; sumPrice += p * i.q;
+      return { name: i.name, rx: i.rx, img: i.img, alt: i.name + ' pack', meta: i.pack + ' × ' + i.q, total: fmt(p * i.q), mrp: fmt(i.mrp * i.q) };
+    });
+    const free = sumPrice >= 999;
+    const regular = inside ? (free ? 0 : 60) : 120;
+    const express = 100;
+    const speed = inside && st.speed === 'express' ? 'express' : 'regular';
+    const deliveryCharge = speed === 'express' ? express : regular;
+    const showMoney = n => n === 0 ? 'Free' : fmt(n);
+
+    // Lab tests from the cart, grouped by diagnostic center (same sample data as Cart).
+    const HOME_FEE = 100; // Home collection fee per centre group (live app)
+    // Centre network (sample data, same on every board). Every centre is shown in the same neutral style.
+    const CBR = [
+      { id: 'b1', loc: 'Dhaka', ini: 'FH', name: 'Farazy Hospital · Bhaban 1', area: 'Banasree, Rampura' },
+      { id: 'b2', loc: 'Dhaka', ini: 'FH', name: 'Farazy Hospital · Bhaban 2', area: 'Banasree, Rampura' },
+      { id: 'ins', loc: 'Moulvibazar', ini: 'IH', name: 'Insania Hospital', area: 'Sylhet Road' },
+      { id: 'mod', loc: 'Moulvibazar', ini: 'MH', name: 'Modern Hospital', area: 'Kusumbag' }
+    ];
+    const LABP = { cbc: { b1: 400, b2: 420, ins: 350, mod: 380 }, lipid: { b1: 1200, b2: 1250, ins: 1100, mod: 1150 }, hba1c: { b1: 1000, b2: 950, ins: 950, mod: 1000 } };
+    const fmt0 = n => '৳ ' + n.toLocaleString('en-US');
+    const cen = st.cen || {}; // group id -> chosen centre (changed with the one-line summary + "Change")
+    const labGroupDefs = [
+      { id: 'b1', mode: 'home', fasting: true, tests: [{ id: 'cbc', name: 'Complete Blood Count (CBC)' }, { id: 'lipid', name: 'Lipid profile' }] },
+      { id: 'b2', mode: 'visit', fasting: false, tests: [{ id: 'hba1c', name: 'HbA1c' }] }
+    ].map(g => { const br = CBR.filter(x => x.id === (cen[g.id] || g.id))[0]; return Object.assign({}, g, { bid: br.id, ini: br.ini, name: br.name, long: br.name, loc: br.loc, area: br.area, tests: g.tests.map(t => ({ id: t.id, name: t.name, price: LABP[t.id][br.id] })) }); });
+    // Patients on the signed-in account; Patient ID comes from the centre's system. Guests add the patient's details.
+    const accPatients = [
+      { id: 'p1', name: 'Rahim Uddin', relation: 'Myself', mis: 'HC-1023456', age: 38, gender: 'Male' },
+      { id: 'p2', name: 'Amena Begum', relation: 'Mother', mis: 'HC-1023457', age: 34, gender: 'Female' }
+    ];
+    const modesSt = st.modes || {};
+    const lab = st.lab || {};
+    const labTried = !!st.labTried;
+    const setLab = (bid, patch) => { const n = Object.assign({}, lab); n[bid] = Object.assign({}, lab[bid] || {}, patch); this.setState({ lab: n }); };
+    const dateDefs = [['Wed', '25'], ['Thu', '26'], ['Fri', '27'], ['Sat', '28'], ['Sun', '29']];
+    const slotDefs = { home: ['7 to 8 AM', '8 to 9 AM', '9 to 10 AM', '10 to 11 AM', '4 to 5 PM', '5 to 6 PM'], visit: ['8 to 9 AM', '9 to 10 AM', '10 to 11 AM', '11 AM to 12 PM', '3 to 4 PM', '5 to 6 PM'] };
+    const fullSlots = { home: ['8 to 9 AM'], visit: ['9 to 10 AM'] };
+    let sumLab = 0, feeTotal = 0, homeCount = 0;
+    const labSum = [];
+    const groupMissing = [];
+    const labGroups = labGroupDefs.map((g, gi) => {
+      const v = lab[g.id] || {};
+      const mode = modesSt[g.id] || g.mode;
+      const isHome = mode === 'home';
+      const pid = signedIn ? (v.pid || 'p1') : 'new';
+      const accP = accPatients.filter(x => x.id === pid)[0];
+      const patLabel = accP ? accP.name + ' · Patient ID ' + accP.mis : (v.name && v.name.trim() ? v.name.trim() + ' · Patient ID after booking' : '');
+      const testRows = g.tests.map(t => ({ name: t.name, price: '৳ ' + t.price.toLocaleString('en-US') }));
+      g.tests.forEach(t => { sumLab += t.price; });
+      if (isHome) { feeTotal += HOME_FEE; homeCount += 1; }
+      labSum.push({ ini: g.ini, name: g.name, tests: testRows, mode: isHome ? 'Home collection' : 'Hospital visit', fee: isHome ? '৳ ' + HOME_FEE : 'No fee' });
+      const ageNum = parseInt(v.age, 10);
+      const ok = {
+        date: !!v.date, slot: !!v.slot, name: !!accP || !!(v.name && v.name.trim()),
+        age: !!accP || (/^\d{1,3}$/.test(String(v.age || '').trim()) && ageNum >= 0 && ageNum <= 120),
+        gender: !!accP || !!v.gender
+      };
+      const missing = [];
+      if (!ok.date || !ok.slot) missing.push('date and time');
+      if (!ok.name || !ok.age || !ok.gender) missing.push('the patient');
+      if (missing.length) groupMissing.push('Add ' + missing.join(' and ') + ' for ' + g.name);
+      const modes = [
+        { id: 'visit', title: 'Hospital visit', fee: 'Free' },
+        { id: 'home', title: 'Home collection', fee: fmt(HOME_FEE) }
+      ].map(m => Object.assign({}, m, look(m.id === mode), { pick: () => { const n = Object.assign({}, modesSt); n[g.id] = m.id; this.setState({ modes: n }); } }));
+      const patients = accPatients.map(x => Object.assign({ name: x.name + ' (' + x.relation + ')', meta: 'Patient ID: ' + x.mis + ' · ' + x.gender + ', ' + x.age + ' y' }, look(x.id === pid), { pick: () => setLab(g.id, { pid: x.id }) }))
+        .concat([Object.assign({ name: '+ Add patient', meta: 'Patient ID is given after booking' }, look(pid === 'new'), { pick: () => setLab(g.id, { pid: 'new' }) })]);
+      const dates = dateDefs.map(d => {
+        const key = d[0] + ' ' + d[1] + ' Nov'; const on = v.date === key;
+        return { day: d[0], date: d[1] + ' Nov', pressed: on ? 'true' : 'false', bg: on ? '#EEF4EF' : '#FFFFFF', fg: on ? '#123A29' : '#14231B', border: on ? '#1E6B43' : '#E6E8E2', onClick: () => setLab(g.id, { date: key }) };
+      });
+      const slots = slotDefs[mode].map(l => {
+        const full = fullSlots[mode].indexOf(l) >= 0; const on = v.slot === l;
+        return { label: l, open: !full, full, fullAria: l + ', fully booked', pressed: on ? 'true' : 'false', bg: on ? '#1E6B43' : '#FFFFFF', fg: on ? '#FFFFFF' : '#14231B', border: on ? '#1E6B43' : '#E6E8E2', onClick: () => setLab(g.id, { slot: l }) };
+      });
+      const err = k => labTried && !ok[k];
+      const prev = gi > 0 ? labGroupDefs[gi - 1] : null;
+      const pv = prev ? (lab[prev.id] || {}) : {};
+      return {
+        name: g.name, long: g.long, isHome, ini: g.ini, city: g.loc, area: g.area,
+        chgAria: 'Change diagnostic centre for ' + g.tests.length + (g.tests.length === 1 ? ' test' : ' tests') + ' (now ' + g.name + ', ' + g.loc + ')',
+        hasMoveNote: !!(st.moved || {})[g.id], moveNote: (st.moved || {})[g.id] || '',
+        pk: hcPanel(this, 'pk_' + g.id, { district: g.loc, title: 'Change diagnostic centre', lead: 'Price for your ' + g.tests.length + (g.tests.length === 1 ? ' test' : ' tests') + ' at each centre',
+          centres: d => CBR.filter(o => o.loc === d).map(o => {
+            const miss = g.tests.filter(t => LABP[t.id][o.id] == null).map(t => t.name);
+            const tot = g.tests.reduce((a, t) => a + (LABP[t.id][o.id] || 0), 0);
+            return { id: o.id, ini: o.ini, name: o.name, area: o.area + ', ' + o.loc, on: o.id === g.bid, off: miss.length > 0, price: tot,
+              right: miss.length ? 'Not available' : fmt0(tot), sub: miss.length ? miss.join(', ') + ' not offered here' : 'All ' + g.tests.length + (g.tests.length === 1 ? ' test' : ' tests') + ' available', subFg: miss.length ? '#7A5300' : '#1E6B43',
+              onPick: () => { if (o.id === g.bid) return; const n = Object.assign({}, cen); n[g.id] = o.id; const mv = Object.assign({}, st.moved || {}); mv[g.id] = 'Moved to ' + o.name + '. New total for these tests: ' + fmt0(tot) + '.'; this.setState({ cen: n, moved: mv }); } };
+          }) }),
+        testRows, testsAria: 'Tests at ' + g.name,
+        modeAria: 'Service type at ' + g.name, modes,
+        showList: signedIn, showForm: pid === 'new', patients, patAria: 'Select patient for ' + g.name,
+        formNote: signedIn ? 'New patient. The centre gives a Patient ID after booking.' : 'Who is the test for? The centre gives a Patient ID after booking.',
+        whereText: isHome ? 'Collector comes to: ' + (addrId === 'new' ? upz + ', ' + dist : cur.line) + ' (your address in step 1)' : 'Visit the centre at your slot. Please arrive 15 minutes early.',
+        dateLegend: isHome ? 'Collection date' : 'Visit date',
+        dates, slots, fasting: g.fasting,
+        dateErr: err('date'), slotErr: err('slot'),
+        nameId: 'pt-name-' + g.id, ageId: 'pt-age-' + g.id, genderId: 'pt-gender-' + g.id,
+        pName: v.name || '', pAge: v.age || '', pGender: v.gender || '',
+        onName: e => setLab(g.id, { name: val(e) }), onAge: e => setLab(g.id, { age: val(e) }), onGender: e => setLab(g.id, { gender: val(e) }),
+        nameErr: err('name'), ageErr: err('age'), genderErr: err('gender'),
+        nameInvalid: err('name') ? 'true' : 'false', ageInvalid: err('age') ? 'true' : 'false', genderInvalid: err('gender') ? 'true' : 'false',
+        nameBorder: err('name') ? '#A3341F' : '#D6E2D8', ageBorder: err('age') ? '#A3341F' : '#D6E2D8', genderBorder: err('gender') ? '#A3341F' : '#D6E2D8',
+        canCopy: !!prev && !!(pv.name || pv.age || pv.gender), copyFrom: prev ? prev.name : '',
+        copy: () => setLab(g.id, { name: pv.name || '', age: pv.age || '', gender: pv.gender || '' }),
+        summary: (v.date && v.slot ? v.date + ', ' + v.slot : 'Date and time not picked') + ' · ' + (isHome ? 'Home collection' : 'Hospital visit') + (patLabel ? ' · ' + patLabel : '')
+      };
+    });
+    const labReady = groupMissing.length === 0;
+    // Coupon HCWEB10: 10% off up to ৳ 200, min. order ৳ 500 (carried over from the cart).
+    const couponOn = st.coupon !== '' && (st.coupon || 'HCWEB10') === 'HCWEB10' && (sumPrice + sumLab) >= 500;
+    const couponAmt = couponOn ? Math.min(200, Math.round((sumPrice + sumLab) * 0.1)) : 0;
+    const couponInput = st.couponInput || '';
+    const total = sumPrice + deliveryCharge + sumLab + feeTotal - couponAmt;
+
+    const speedDefs = [
+      { id: 'regular', title: 'Regular', price: showMoney(regular), eta: inside ? 'Estimated delivery: Tomorrow by 8 PM' : 'Estimated delivery: 2 to 3 days by courier', note: inside ? 'Free inside Dhaka on orders of ৳ 999 or more' : 'Outside Dhaka rate', avail: true },
+      { id: 'express', title: 'Express', price: fmt(express), eta: 'Estimated delivery: Today within 4 hours', note: inside ? 'Available in ' + areaShort.split(',')[0] : 'Not available outside Dhaka', avail: inside }
+    ];
+    const speeds = speedDefs.map(o => Object.assign({}, o, look(o.id === speed), {
+      opacity: o.avail ? '1' : '0.55', ariaDisabled: o.avail ? 'false' : 'true',
+      noteColor: o.avail ? '#1E6B43' : '#636F68',
+      pick: o.avail ? set('speed', o.id) : () => {}
+    }));
+    const sp = speedDefs.find(s => s.id === speed);
+
+    const rxDefs = [
+      { id: 'upload', title: 'Upload now', text: 'Add a photo or PDF, or pick a saved one.' },
+      { id: 'whatsapp', title: 'Send on WhatsApp', text: 'Send it to +880 1313-362101 with your order number.' },
+      { id: 'call', title: 'Pharmacist, call me', text: 'Our pharmacist calls to confirm your medicine first.' }
+    ];
+    const rxOptions = rxDefs.map(o => Object.assign({}, o, look(o.id === rx), { pick: set('rx', o.id) }));
+    const savedDefs = [
+      { id: 'r1', title: 'Gastro follow-up', date: '12 Oct 2026' },
+      { id: 'r2', title: 'Cardiology visit', date: '28 Aug 2026' },
+      { id: 'r3', title: 'General checkup', date: '03 Jun 2026' }
+    ];
+    const savedRx = savedDefs.map(r => ({ title: r.title, date: r.date, bg: r.id === savedPick ? '#EEF4EF' : '#FFFFFF', border: r.id === savedPick ? '#1E6B43' : '#E6E8E2', pressed: r.id === savedPick ? 'true' : 'false', pick: set('savedPick', r.id) }));
+    const rxDetail = rx === 'upload' ? 'Saved: ' + savedDefs.find(r => r.id === savedPick).title : (rx === 'whatsapp' ? 'Send to +880 1313-362101' : 'We call before packing');
+
+    const payDefs = [
+      { id: 'cod', title: 'Cash on delivery', text: 'Pay in cash to the rider, or at the diagnostic center for lab tests.' },
+      { id: 'bkash', title: 'bKash', text: 'Pay from your bKash account.' },
+      { id: 'nagad', title: 'Nagad', text: 'Pay from your Nagad account.' },
+      { id: 'card', title: 'Card (SSLCommerz)', text: 'Visa, Mastercard, Amex and more.' }
+    ];
+    const pays = payDefs.map(o => Object.assign({}, o, look(o.id === pay), { pick: set('pay', o.id) }));
+    const payNote = !pay ? 'Choose how you want to pay. Lab tests and medicines are paid together in one order.'
+      : pay === 'cod' ? 'Keep the exact amount ready if you can. The rider also accepts bKash at the door.'
+      : (pay === 'card' ? 'After you place the order you go to the secure SSLCommerz page. If payment fails, your order is kept as cash on delivery.'
+      : 'You approve the payment in your ' + (pay === 'bkash' ? 'bKash' : 'Nagad') + ' app after placing the order. If payment fails, your order is kept as cash on delivery.');
+
+    const sec = n => {
+      const open = step === n, done = step > n;
+      return { open, done,
+        border: open ? '#D6E2D8' : '#E6E8E2',
+        numBg: done ? '#1E6B43' : (open ? '#123A29' : '#F1F2EE'),
+        numFg: (done || open) ? '#FFFFFF' : '#4D5A52',
+        titleColor: (done || open) ? '#14231B' : '#636F68' };
+    };
+    const stepNames = ['Address', 'Prescription', 'Delivery', 'Lab booking', 'Payment'];
+    const steps = stepNames.map((label, i) => {
+      const n = i + 1; const done = n < step, c = n === step;
+      return { n: String(n), label, done, notDone: !done,
+        state: done ? 'Done' : (c ? 'In progress' : 'Next'),
+        stateColor: done ? '#1E6B43' : (c ? '#123A29' : '#636F68'),
+        current: c ? 'step' : 'false',
+        bg: c ? '#EEF4EF' : '#FFFFFF',
+        dotBg: done ? '#1E6B43' : (c ? '#123A29' : '#FFFFFF'),
+        dotFg: (done || c) ? '#FFFFFF' : '#3F4D45',
+        dotBorder: done ? '#1E6B43' : (c ? '#123A29' : '#D6E2D8'),
+        go: set('step', n) };
+    });
+    const placeReasons = (verified ? [] : ['Sign in or verify your number as a guest']).concat(groupMissing);
+    if (!pay) placeReasons.push('Choose a payment method');
+    const canPlace = placeReasons.length === 0;
+    const nextName = step < 5 ? stepNames[step] : '';
+    const barGo = () => { if (step === 4) { if (labReady) this.setState({ step: 5, labTried: false }); else this.setState({ labTried: true }); } else if (step < 5) this.setState({ step: step + 1 }); };
+
+    return {
+      signedIn, isGuest, verified, whoOpen: !verified,
+      whoNumBg: verified ? '#1E6B43' : '#123A29',
+      whoPhone: masked,
+      guestName: String(id.name || '').trim(),
+      changeWho: () => this.setState({ auth: '', id: Object.assign({}, id, { sent: false, otp: '', err: {} }) }),
+      changeWhoLabel: signedIn ? 'Sign out' : 'Change',
+      whoSummary: signedIn ? 'Rahim Uddin · ' + masked : (isGuest ? 'Guest · ' + String(id.name || '').trim() + ' · ' + masked : 'Not verified yet'),
+      whoTabs, guestTab: id.tab === 'guest',
+      whoCopy: id.tab === 'guest' ? 'We\'ll save this booking to your phone number. Sign in later with the same number to see your reports and Patient ID.' : 'One mobile number is one account, with all your family members as patients.',
+      idName: id.name || '', idPhone: id.phone || '', idOtp: id.otp || '',
+      onIdName: e => setId({ name: val(e), err: Object.assign({}, idErr, { name: false }) }),
+      onIdPhone: e => setId({ phone: val(e), err: Object.assign({}, idErr, { phone: false }), exists: false, sent: false }),
+      onIdOtp: e => setId({ otp: val(e).replace(/\D/g, '').slice(0, 6), err: Object.assign({}, idErr, { otp: false }) }),
+      idNameErr: !!idErr.name, idNameInvalid: idErr.name ? 'true' : 'false', idNameBorder: idErr.name ? '#A3341F' : '#D6E2D8',
+      idPhoneErr: !!idErr.phone, idPhoneInvalid: idErr.phone ? 'true' : 'false', idPhoneBorder: idErr.phone ? '#A3341F' : '#D6E2D8',
+      idOtpErr: !!idErr.otp, idOtpInvalid: idErr.otp ? 'true' : 'false', idOtpBorder: idErr.otp ? '#A3341F' : '#D6E2D8',
+      idExists: !!id.exists, idSent: !!id.sent, idNotSent: !id.sent && !id.exists,
+      sendOtp, verifyOtp,
+      continueSignIn: () => setId({ tab: 'signin', exists: false, sent: true, otp: '', err: {} }),
+      steps, sec1: sec(1), sec2: sec(2), sec3: sec(3), sec4: sec(4), sec5: sec(5),
+      go1: set('step', 1), go2: set('step', 2), go3: set('step', 3), go4: set('step', 4),
+      labContinue: () => { if (labReady) this.setState({ step: 5, labTried: false }); else this.setState({ labTried: true }); },
+      addresses, isNewAddr: addrId === 'new',
+      addrTitle: addrId === 'new' ? 'New address · ' + upz + ', ' + dist + ', ' + div : cur.label + ' · ' + cur.area,
+      addrLine: addrId === 'new' ? (inside ? 'Inside Dhaka' : 'Outside Dhaka') : cur.line,
+      divOptions: Object.keys(BD), distOptions: Object.keys(BD[div]), upzOptions: upzList,
+      onDiv: e => { const d = BD[val(e)] ? val(e) : 'Dhaka'; const d1 = Object.keys(BD[d])[0]; this.setState({ div: d, dist: d1, upz: BD[d][d1][0] }); },
+      onDist: e => { const d = val(e); if (BD[div][d]) this.setState({ dist: d, upz: BD[div][d][0] }); },
+      onUpz: e => { const u = val(e); if (u) this.setState({ upz: u }); },
+      zoneLabel: inside ? 'Inside Dhaka' : 'Outside Dhaka',
+      zoneBg: inside ? '#EEF4EF' : '#FBF4E4',
+      zoneFg: inside ? '#1E6B43' : '#7A5300',
+      zoneNote: inside ? 'Express delivery available' : 'Courier delivery · sample rate',
+      regularCharge: showMoney(regular),
+      areaShort,
+      rxOptions, savedRx, rxUpload: rx === 'upload', rxLabel: rxDefs.find(o => o.id === rx).title, rxDetail,
+      speeds, speedLabel: sp.title, speedPrice: showMoney(deliveryCharge),
+      etaShort: speed === 'express' ? 'Today within 4 hours' : (inside ? 'Tomorrow by 8 PM' : '2 to 3 days'),
+      labGroups, labSum,
+      sumFees: feeTotal ? fmt(feeTotal) : 'No fee',
+      feeNote: homeCount ? '৳ 100 × ' + homeCount + (homeCount === 1 ? ' centre' : ' centres') : 'Hospital visit only',
+      couponOn, couponOff: !couponOn, couponSave: '− ' + fmt(couponAmt), couponInput,
+      onCoupon: e => this.setState({ couponInput: val(e), couponErr: false }),
+      applyCoupon: () => { const c = couponInput.trim().toUpperCase(); if (c === 'HCWEB10') this.setState({ coupon: 'HCWEB10', couponErr: false }); else this.setState({ couponErr: true }); },
+      removeCoupon: () => this.setState({ coupon: '', couponInput: '' }),
+      couponErr: !!st.couponErr, couponInvalid: st.couponErr ? 'true' : 'false', couponBorder: st.couponErr ? '#A3341F' : '#D6E2D8',
+      stepNow: String(step), stepName: stepNames[step - 1], stepPct: (step / 5 * 100) + '%',
+      stepNextText: step < 5 ? 'Next: ' + nextName : 'Last step',
+      barNext: !canPlace && step < 5, barBlocked: !canPlace && step === 5,
+      barLabel: step === 4 ? 'Continue to payment' : 'Continue', barGo,
+      reasonCount: String(placeReasons.length),
+      pays, payLabel: pay ? payDefs.find(p => p.id === pay).title : 'Not chosen yet', payNote,
+      payWallet: pay === 'bkash' || pay === 'nagad',
+      walletLabel: (pay === 'nagad' ? 'Nagad' : 'bKash') + ' account number',
+      items: itemRows,
+      sumMrp: fmt(sumMrp), sumDiscount: '− ' + fmt(sumMrp - sumPrice),
+      sumLab: fmt(sumLab),
+      sumTotal: fmt(total), sumSave: fmt(sumMrp - sumPrice),
+      canPlace, cannotPlace: !canPlace, placeReasons,
+      placeHref: pay === 'cod' ? 'Tracking.dc.html' : 'PaymentStatus.dc.html',
+      placeLabel: 'Place order · ' + fmt(total)
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+ "id": "faria",
+ "log": [
+  {
+   "t": "2026-12-05T06:08:14.958Z",
+   "msg": "Joined the studio"
+  },
+  {
+   "t": "2026-12-05T07:07:36.790Z",
+   "msg": "Starting the complete developer guide"
+  },
+  {
+   "t": "2026-12-05T07:08:16.405Z",
+   "msg": "Read tokens, components spec, requirements audit and reference JSON shapes"
+  },
+  {
+   "t": "2026-12-05T07:08:37.636Z",
+   "msg": "Writing sections 1-3: boards, tokens, components, rules, stack, routes, data models"
+  },
+  {
+   "t": "2026-12-05T07:11:39.161Z",
+   "msg": "developer-guide.md written (7 sections + appendix); building the printable HTML"
+  },
+  {
+   "t": "2026-12-05T07:13:25.147Z",
+   "msg": "developer-guide.html built: sidebar TOC, print styles; no horizontal scroll 360-1920"
+  },
+  {
+   "t": "2026-12-05T07:14:06.085Z",
+   "msg": "Developer guide v0.9 delivered (md + printable html); category and lab sections marked being finalised"
+  },
+  {
+   "t": "2026-12-05T08:11:39.924Z",
+   "msg": "Reading dev guide and requirements"
+  },
+  {
+   "t": "2026-12-05T08:13:05.304Z",
+   "msg": "PRD done (57 FRs); writing ERD"
+  },
+  {
+   "t": "2026-12-05T08:15:08.699Z",
+   "msg": "PRD 57 FRs, ERD 42 entities, HTML 200 + Mermaid renders"
+  }
+ ],
+ "deliverables": [
+  "handoff/developer-guide.html",
+  "handoff/prd-erd.html"
+ ],
+ "state": "done",
+ "progress": 100,
+ "task": "PRD + ERD",
+ "updated": "2026-12-05T08:15:08.699Z",
+ "started": "2026-12-05T07:07:36.790Z",
+ "finished": "2026-12-05T08:15:08.699Z"
+}

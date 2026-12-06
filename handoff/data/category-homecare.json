@@ -1,0 +1,1488 @@
+{
+ "key": "homecare",
+ "title": "Home Care",
+ "banner": {
+  "headline": "A cleaner home, delivered",
+  "sub": "Laundry, dishwashing, pest control and kitchen basics at everyday low prices.",
+  "tone": "blue"
+ },
+ "catTiles": [
+  {
+   "name": "Household Cleaning & Laundry Essentials",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ2OTM2LzQ2OTM2LW1hZ2ljLWhhbmQtd2FzaC0yMDBtbC1jb3B5LTF6ZmNseS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Pest Control",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ3NjA5LzQ3NjA5LUdvb2QtS25pZ2h0LTJ4LVJlZmlsbC1jb3B5LThpeW94aC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Napkins & Paper Products",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM0OTAxLzM0OTAxLTA0ODE3ODdfYmFzaHVuZGhhcmEtdG9pbGV0LXRpc3N1ZS1yZWd1bGFyLXdoaXRlLXh1M2o5cC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Home & Kitchen Accessories",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNTUwLzcyNTUwLTYxRzFqOVRWTFpMLTZ1NXg5OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Cleaning Accessories",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNDI3LzcyNDI3LVJvay1iaWctc3RlZWwtc2NvdXJlci1iM2cxLWc4Zjh3ay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Rain Coats & Trenches",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwOTEzLzgwOTEzLVVtYnJlbGxhLTE2LVJpYnMtQk1XLUNvZGUtVU0wMTItY29weS1veXkzbjMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Electronics Accessories",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81My81Mzg4Ny1TdW5saXRlLUJhdHRlcnktVU0tNC1BQUEtamxoYy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Fresh & Clean Days",
+   "tint": false,
+   "products": [
+    {
+     "id": "47609",
+     "name": "Good Knight Power Activ + Refill",
+     "pack": "45ml bot",
+     "price": 121,
+     "mrp": 130,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzYwOVwvNDc2MDktR29vZC1LbmlnaHQtMngtUmVmaWxsLWNvcHktOGl5b3hoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Good Knight",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 108
+    },
+    {
+     "id": "67068",
+     "name": "Goodknight Fabric Roll-On Mosquito Repellent 8ml",
+     "pack": "8ml Bottle",
+     "price": 170,
+     "mrp": 180,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzA2OFwvNjcwNjgtNjcwNjgtMi1hdWJtd3cud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Godrej",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 27
+    },
+    {
+     "id": "69432",
+     "name": "Domex Toilet Cleaning Liquid Lime Fresh 750ml (Mug Free)",
+     "pack": "750ml Bottle",
+     "price": 126,
+     "mrp": 180,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTQzMlwvNjk0MzItVC0yYXIzbXcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Domex",
+     "rx": false,
+     "rating": 5,
+     "reviews": 55
+    },
+    {
+     "id": "76971",
+     "name": "Finis AIK Finistox Aerosol",
+     "pack": "Bottle",
+     "price": 305,
+     "mrp": 395,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83Njk3MVwvNzY5NzEtRmluaXMtQWVyb3NvbC1Nb2NrdXAtMS1pdjM5bjAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Finis",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "47612",
+     "name": "HIT (Red) Cockroach Killer Spray 200ml",
+     "pack": "200ml bot",
+     "price": 222,
+     "mrp": 225,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzYxMlwvNDc2MTItNDc2MTItajFnODN3LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hit",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 27
+    },
+    {
+     "id": "23576",
+     "name": "Sepnil Instant Hand Sanitizer 40ml",
+     "pack": "40ml bot",
+     "price": 75,
+     "mrp": 80,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMzU3NlwvMjM1NzYtc2VwbmlsLWluc3RhbnQtaGFuZC1zYW5pdGl6ZXItNDAtbWwtYjkzd2FyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 36
+    },
+    {
+     "id": "92208",
+     "name": "Buy 1 Surf Excel Synthetic Laundry Detergent Powder 1kg & Get 1 Surf Excel White Detergent Powder 140g Free",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 250,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjIwOFwvOTIyMDgtZXlKaWRXTnJaWFFpT2lKaGNtOW5aMkVpTENKclpYa2lPaUpRY205a2RXTjBMWEJmYVcxaFoyVnpYQzg0TWpFNU5Gd3ZPREl4T1RRdFFYSnZaMmRoTFZCeWIyUjFZM1F0TnpNdGNYSjNhSGN5TG1wd1pXY2lMQ0psWkdsMGN5STZXMTE5LWgxazV3aC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Surf Excel",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "75171",
+     "name": "Hit Mosquito Aerosol (Lime Fresh) 475ml",
+     "pack": "475ml bot",
+     "price": 385,
+     "mrp": 390,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTE3MVwvNzUxNzEtVW50aXRsZWQtZGVzaWduLTIwMjUtMDEtMTRUMTg1NjM4LWd0aXA0aC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hit",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Household Cleaning & Laundry Essentials",
+   "tint": true,
+   "products": [
+    {
+     "id": "69432",
+     "name": "Domex Toilet Cleaning Liquid Lime Fresh 750ml (Mug Free)",
+     "pack": "750ml Bottle",
+     "price": 126,
+     "mrp": 180,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTQzMlwvNjk0MzItVC0yYXIzbXcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Domex",
+     "rx": false,
+     "rating": 5,
+     "reviews": 55
+    },
+    {
+     "id": "68662",
+     "name": "Wheel Washing (Detergent) Powder 2in1 Clean & Fresh 500g",
+     "pack": "500g",
+     "price": 85,
+     "mrp": 85,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODY2MlwvNjg2NjItMS1jaXNkYTAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Wheel",
+     "rx": false,
+     "rating": 5,
+     "reviews": 34
+    },
+    {
+     "id": "93184",
+     "name": "Sparkbliss Home Hygiene Essentials Combo Pack (Hand Wash Cherry 250ml + Floor Cleaner Pink 500ml + Bathroom Freshener Lavender 200ml + Liquid Detergent Orchid 1000ml)",
+     "pack": "1's Pack",
+     "price": 686,
+     "mrp": 775,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzE4NFwvOTMxODQtMS05LTMyZWV6ZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Sparkbliss",
+     "rx": false
+    },
+    {
+     "id": "71452",
+     "name": "Buy 2 Odonil Air Freshner Block Orchid Dew 75g & Get 1 Free",
+     "pack": "3 * 75g",
+     "price": 158,
+     "mrp": 160,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTQ1MlwvNzE0NTItT2RvbmlsLU5hdHVyYWwtQWlyLUZyZXNoZW5lci1CbG9jay1PcmNoaWQtRGV3LTc1LWdtLUJ1eS0yLUdldC0xLUZyZWVfc2t1OTI1OS01dXRxbW4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Odonil",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 42
+    },
+    {
+     "id": "71794",
+     "name": "Buy 2 ROK Lemon Fresh Dish Wash Liquid Refill 250ml & Get 1 Free",
+     "pack": "250ml",
+     "price": 132,
+     "mrp": 150,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTc5NFwvNzE3OTQtNzE3OTQtOTdmeGQ5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tradesworth Household",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    },
+    {
+     "id": "39875",
+     "name": "Savlon Odor Relief Enriched with Lemon 170ml Pouch",
+     "pack": "170ml Pack",
+     "price": 76.88,
+     "mrp": 80,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zOTg3NVwvMzk4NzUtU2F2bG9uLU9kb3ItUmVsaWVmLUVucmljaGVkLXdpdGgtTGVtb24tMTcwbWwtUG91Y2gtY29weS1heDJvb2oud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Savlon",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 10
+    },
+    {
+     "id": "73449",
+     "name": "Zepto Tiles Cleaner 1L",
+     "pack": "1L",
+     "price": 176.01,
+     "mrp": 200,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzQ0OVwvNzM0NDktODA4M2FmOThmMjI2ZGZjZGU4OWUxZDYzNDVlMjI4NWEtaGtxbzB0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Zepto",
+     "rx": false,
+     "rating": 2,
+     "reviews": 1
+    },
+    {
+     "id": "46936",
+     "name": "Godrej Magic Ready To Mix Hand Wash (Neem & Aloevera) 9g",
+     "pack": "9gm Pack",
+     "price": 29,
+     "mrp": 30,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NjkzNlwvNDY5MzYtbWFnaWMtaGFuZC13YXNoLTIwMG1sLWNvcHktMXpmY2x5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Godrej",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 162
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Air Freshner",
+   "tint": false,
+   "products": [
+    {
+     "id": "50764",
+     "name": "Odonil Air Freshner Spray - Lavender Mist 300ml",
+     "pack": "300ml Bottle",
+     "price": 323,
+     "mrp": 340,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDc2NFwvNTA3NjQtT2RvbmlsLVNwcmF5LUxhdmVuZGVyLTMwMC1tbC1tdThtbHAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Odonil",
+     "rx": false,
+     "rating": 5,
+     "reviews": 29
+    },
+    {
+     "id": "69191",
+     "name": "Fay Air Freshener 3 in 1 Orchid 300ml",
+     "pack": "300ml",
+     "price": 324.5,
+     "mrp": 340,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTE5MVwvNjkxOTEtb3JjaGlkLWV4em5sbC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "86275",
+     "name": "Fantastik Air Freshener Block - Rose 50g",
+     "pack": "1's Pack",
+     "price": 50,
+     "mrp": 60,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjI3NVwvODYyNzUtRmFudGFzdGlrLUFpci1GcmVzaGVuZXItQmxvY2stUm9zZS1pcTl5NnEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Akij Healthcare & Hygiene Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "78324",
+     "name": "Freshco Green Touch Air Freshener Natural Levender 300ml",
+     "pack": "300ml Bottle",
+     "price": 285,
+     "mrp": 300,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODMyNFwvNzgzMjQtR3JlZW4tVG91Y2gtQWlyLWZyZXNoZW5lci0zMDBtbC1MZXZlbmRlci1jb3B5LTZyNmlpNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fresco Green Touch",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "67049",
+     "name": "Sleek Orchid Air Freshener 300ml",
+     "pack": "300ml Bottle",
+     "price": 304,
+     "mrp": 320,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzA0OVwvNjcwNDktMS01Ni1qeXpoODUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Sleek",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "71452",
+     "name": "Buy 2 Odonil Air Freshner Block Orchid Dew 75g & Get 1 Free",
+     "pack": "3 * 75g",
+     "price": 158,
+     "mrp": 160,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTQ1MlwvNzE0NTItT2RvbmlsLU5hdHVyYWwtQWlyLUZyZXNoZW5lci1CbG9jay1PcmNoaWQtRGV3LTc1LWdtLUJ1eS0yLUdldC0xLUZyZWVfc2t1OTI1OS01dXRxbW4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Odonil",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 42
+    },
+    {
+     "id": "72289",
+     "name": "Sparkbliss Aquacool Bathroom Freshner 200ml",
+     "pack": "200ml",
+     "price": 184.8,
+     "mrp": 210,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjI4OVwvNzIyODktVW50aXRsZWQtZGVzaWduLTE2LTdnem9wdS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Sparkbliss",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "53352",
+     "name": "Sleek Air Freshener - Lavender 300ml",
+     "pack": "300ml Bottle",
+     "price": 280,
+     "mrp": 280,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM1MlwvNTMzNTItU2xlZWstTGF2ZW5kZXItY29weS1qamVwNzAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Sleek",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 3
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Perfect care",
+     "tagline": "Personal and home care",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc4MjgzLzc4MjgzLVdlYi1CYW5uZXJfSWNlLUJsYXN0LVByaWNrbHktSGVhdC1Qb3dkZXJfQXJvZ2dhXzExLTZ4dzZ1Yi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg3MzM2Lzg3MzM2LTAxLWkxNDhjNS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc4Mjc5Lzc4Mjc5LVdlYi1CYW5uZXJfV293LVNoaW5lLTc1LWctQmFyX0Fyb2dnYV8xMy01NWc5M3oucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Domex",
+     "tagline": "Toilet and floor hygiene",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NDMyLzY5NDMyLVQtMmFyM213LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NTY2LzY5NTY2LTItMy14OHMzNHIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NTYwLzY5NTYwLTIta2Fyd2VtLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Zepto",
+     "tagline": "Home and kitchen helpers",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzczNDI4LzczNDI4LUtpdGNoZW4tRGVncmVhc2VyLU5ldy01MDAtbWwtd3ZvZjE4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzczNDU2LzczNDU2LTc5Mjk1NjJkMTM0ZmI0NDEzOTQ4MGM5OTY0NDA3MTdlLXdrajRqNS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzczNDUyLzczNDUyLVBob3RvLWtjcnllYy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Odonil",
+     "tagline": "Fresh air for every room",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNDUyLzcxNDUyLU9kb25pbC1OYXR1cmFsLUFpci1GcmVzaGVuZXItQmxvY2stT3JjaGlkLURldy03NS1nbS1CdXktMi1HZXQtMS1GcmVlX3NrdTkyNTktNXV0cW1uLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNDUxLzcxNDUxLU9kb25pbC1BaXItRnJlc2huZXItQmxvY2stTXlzdGljLVJvc2UtNzVnLUJ1eS0yLUdldC0xLUZyZWUtY29weS1uOWdveDYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNDUwLzcxNDUwLVRhaXNpci04MDA4MDBweC1vbHZmdjIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Riyon",
+     "tagline": "Detergent and dish wash",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MDAzLzc2MDAzLVRhaXNpci04MDA4MDBweC0yZHhuMHkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MDA2Lzc2MDA2LUlNRy0yMDI1MDEyNy1XQTAwMjAtZ2R4dGQ5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2MDA3Lzc2MDA3LUlNRy0yMDI1MDEyNy1XQTAwMTItMzNsaTI3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Proclean",
+     "tagline": "Gloves, pads and scrubbers",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNTUwLzcyNTUwLTYxRzFqOVRWTFpMLTZ1NXg5OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNTU1LzcyNTU1LVByb2NsZWFuLUFsbC1QdXJwb3NlLVNjb3VyaW5nLVBhZC00LVBjcy1jb3B5LTNhaG56dy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNTQ5LzcyNTQ5LTE3LTEteG9zNjQ3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Pest control",
+   "tint": true,
+   "products": [
+    {
+     "id": "47609",
+     "name": "Good Knight Power Activ + Refill",
+     "pack": "45ml bot",
+     "price": 121,
+     "mrp": 130,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzYwOVwvNDc2MDktR29vZC1LbmlnaHQtMngtUmVmaWxsLWNvcHktOGl5b3hoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Good Knight",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 108
+    },
+    {
+     "id": "55042",
+     "name": "Naphthalene Balls (Super)",
+     "pack": "1's Pack",
+     "price": 79,
+     "mrp": 80,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1MDQyLTgxZWFkZTU3OTgxNDk5YTEyMzVhOTQwZjE5YTFmMTE5LXJrMTAwei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Super",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 120
+    },
+    {
+     "id": "45413",
+     "name": "Odomos Non Sticky Mosquito Repellent Cream with Vitamin E 50g",
+     "pack": "50gm tube",
+     "price": 155,
+     "mrp": 160,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTQxM1wvNDU0MTMtT2RvbW9zLTEtcXZiZ2s2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Odomos",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 51
+    },
+    {
+     "id": "50044",
+     "name": "Odomos Non Sticky Mosquito Repellent Cream with 100g",
+     "pack": "100gm tube",
+     "price": 300,
+     "mrp": 320,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDA0NFwvNTAwNDQtb2RvbW9kby1zbmV5MXAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Odomos",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 28
+    },
+    {
+     "id": "67068",
+     "name": "Goodknight Fabric Roll-On Mosquito Repellent 8ml",
+     "pack": "8ml Bottle",
+     "price": 170,
+     "mrp": 180,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzA2OFwvNjcwNjgtNjcwNjgtMi1hdWJtd3cud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Godrej",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 27
+    },
+    {
+     "id": "25508",
+     "name": "Hit Chalk Kills Cockroaches",
+     "pack": "1's Pack",
+     "price": 25,
+     "mrp": 30,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNTUwOFwvMjU1MDgtMjU1MDgtcnFza3BiLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hit",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 37
+    },
+    {
+     "id": "71999",
+     "name": "Odomos 100% Natural Fabric Roll On 8ml",
+     "pack": "8ml",
+     "price": 210,
+     "mrp": 300,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTk5OVwvNzE5OTktNzFEODBNQUUtaUwtNXFpajF3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Odomos",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 10
+    },
+    {
+     "id": "39989",
+     "name": "Xpel Mosquito Repellent Spray 30ml",
+     "pack": "30ml bot",
+     "price": 146,
+     "mrp": 150,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zOTk4OVwvMzk5ODktVGFpc2lyLTgwMDgwMHB4LWU3dXBxcC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 30
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Home & Kitchen Accessories",
+   "tint": false,
+   "products": [
+    {
+     "id": "76274",
+     "name": "Buy 3 Unik Steel Scrubber Get 1 Free",
+     "pack": "1's Pack",
+     "price": 50,
+     "mrp": 81,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjI3NFwvNzYyNzQtVW5pa19TdHNpbmxlc3NfU3RlZWxfU2NydWJiZXJfQjNHMV9GcmVlLTJ1bDA3eS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Tradesworth Household",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "63152",
+     "name": "Pureit Classic Germ Kill Kit 1500L (Water Purifier)",
+     "pack": "1's Pack",
+     "price": 860,
+     "mrp": 900,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MzE1MlwvNjMxNTItMS1jcWVkYmMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pureit",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 12
+    },
+    {
+     "id": "72578",
+     "name": "Proclean Garbage Bag 5-12 Liters (50 Pcs Box)",
+     "pack": "50 Pcs",
+     "price": 189,
+     "mrp": 220,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU3OFwvNzI1NzgtMDQtMjAyNS0wNS0yNVQxNjQyMDQtZ2R5OHlwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 4
+    },
+    {
+     "id": "65633",
+     "name": "Pureit Classic Microfibre Mesh (Water Purifier)",
+     "pack": "1's Pack",
+     "price": 196,
+     "mrp": 200,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTYzM1wvNjU2MzMtMy12NDNyZ3IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pureit",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "72591",
+     "name": "Proclean Garbage Bag 15-30 Liters - (50 Pcs Box)",
+     "pack": "50 Pcs Box",
+     "price": 240,
+     "mrp": 280,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU5MVwvNzI1OTEtMjI2NS0wMy1remppcXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "63148",
+     "name": "Pureit Classic Germ Kill Water Purifier Kit 3000L",
+     "pack": "1's Pack",
+     "price": 1530,
+     "mrp": 1600,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MzE0OFwvNjMxNDgtMi04NWNxaTIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pureit",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "72551",
+     "name": "Proclean Cloth Clip Jar (40 Pcs)",
+     "pack": "1 Pc",
+     "price": 190,
+     "mrp": 200,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU1MVwvNzI1NTEtQ0MtMTgwMC1wbHNqOWouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "72559",
+     "name": "Proclean Cloth Clip 30pcs",
+     "pack": "30 Pcs",
+     "price": 122,
+     "mrp": 160,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU1OVwvNzI1NTktVW50aXRsZWQtMTExLTB3MDR5MC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Gadgets for Life",
+   "tint": false,
+   "products": [
+    {
+     "id": "71195",
+     "name": "Xiaomi AISOLOVE F5 4000mAh Rechargeable Desk Fan",
+     "pack": "1's Pack",
+     "price": 2676,
+     "mrp": 2700,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTE5NVwvNzExOTUtVW50aXRsZWQtZGVzaWduLTIwMjQtMTAtMjRUMjAwMjA2LXFlN3NmNy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "XIAOMI",
+     "rx": false
+    },
+    {
+     "id": "83446",
+     "name": "Olympic Pencil Volt Battery – High Quality AA 1.5V (R6S-UM-3) 2 Pieces Pack",
+     "pack": "2's Pack",
+     "price": 30,
+     "mrp": 36,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MzQ0NlwvODM0NDYtT2x5bXBpYy1QZW5jaWwtVm9sdC1CYXR0ZXJ5LUhpZ2gtUXVhbGl0eS1BQS0xLXJ2MWc5Zi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Olympic",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 11
+    },
+    {
+     "id": "83578",
+     "name": "Hoco HX67 Ultra-High Speed Mini Portable Force Fan 80000RPM",
+     "pack": "1's Pack",
+     "price": 1990,
+     "mrp": 3000,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MzU3OFwvODM1NzgtMS0yMDI1LTExLTIzVDE1MjIyMS03aGF3eDMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "HOCO",
+     "rx": false
+    },
+    {
+     "id": "57754",
+     "name": "Xundd RGB Light Wireless Karaoke Speaker (Model :SP013)",
+     "pack": "1's Pack",
+     "price": 3608,
+     "mrp": 5500,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Nzc1NFwvNTc3NTQtWFVOREQtU1AwMTMtUkdCLUxpZ2h0LVdpcmVsZXNzLUthcmFva2UtU3BlYWtlci10MjMyM2sud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "XUNDD",
+     "rx": false
+    },
+    {
+     "id": "45569",
+     "name": "Cob Rechargeable Keychain Light",
+     "pack": "1's Pack",
+     "price": 319,
+     "mrp": 480,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDVcLzQ1NTY5LUNvYi1SZWNoYXJnZWFibGUtS2V5Y2hhaW4tTGlnaHQtR29vZ2xlLVNlYXJjaC0ybDZzNzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false
+    },
+    {
+     "id": "59690",
+     "name": "Vaneless Hanging Neck Fan (X9)",
+     "pack": "1's Pack",
+     "price": 1010,
+     "mrp": 1200,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81OTY5MFwvNTk2OTAtVW50aXRsZWQtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtMjAyNS0wMy0wOFQxNTM4NTAtcnNjb3NjLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "59684",
+     "name": "Folding Fan Multifunction (YT-M2026)",
+     "pack": "1's Pack",
+     "price": 1100,
+     "mrp": 1800,
+     "disc": 39,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81OTY4NFwvNTk2ODQtVW50aXRsZWQtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtMjAyNS0wMy0wOFQxNTUxNDQtenVodW0xLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "82322",
+     "name": "Maxell LR03 AAA Size 1.5v Long Lasting Alkaline Battery 2pcs",
+     "pack": "1's Pack",
+     "price": 144,
+     "mrp": 160,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjMyMlwvODIzMjItMS0yMDI1LTExLTIwVDE1NDA1Mi10Y3AwNWguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Maxell",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Napkins & Paper Products",
+   "tint": true,
+   "products": [
+    {
+     "id": "34901",
+     "name": "Bashundhara Toilet Tissue Regular White",
+     "pack": "174*2 Ply",
+     "price": 26,
+     "mrp": 28,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDkwMVwvMzQ5MDEtMDQ4MTc4N19iYXNodW5kaGFyYS10b2lsZXQtdGlzc3VlLXJlZ3VsYXItd2hpdGUteHUzajlwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bashundhara Group",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 165
+    },
+    {
+     "id": "86368",
+     "name": "Partex Cleen Hand Towel Tissue White Poly 400 Sheet",
+     "pack": "1's Pack",
+     "price": 75,
+     "mrp": 90,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjM2OFwvODYzNjgtMS03OS05NzdpcjEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Partex Tissue",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 54
+    },
+    {
+     "id": "86366",
+     "name": "Partex Cleen Toilet Tissue White - Ultra Soft 4 Roll",
+     "pack": "4 rolls",
+     "price": 82,
+     "mrp": 95,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjM2NlwvODYzNjYtVGFpc2lyLTgwMDgwMHB4LWVvcXo0ci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Partex Tissue",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 33
+    },
+    {
+     "id": "69203",
+     "name": "Fay Tissue Napkin 4 Fold",
+     "pack": "100's Pack",
+     "price": 64,
+     "mrp": 65,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTIwM1wvNjkyMDMtRmF5LVRpc3N1ZS1OYXBraW4tNC1Gb2xkLTItb2JnbXpmLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 35
+    },
+    {
+     "id": "86374",
+     "name": "Partex Cleen Ultra Soft Toilet Tissue White - 180 Sheet (Single Roll)",
+     "pack": "1's Pack",
+     "price": 23,
+     "mrp": 28,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjM3NFwvODYzNzQtMS0yMDI1LTExLTA5VDE3NDg1Ny1oaDZzNTIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Partex Tissue",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 16
+    },
+    {
+     "id": "51519",
+     "name": "Bashundhara Hand Towel (Box)",
+     "pack": "250's Box",
+     "price": 93,
+     "mrp": 110,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTFcLzUxNTE5LUJhc2h1bmRoYXJhLUhhbmQtVG93ZWwtMjUwYi1xNW1nLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Bashundhara Group",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 21
+    },
+    {
+     "id": "86370",
+     "name": "Partex Cleen Toilet Tissue White (2 Ply Regular) - Ultra Soft 2 Rolls",
+     "pack": "1's Pack",
+     "price": 45,
+     "mrp": 55,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjM3MFwvODYzNzAtMS04MC04am04ZmkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Partex Tissue",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 11
+    },
+    {
+     "id": "75353",
+     "name": "Fresh Toilet Tissue White",
+     "pack": "1's Pack",
+     "price": 22,
+     "mrp": 28,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTM1M1wvNzUzNTMtVW50aXRsZWQtZGVzaWduLTIwMjUtMDEtMThUMjIwODE2LTMzOTV6MC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Fresh Tissue",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Top Trending Products",
+   "tint": false,
+   "products": [
+    {
+     "id": "34901",
+     "name": "Bashundhara Toilet Tissue Regular White",
+     "pack": "174*2 Ply",
+     "price": 26,
+     "mrp": 28,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDkwMVwvMzQ5MDEtMDQ4MTc4N19iYXNodW5kaGFyYS10b2lsZXQtdGlzc3VlLXJlZ3VsYXItd2hpdGUteHUzajlwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bashundhara Group",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 165
+    },
+    {
+     "id": "46936",
+     "name": "Godrej Magic Ready To Mix Hand Wash (Neem & Aloevera) 9g",
+     "pack": "9gm Pack",
+     "price": 29,
+     "mrp": 30,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NjkzNlwvNDY5MzYtbWFnaWMtaGFuZC13YXNoLTIwMG1sLWNvcHktMXpmY2x5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Godrej",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 162
+    },
+    {
+     "id": "47609",
+     "name": "Good Knight Power Activ + Refill",
+     "pack": "45ml bot",
+     "price": 121,
+     "mrp": 130,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzYwOVwvNDc2MDktR29vZC1LbmlnaHQtMngtUmVmaWxsLWNvcHktOGl5b3hoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Good Knight",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 108
+    },
+    {
+     "id": "55042",
+     "name": "Naphthalene Balls (Super)",
+     "pack": "1's Pack",
+     "price": 79,
+     "mrp": 80,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1MDQyLTgxZWFkZTU3OTgxNDk5YTEyMzVhOTQwZjE5YTFmMTE5LXJrMTAwei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Super",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 120
+    },
+    {
+     "id": "86368",
+     "name": "Partex Cleen Hand Towel Tissue White Poly 400 Sheet",
+     "pack": "1's Pack",
+     "price": 75,
+     "mrp": 90,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjM2OFwvODYzNjgtMS03OS05NzdpcjEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Partex Tissue",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 54
+    },
+    {
+     "id": "68662",
+     "name": "Wheel Washing (Detergent) Powder 2in1 Clean & Fresh 500g",
+     "pack": "500g",
+     "price": 85,
+     "mrp": 85,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODY2MlwvNjg2NjItMS1jaXNkYTAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Wheel",
+     "rx": false,
+     "rating": 5,
+     "reviews": 34
+    },
+    {
+     "id": "45413",
+     "name": "Odomos Non Sticky Mosquito Repellent Cream with Vitamin E 50g",
+     "pack": "50gm tube",
+     "price": 155,
+     "mrp": 160,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTQxM1wvNDU0MTMtT2RvbW9zLTEtcXZiZ2s2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Odomos",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 51
+    },
+    {
+     "id": "68658",
+     "name": "Wheel 2in1 Clean & Fresh Detergent Powder 1Kg",
+     "pack": "1kg",
+     "price": 165,
+     "mrp": 165,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODY1OFwvNjg2NTgtV2hlZWwtV2FzaGluZy1EZXRlcmdlbnQtUG93ZGVyLTJpbjEtQ2xlYW4tRnJlc2gtMUtnLW43emVmeS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Wheel",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 49
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Cleaning Accessories",
+   "tint": true,
+   "products": [
+    {
+     "id": "72427",
+     "name": "Buy 3 Rok Big Stainless Steel Scrubber Get 1 Free",
+     "pack": "3pcs",
+     "price": 59,
+     "mrp": 120,
+     "disc": 51,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQyN1wvNzI0MjctUm9rLWJpZy1zdGVlbC1zY291cmVyLWIzZzEtZzhmOHdrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tradesworth Household",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 31
+    },
+    {
+     "id": "72436",
+     "name": "Unik Scourer Stainless Steel Scrubber",
+     "pack": "1pc",
+     "price": 18,
+     "mrp": 27,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQzNlwvNzI0MzYtMS0yMDI1LTExLTE3VDEwMjIxOC10dXRiMG4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unik",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "72549",
+     "name": "Proclean Non Scratch Scouring Pad 5pcs",
+     "pack": "5 Pcs",
+     "price": 59.5,
+     "mrp": 70,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU0OVwvNzI1NDktMTctMS14b3M2NDcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "72407",
+     "name": "Rok Big Steel Scrubber",
+     "pack": "1's Pack",
+     "price": 25,
+     "mrp": 40,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQwN1wvNzI0MDctUm9rLVNjcnViYmVyLXU3OWh3ei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tradesworth Household",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 11
+    },
+    {
+     "id": "72584",
+     "name": "Proclean Garbage Bag 60L",
+     "pack": "1 Roll",
+     "price": 140,
+     "mrp": 160,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU4NFwvNzI1ODQtZnVhZC0wMS05ZDNtZzYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "72576",
+     "name": "Proclean Garbage Bag 80L",
+     "pack": "1 Roll",
+     "price": 160,
+     "mrp": 220,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU3NlwvNzI1NzYtRGFyYXotU3VhZC1yZXF6aWUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Proclean",
+     "rx": false
+    },
+    {
+     "id": "72435",
+     "name": "Buy 2 Rok Mega Stainless Steel Scrubber Get 1 Free",
+     "pack": "2pcs",
+     "price": 74,
+     "mrp": 100,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQzNVwvNzI0MzUtV2hhdHNBcHAtSW1hZ2UtMjAyNC0xMS0xMy1hdC0xMS00MGwzOTYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Tradesworth Household",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 6
+    },
+    {
+     "id": "72562",
+     "name": "Proclean Magic Sponge Eraser 2pcs",
+     "pack": "2 Pcs Pack",
+     "price": 53,
+     "mrp": 60,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjU2MlwvNzI1NjItTUUtMDk2NF8yLTM1bXp4bi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": false,
+   "products": [
+    {
+     "id": "98417",
+     "name": "Toilet Bowl Automatic Cleaner Tablets (Blue Flush Tank Blocks)",
+     "pack": "1's Pack",
+     "price": 240,
+     "mrp": 250,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODQxN1wvOTg0MTctQXJvZ2dhLVByb2R1Y3QtMTktdTdqZTBpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "98412",
+     "name": "Multifunctional Cleaning Cream 200g",
+     "pack": "200g",
+     "price": 240,
+     "mrp": 250,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODQxMlwvOTg0MTItQXJvZ2dhLVByb2R1Y3QtMTYtbHcwamM3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "98231",
+     "name": "Buy 1 MAMA Liquid Dishwash Lemon 500ml & Get 1 Lemon Refill 230ml Pack Free",
+     "pack": "1's Pack",
+     "price": 130,
+     "mrp": 130,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODIzMVwvOTgyMzEtMS0yMDI2LTExLTE1VDE1MTcyNC13YjJiemIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Mama",
+     "rx": false
+    },
+    {
+     "id": "98226",
+     "name": "FINIS Max Jumbo Coil 10pcs",
+     "pack": "10 Pcs",
+     "price": 59,
+     "mrp": 60,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODIyNlwvOTgyMjYtQXJvZ2dhLVByb2R1Y3QtMi1mZjEwc2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Standard Finis",
+     "rx": false
+    },
+    {
+     "id": "98127",
+     "name": "Taoshuai TS-03 360° Rotating Faucet Water Filter",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 500,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODEyN1wvOTgxMjctU2Fkb2VyLWdiMjI0eC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Taoshuai",
+     "rx": false
+    },
+    {
+     "id": "98030",
+     "name": "3M Dish Washing Liquid - Lemon 800ml",
+     "pack": "800ml",
+     "price": 960,
+     "mrp": 1200,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODAzMFwvOTgwMzAtQXJvZ2dhLVByb2R1Y3QtMTYtcXJ4MTMzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "3M",
+     "rx": false
+    },
+    {
+     "id": "98027",
+     "name": "3M Anti-Bacterial Kitchen Degreaser 500ml",
+     "pack": "500ml",
+     "price": 999,
+     "mrp": 1250,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODAyN1wvOTgwMjctVW50aXRsZWQtRGVzaWduLTgtaGxoaDMzLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "3M",
+     "rx": false
+    },
+    {
+     "id": "98026",
+     "name": "Scotch Brite Light Duty Cleansing Pad (3M Scotch-Brite 98)",
+     "pack": "1's Pack",
+     "price": 150,
+     "mrp": 188,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODAyNlwvOTgwMjYtVEFOLTA0LTIwMjYtMTEtMDlUMTAyNDIyLW8wbWNrYi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Scotch Brite",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "95081",
+     "name": "Chaka Perfume Super Bright Premium Detergent Powder 200g",
+     "pack": "200g",
+     "price": 39,
+     "mrp": 40,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MDgxLzk1MDgxLUNoYWthLVBlcmZ1bWUtU3VwZXItQnJpZ2h0LTIwMC1nbS1mcm9udC05MmN0dGQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false
+    },
+    {
+     "id": "89288",
+     "name": "Re Fresh Air Freshner Lemon 300ml",
+     "pack": "300ml",
+     "price": 252,
+     "mrp": 280,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5Mjg4Lzg5Mjg4LTcwMC05NDR3NzAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Re Fresh",
+     "rx": false
+    },
+    {
+     "id": "95462",
+     "name": "Chaka Perfume Super Soft Premium Detergent Powder 1kg",
+     "pack": "1kg",
+     "price": 187,
+     "mrp": 190,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1NDYyLzk1NDYyLTQtc2p5d2g3LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Toiletries Limited",
+     "rx": false
+    },
+    {
+     "id": "95079",
+     "name": "Chaka Perfume Super Soft Premium Detergent Powder 200g",
+     "pack": "200g",
+     "price": 39,
+     "mrp": 40,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MDc5Lzk1MDc5LVBob3RvLTE1LW1jendpdy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false
+    },
+    {
+     "id": "97763",
+     "name": "FINIS Finpic Toilet Cleaner 500ml & Finis Finex Pine Flavoured Liquid Floor Cleaner 500ml Combo",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 270,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3NzYzLzk3NzYzLVVudGl0bGVkLURlc2lnbi0xLTV6OThvNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Standard Finis",
+     "rx": false
+    },
+    {
+     "id": "97765",
+     "name": "FINIS Finpic Toilet Cleaner 500ml & Finis Finex Lemon Flavoured Liquid Floor Cleaner 500ml Combo",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 270,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3NzY1Lzk3NzY1LVVudGl0bGVkLURlc2lnbi0yLWgxMjB1ai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Standard Finis",
+     "rx": false
+    },
+    {
+     "id": "59690",
+     "name": "Vaneless Hanging Neck Fan (X9)",
+     "pack": "1's Pack",
+     "price": 1010,
+     "mrp": 1200,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU5NjkwLzU5NjkwLVVudGl0bGVkLTEwMDAteC0xMDAwLXB4LTEwMDAteC0xMDAwLXB4LTIwMjUtMDMtMDhUMTUzODUwLXJzY29zYy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "37404",
+     "name": "USB Colorful Humidifier Mini 250ml",
+     "pack": "260ml pot",
+     "price": 651,
+     "mrp": 800,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM3NDA0LzM3NDA0LVVTQi1Db2xvcmZ1bC1IdW1pZGlmaWVyLU1pbmktMjIwbWwtZ2lxNngzLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "45318",
+     "name": "Fruit Press Surface Treated With Innoxious Material",
+     "pack": "1's Pack",
+     "price": 651,
+     "mrp": 850,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80NS80NTMxOC1GcnVpdC1QcmVzcy1TdXJmYWNlLVRyZWF0ZWQtV2l0aC1Jbm5veGlvdXMtTWF0ZXJpYWwtR29vZ2xlLVNlYXJjaC1hNnk1OW0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "88753",
+     "name": "FARCENT Scented Air Freshener Spray – Joyful Cherry Blossom Fragrance – 320ml",
+     "pack": "1's Pack",
+     "price": 700,
+     "mrp": 750,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg4NzUzLzg4NzUzLUZBUkNFTlQtU2NlbnRlZC1BaXItRnJlc2hlbmVyLVNwcmF5LUpveWZ1bC1DaGVycnktQmxvc3NvbS1GcmFncmFuY2UtMzIwbWwtcTlkYm5tLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farcent",
+     "rx": false
+    },
+    {
+     "id": "92460",
+     "name": "Portable Handheld Turbo Fan – 5 Gear Multi-Dimensional Cooling Fan",
+     "pack": "1's Pack",
+     "price": 850,
+     "mrp": 1150,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkyNDYwLzkyNDYwLVBvcnRhYmxlLUhhbmRoZWxkLVR1cmJvLUZhbi01LUdlYXItTXVsdGktRGltZW5zaW9uYWwtQ29vbGluZy1GYW4tM2lrOXFnLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "94248",
+     "name": "Plastic Foodgrade Wrap Cover 100Pcs",
+     "pack": "100Pcs",
+     "price": 300,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0MjQ4Lzk0MjQ4LVBob3RvLTI2LWZmd245YS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "69502",
+     "name": "Air Wicker Rose Freshmatic Automatic Spray Air Freshener 250ml",
+     "pack": "250ml",
+     "price": 616.25,
+     "mrp": 725,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NTAyLzY5NTAyLUFpci1XaWNrZXItRnJlc2gtTWF0aWMtUm9zZS0xLXJ3aXFjby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Air Wicker",
+     "rx": false
+    },
+    {
+     "id": "81514",
+     "name": "Mini Tactical Flashlight",
+     "pack": "1's Pack",
+     "price": 525,
+     "mrp": 850,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxNTE0LzgxNTE0LU1pbmktVGFjdGljYWwtRmxhc2hsaWdodC10M2QwMjcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "72436",
+     "name": "Unik Scourer Stainless Steel Scrubber",
+     "pack": "1pc",
+     "price": 18,
+     "mrp": 27,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNDM2LzcyNDM2LTEtMjAyNS0xMS0xN1QxMDIyMTgtdHV0YjBuLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Unik",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "72589",
+     "name": "Proclean Regular Flat Mop",
+     "pack": "1 Pc",
+     "price": 950,
+     "mrp": 950,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyNTg5LzcyNTg5LVUxbnRpdGxlZC0xLW55eXQ3cC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Proclean",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "88591",
+     "name": "Akij Daily Liquid Lavender Hand Wash Refill 200ml",
+     "pack": "200ml",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg4NTkxLzg4NTkxLTEtMjAyNS0xMi0xMVQxNjEzMzEtaDMwdjV5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Akij Daily",
+     "rx": false
+    },
+    {
+     "id": "87491",
+     "name": "Buy 1 Sparkbliss Orange Blossom Hand Wash 250ml Get 1 Free",
+     "pack": "1's Pack",
+     "price": 138,
+     "mrp": 230,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg3NDkxLzg3NDkxLUhhbmR3YXNoLU9yYW5nZS0yLTN4YnRwby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sparkbliss",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 8
+    },
+    {
+     "id": "32647",
+     "name": "Maxell Lithium Battery",
+     "pack": "1's Pack",
+     "price": 64,
+     "mrp": 80,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8zMi8zMjY0Ny1NYXhlbGwtTGl0aGl1bS1CYXR0ZXJ5LXdlc3AuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Maxell",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 49
+    },
+    {
+     "id": "83819",
+     "name": "WEIDASI WD-219 3-Speed Rechargeable Desk Fan – 2400mAh",
+     "pack": "1's Pack",
+     "price": 2380,
+     "mrp": 2800,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzODE5LzgzODE5LVdFSURBU0ktV0QtMjE5LTMtU3BlZWQtUmVjaGFyZ2VhYmxlLURlc2stRmFuLTI0MDBtQWgtTGl0aGl1bS1CYXR0ZXJ5LVN0cm9uZy1XaW5kLVBvd2VyLUJ1aWx0LWluLUxFRC1MaWdodC1VbHRyYS1Qb3J0YWJsZS1Db29saW5nLVNvbHV0aW9uLWZvci1Ib21lLU9mZmljZS1UcmF2ZWwtdTRnZzZyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Weidasi",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "69501",
+     "name": "Air Wicker Freshmatic Automatic Spray Air Freshener Marine",
+     "pack": "250ml",
+     "price": 580,
+     "mrp": 725,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5NTAxLzY5NTAxLUFpci1XaWNrZXItRnJlc2gtTWF0aWMtbWFyaW5lLXdzdmZmYS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Air Wicker",
+     "rx": false
+    },
+    {
+     "id": "86790",
+     "name": "Septex Everyday Antiseptic Hand Wash 170ml 3pcs Bundle",
+     "pack": "1's Pack",
+     "price": 230,
+     "mrp": 240,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2NzkwLzg2NzkwLTEtMjAyNS0xMS0wM1QxMjI0MTUtendhN2I5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Septex",
+     "rx": false
+    },
+    {
+     "id": "98127",
+     "name": "Taoshuai TS-03 360° Rotating Faucet Water Filter",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 500,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk4MTI3Lzk4MTI3LVNhZG9lci1nYjIyNHgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Taoshuai",
+     "rx": false
+    },
+    {
+     "id": "93345",
+     "name": "Golden Tiger Professional Artist Paint Brush Set of 12 – Painting Brushes for Professional Painting & Art Work",
+     "pack": "1's Pack",
+     "price": 390,
+     "mrp": 490,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkzMzQ1LzkzMzQ1LUdvbGRlbi1UaWdlci1Qcm9mZXNzaW9uYWwtQXJ0aXN0LVBhaW50LUJydXNoLVNldC1vZi0xMi1QYWludGluZy1CcnVzaGVzLWZvci1Qcm9mZXNzaW9uYWwtUGFpbnRpbmctQXJ0LVdvcmstY29weS11OGgxMHgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Home Care",
+   "paragraphs": [
+    "Stock up on the things that keep a home running: detergents, dishwashing liquids, floor and toilet cleaners, air fresheners, tissues and handy kitchen tools.",
+    "Order in a few taps and we deliver to your door, so heavy bottles and bulk packs are never a chore to carry."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I order heavy or bulk home care items?",
+     "a": "Yes. Detergents, cleaners and paper products in large packs are delivered to your door like any other order."
+    },
+    {
+     "q": "Are pest control products safe to use at home?",
+     "a": "Always read the label, keep products away from children, pets and food, and ventilate the room after use."
+    },
+    {
+     "q": "Can I return a leaking or damaged item?",
+     "a": "Yes. Report it at delivery or from your Orders page within the return window and we will replace or refund it."
+    },
+    {
+     "q": "Do home care items count toward free delivery?",
+     "a": "Yes. Everything in your Store cart counts toward the free delivery threshold shown at checkout."
+    }
+   ]
+  }
+ ]
+}

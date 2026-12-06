@@ -1,0 +1,1085 @@
+{
+ "key": "veterinary",
+ "title": "Veterinary",
+ "banner": {
+  "headline": "Care for every animal",
+  "sub": "Vaccines, vitamins, feed additives and vet medicines for farms and pets.",
+  "tone": "lilac"
+ },
+ "catTiles": [
+  {
+   "name": "Anti-Allergy Preparations",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc2Nzc3Lzc2Nzc3LUVjdG9uaWwtVmV0LVBvd2Rlci03aXpvc2cud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Disinfectant & Sanitizer",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5ODI5LzY5ODI5LUdQQy04LTEwMG1sLWNvcHktcDd6ODY4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Gastrointestinal Preparations",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MjM1LzY2MjM1LTctQ2F0b3Bob3MtSW5qLWNvcHktdW9pY2k1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Probiotics & Immunomodulators",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1NDY5Lzc1NDY5LVVudGl0bGVkLWRlc2lnbi03OC1tcDVmcG4ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Feed Additives & Premix",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MzA1LzY2MzA1LTEtUmVuYXNvbC1BRDMtRS0xMDBtbC1TeXJ1cC1jb3B5LWUzejk0ZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Anti-Inflammatory Preparations",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5ODM2LzY5ODM2LVJFbmFTcGlyaW4tVmV0LWNvcHktbTF5NWZ5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Nutritional Preparations",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4ODA4LzY4ODA4LVppcy1WZXQtMTAwbWwtY29weS1hbTB0OWsuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Anti-Infective Preparations",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MzAzLzY2MzAzLVJlbmFteWNpbi01MDBtZy1WZXQtMi01bmxhNXcud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Vaccine",
+   "tint": false,
+   "products": [
+    {
+     "id": "74418",
+     "name": "AV Diluent 300 Doses Vet",
+     "pack": "Injection",
+     "price": 13.5,
+     "mrp": 15,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDQxOFwvNzQ0MTgtQXYtRGl1ZW50LTltbC1jb3B5LW5lenFqci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Incepta Pharmaceuticals Ltd (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "74458",
+     "name": "AV Diluent 1000 Doses Vet",
+     "pack": "Injection",
+     "price": 27,
+     "mrp": 30,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDQ1OFwvNzQ0NTgtQVYtRGlsdWVudC12ZXQtMTAwMGRvc2VzLTMwbWwtN2cwczV2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Incepta Pharmaceuticals Ltd (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "66320",
+     "name": "Izovac Clone",
+     "pack": "Vial",
+     "price": 342,
+     "mrp": 380,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMyMFwvNjYzMjAtSXpvdmFjLUNsb25lLWNvcHktc3R6MnpvLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "74072",
+     "name": "Cevac IBird 1000d",
+     "pack": "Vaccine",
+     "price": 1080,
+     "mrp": 1200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA3MlwvNzQwNzItQ2V2YWMtaWJpcmQtMTAwMGRvc2VzLXdpNXRoay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "74069",
+     "name": "Bovivax LSD-N 10 Doses",
+     "pack": "Vaccine",
+     "price": 2250,
+     "mrp": 2500,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA2OVwvNzQwNjktQm92aXZheC1sc2Qta2V5bDA0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "69816",
+     "name": "Izovac Gumboro 3",
+     "pack": "Vial",
+     "price": 630,
+     "mrp": 700,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTgxNlwvNjk4MTYtSXpvdmFjLUd1bWJvcm8tMy1jb3B5LWJ6N2l4ai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "86314",
+     "name": "Aviline Flu H9 ND-K Low Pathogenic Avian Influenza Subtype (H9N2) And Newcastle Disease Vaccine 500ml",
+     "pack": "1's Pack",
+     "price": 6264,
+     "mrp": 6960,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjMxNFwvODYzMTQtQXZpbGluZS1GbHUtSDktTkQtSy1Mb3ctUGF0aG9nZW5pYy1Bdmlhbi1JbmZsdWVuemEtU3VidHlwZS1IOU4yLUFuZC1OZXdjYXN0bGUtRGlzZWFzZS1WYWNjaW5lLTUwMG1sLXdxZnF3bC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Popular Pharmaceuticals PLC (Agrovet)",
+     "rx": false
+    },
+    {
+     "id": "74074",
+     "name": "Cevac IBDL 1000d",
+     "pack": "Vaccine",
+     "price": 990,
+     "mrp": 1100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA3NFwvNzQwNzQtQ2V2YWMtMTAwMGRvc2VzLXE0cXY4OS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Vitamins & Minerals",
+   "tint": true,
+   "products": [
+    {
+     "id": "68735",
+     "name": "Calplex Liquid (Vet) 100ml",
+     "pack": "100ml Bottle",
+     "price": 126,
+     "mrp": 140,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODczNVwvNjg3MzUtQ0FscGxleC0xMDBtbC1jb3B5LTFjaWdidy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 17
+    },
+    {
+     "id": "69942",
+     "name": "PB-71 Powder 10gm Pack",
+     "pack": "10gm Pack",
+     "price": 45,
+     "mrp": 50,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTk0MlwvNjk5NDItUEItNzEtMTBnLWNvcHktbXU3ZDAzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "68791",
+     "name": "Vitalamino Forte Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 166.5,
+     "mrp": 185,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODc5MVwvNjg3OTEtVml0YWxhbWluby0xMDBtbC1jb3B5LTQ2bjk3bi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "69777",
+     "name": "Rena Sel-E 100ml (Vet)",
+     "pack": "100ml Bottle",
+     "price": 139.5,
+     "mrp": 155,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTc3N1wvNjk3NzctUkVuYS1TZWwtRS12ZXQtMTAwbWwtY29weS1vYnN5NXYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "69961",
+     "name": "PB-Zinc 100ml",
+     "pack": "100ml Bottle",
+     "price": 40.5,
+     "mrp": 45,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTk2MVwvNjk5NjEtUEItWmluYy0xMDBtbC1jb3B5LTg4bW56ai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 10
+    },
+    {
+     "id": "69939",
+     "name": "PB-Cal Plus 100gm",
+     "pack": "100gm Bottle",
+     "price": 76.5,
+     "mrp": 85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTkzOVwvNjk5MzktUEItQ2FsLVBsdXMtMTAwZy1jb3B5LThqeXhrYi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "69138",
+     "name": "Zinc Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 36,
+     "mrp": 40,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTEzOFwvNjkxMzgtWmluYy1WZXQtMTAwbWwtY29weS03OGVkbGMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Navana Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 5
+    },
+    {
+     "id": "69169",
+     "name": "Liva-Vit 100ml",
+     "pack": "100ml Bottle",
+     "price": 202.5,
+     "mrp": 225,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTE2OVwvNjkxNjktTEl2YS1WaXQtMTAwbWwtY29weS1xNTdzODguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Feed Additives & Premix Preparations",
+   "tint": false,
+   "products": [
+    {
+     "id": "66305",
+     "name": "Renasol AD3E 100ml (Vet)",
+     "pack": "100ml Bottle",
+     "price": 198,
+     "mrp": 220,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwNVwvNjYzMDUtMS1SZW5hc29sLUFEMy1FLTEwMG1sLVN5cnVwLWNvcHktZTN6OTRkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 22
+    },
+    {
+     "id": "81360",
+     "name": "Rena-WS Powder 10gm",
+     "pack": "Sachet",
+     "price": 46.8,
+     "mrp": 52,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTM2MFwvODEzNjAtUmVuYS1XUy1Qb3dkZXItMTBnbS16ajZxZ3Yud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "68781",
+     "name": "Acme's Egg Formula Vet",
+     "pack": "100gm Pack",
+     "price": 108,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODc4MVwvNjg3ODEtQWNtZXMtRWdnLUZvcm11bGEtMTAwZy1jb3B5LWE5OHVwci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 13
+    },
+    {
+     "id": "54988",
+     "name": "Hameco-pH 100ml",
+     "pack": "100ml Bottle",
+     "price": 120.6,
+     "mrp": 134,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDk4OFwvNTQ5ODgtSEFtZWNvLVBILTEwMG1sLWNvcHkteXg5bmFyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "66309",
+     "name": "Renavit DB Plus",
+     "pack": "1000gm Jar",
+     "price": 342,
+     "mrp": 380,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwOVwvNjYzMDktOS1SZW5hdml0LURCLVBsdXMtMTAwMGdtLWNvcHktYTFlaGJqLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "69919",
+     "name": "ACI DCP Gold Powder 1kg Pack",
+     "pack": "1kg Pack",
+     "price": 150,
+     "mrp": 190,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTkxOVwvNjk5MTktQWNpLURDUC1Hb2xkLTFLRy1jb3B5LW5qeGVnNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "66298",
+     "name": "Rena-WS Powder 100gm",
+     "pack": "100gm Pack",
+     "price": 361.8,
+     "mrp": 402,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjI5OFwvNjYyOTgtMzEtUmVuYS1XUy0xMDBnLWNvcHktZTZxOGk0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "66308",
+     "name": "Renasol AD3E 10ml (Vet) IM Injection",
+     "pack": "10ml Bottle",
+     "price": 108,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwOFwvNjYzMDgtMjktUmVuYXNvbC1BRDMtRS1WZXQtSW5qLWNvcHktano4Y3duLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Top Trending Products",
+   "tint": true,
+   "products": [
+    {
+     "id": "75469",
+     "name": "Lisovit Powder 10g",
+     "pack": "Sachet",
+     "price": 76.5,
+     "mrp": 85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTQ2OVwvNzU0NjktVW50aXRsZWQtZGVzaWduLTc4LW1wNWZwbi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 23
+    },
+    {
+     "id": "66303",
+     "name": "Renamycin 500mg (Vet)",
+     "pack": "Strip",
+     "price": 24,
+     "mrp": 25.5,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwM1wvNjYzMDMtUmVuYW15Y2luLTUwMG1nLVZldC0yLTVubGE1dy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "68822",
+     "name": "A-Mectin Vet Pour On Drop",
+     "pack": "15ml Drop",
+     "price": 40.5,
+     "mrp": 45,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODgyMlwvNjg4MjItQS1NZWN0aW4tVmV0LWNvcHktZXcxY2FsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 20
+    },
+    {
+     "id": "66305",
+     "name": "Renasol AD3E 100ml (Vet)",
+     "pack": "100ml Bottle",
+     "price": 198,
+     "mrp": 220,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwNVwvNjYzMDUtMS1SZW5hc29sLUFEMy1FLTEwMG1sLVN5cnVwLWNvcHktZTN6OTRkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 22
+    },
+    {
+     "id": "68735",
+     "name": "Calplex Liquid (Vet) 100ml",
+     "pack": "100ml Bottle",
+     "price": 126,
+     "mrp": 140,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODczNVwvNjg3MzUtQ0FscGxleC0xMDBtbC1jb3B5LTFjaWdidy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 17
+    },
+    {
+     "id": "69942",
+     "name": "PB-71 Powder 10gm Pack",
+     "pack": "10gm Pack",
+     "price": 45,
+     "mrp": 50,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTk0MlwvNjk5NDItUEItNzEtMTBnLWNvcHktbXU3ZDAzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "68791",
+     "name": "Vitalamino Forte Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 166.5,
+     "mrp": 185,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODc5MVwvNjg3OTEtVml0YWxhbWluby0xMDBtbC1jb3B5LTQ2bjk3bi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "81360",
+     "name": "Rena-WS Powder 10gm",
+     "pack": "Sachet",
+     "price": 46.8,
+     "mrp": 52,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTM2MFwvODEzNjAtUmVuYS1XUy1Qb3dkZXItMTBnbS16ajZxZ3Yud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": false,
+   "products": [
+    {
+     "id": "97096",
+     "name": "PraziNex (Vet) Tablet",
+     "pack": "Strip",
+     "price": 465,
+     "mrp": 500,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NzA5NlwvOTcwOTYtUHJhemlOZXgtVmV0LVRhYmxldC1jb3B5LXJ4anBqNC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "95682",
+     "name": "Amino Plus (Pet) Oral Solution 20ml",
+     "pack": "20ml Bottle",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTY4MlwvOTU2ODItVHVzaGFyLTI1LTduYmlzdC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Chemist Laboratories Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95677",
+     "name": "Bloatacure Pet Suspension 20ml",
+     "pack": "20ml",
+     "price": 32,
+     "mrp": 35,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTY3N1wvOTU2NzctVC1mcjlkamQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Chemist Laboratories Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95285",
+     "name": "Turbo Tonic Powder 1Kg (Bucket)",
+     "pack": "1Kg Bucket",
+     "price": 475.2,
+     "mrp": 540,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTI4NVwvOTUyODUtVHVyYm8tVG9uaWMtUG93ZGVyLTFLZy1CdWNrZXQtcGt6aHA1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95284",
+     "name": "Fracon Beef Premix Powder 1Kg (Bucket)",
+     "pack": "1Kg Bucket",
+     "price": 387,
+     "mrp": 430,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTI4NFwvOTUyODQtRnJhY29uLUJlZWYtUHJlbWl4LVBvd2Rlci0xS2ctQnVja2V0LWNvcHktMjZqOG4wLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95277",
+     "name": "Evazinc B Plus 3 Litre",
+     "pack": "3 Litre Bottle",
+     "price": 1080,
+     "mrp": 1200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTI3N1wvOTUyNzctRXZhemluYy1CLVBsdXMtMS1MaXRyZS1wOXdrMHIud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95276",
+     "name": "Evafat Powder 1kg",
+     "pack": "1Kg Pack",
+     "price": 576,
+     "mrp": 640,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTI3NlwvOTUyNzYtRXZhZmF0LVBvd2Rlci0xa2ctNGlremJ4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95275",
+     "name": "Cato Speed Powder 500g",
+     "pack": "500g Jar",
+     "price": 1242,
+     "mrp": 1380,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NTI3NVwvOTUyNzUtQ2F0by1TcGVlZC1Qb3dkZXItNTAwZy1ldnVidW4ud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Anti-Bacterial Vet Care",
+   "tint": true,
+   "products": [
+    {
+     "id": "66303",
+     "name": "Renamycin 500mg (Vet)",
+     "pack": "Strip",
+     "price": 24,
+     "mrp": 25.5,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwM1wvNjYzMDMtUmVuYW15Y2luLTUwMG1nLVZldC0yLTVubGE1dy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "76562",
+     "name": "Renamycin Soluble Powder 100gm Pack (Vet)",
+     "pack": "100gm Pack",
+     "price": 96,
+     "mrp": 100,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjU2MlwvNzY1NjItUmVuYW15Y2luLVZldC0xMDBnLWNvcHktdTJwc2VyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "69173",
+     "name": "Respiron 100ml Liquid",
+     "pack": "100ml Bottle",
+     "price": 151.2,
+     "mrp": 168,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTE3M1wvNjkxNzMtUmVzcGlyb24tMTAwbWwtTGlxdWlkLWNlYnV2bS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "66314",
+     "name": "Sulpha-3 (Vet)",
+     "pack": "Strip",
+     "price": 37.8,
+     "mrp": 42,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMxNFwvNjYzMTQtMTUtc3VscGhhLTMtY29weS1yd25ld3cuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "69178",
+     "name": "Enflox-Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 172.89,
+     "mrp": 192.1,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTE3OFwvNjkxNzgtRW5mbG94LVZldC0xMDBtbC1jb3B5LW1senE5aS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "69181",
+     "name": "Nephrocare Liquid 100ml",
+     "pack": "100ml Bottle",
+     "price": 265.5,
+     "mrp": 295,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTE4MVwvNjkxODEtTmVwaHJvY2FyZS0xMDBtbGwtY29weS02ejZ4ZjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false
+    },
+    {
+     "id": "66304",
+     "name": "Renamycin (Vet) IM/IV Injection 100ml",
+     "pack": "100ml Bottle",
+     "price": 173.57,
+     "mrp": 192.85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwNFwvNjYzMDQtUkVuYW15Y2luLTEwMC12ZXQtMTAwbWwtY29weS0ycndjcWkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "72124",
+     "name": "Cipro-D Vet",
+     "pack": "5ml drop",
+     "price": 67.5,
+     "mrp": 75,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjEyNFwvNzIxMjQtY2lwcm8tRC1WZXQtY29weS01NWoxeWwuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Probiotics & Immunomodulators Preparations",
+   "tint": false,
+   "products": [
+    {
+     "id": "75469",
+     "name": "Lisovit Powder 10g",
+     "pack": "Sachet",
+     "price": 76.5,
+     "mrp": 85,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTQ2OVwvNzU0NjktVW50aXRsZWQtZGVzaWduLTc4LW1wNWZwbi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 23
+    },
+    {
+     "id": "69740",
+     "name": "Renalyte 20gm",
+     "pack": "20gm Pack",
+     "price": 9.9,
+     "mrp": 11,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTc0MFwvNjk3NDAtUmVuYWx5dGUtMjBnLWNvcHktanRjcTQxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "66263",
+     "name": "Lisovit Powder 100g",
+     "pack": "100gm Pack",
+     "price": 621,
+     "mrp": 690,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjI2M1wvNjYyNjMtMzItTGlzb3ZpdC0xMDBnLWNvcHktNTd1c2FsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "66302",
+     "name": "Renadex (Vet)",
+     "pack": "Strip",
+     "price": 79.49,
+     "mrp": 88.32,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMwMlwvNjYzMDItMTMtUmVuYWRleC12ZXQtY29weS1zYnM0cDYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "68780",
+     "name": "Prozyme Vet 100g",
+     "pack": "100gm Pack",
+     "price": 378,
+     "mrp": 420,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODc4MFwvNjg3ODAtUHJvenltZS1WZXQtMTAwZy1jb3B5LW1jcG1kay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The Acme Laboratories Ltd (Vet)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "69741",
+     "name": "Stomavet 20gm",
+     "pack": "20gm Pack",
+     "price": 15.75,
+     "mrp": 17.5,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTc0MVwvNjk3NDEtVW50aXRsZWQtZGVzaWduLTIwMjQtMTEtMTNUMTc0ODQyLWFjNWZvYi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Renata PLC (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "76203",
+     "name": "Qmeat BC Vet 30gm",
+     "pack": "Sachet",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NjIwM1wvNzYyMDMtUW1lYXQtQkMtVmV0LWNvcHktM2RpeW1lLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "70273",
+     "name": "Biolact Bolus",
+     "pack": "Strip",
+     "price": 86.62,
+     "mrp": 96.24,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDI3M1wvNzAyNzMtQmlvbGFjdC1jb3B5LXpmdDkyeS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC (Vet)",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "70333",
+     "name": "Xinc-Care 5 Liter",
+     "pack": "5000ml Bottle",
+     "price": 1100,
+     "mrp": 1200,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwMzMzLzcwMzMzLVhpbmMtQ2FyZS01LWxpdGVyLWNvcHktdDkweHBvLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "70361",
+     "name": "Hepatonic Vet 500ml",
+     "pack": "500ml Bottle",
+     "price": 571.5,
+     "mrp": 635,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwMzYxLzcwMzYxLUhFcGF0b25pYy01MDBtbC1jb3B5LWJmcDYzNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "69209",
+     "name": "Micronil 100ml (Vet)",
+     "pack": "100ml Bottle",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5MjA5LzY5MjA5LU1pY3JvbmlsLTEwMG1sLWNvcHktZzZiMm5zLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "70335",
+     "name": "Novoflor Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 675,
+     "mrp": 750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwMzM1LzcwMzM1LU5vdm9mbG9yLVZldC0xMDBtbC1jb3B5LWY5aGZoNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "90190",
+     "name": "Qmeat BC Vet 100ml",
+     "pack": "100ml Bottole",
+     "price": 418.5,
+     "mrp": 465,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwMTkwLzkwMTkwLVFtZWF0LUJDLVZldC0xMDBtbC05MDE5MC1hZjQyb3Uud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Eskayef Pharmaceuticals Ltd. (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "74163",
+     "name": "Kalovir Vet 50gm",
+     "pack": "50gm Jar",
+     "price": 1440,
+     "mrp": 1600,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0MTYzLzc0MTYzLUthbG92aXItNTBnLWNvcHktZ280aXMwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Opsonin Pharma Limited (Agrovet)",
+     "rx": false
+    },
+    {
+     "id": "81917",
+     "name": "Evalac Plus WSP Essential Probiotics to Support Gut Health and Productivity",
+     "pack": "1's Pack",
+     "price": 315,
+     "mrp": 350,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxOTE3LzgxOTE3LUV2YWxhYy1QbHVzLVdTUC1Fc3NlbnRpYWwtUHJvYmlvdGljcy10by1TdXBwb3J0LUd1dC1IZWFsdGgtYW5kLVByb2R1Y3Rpdml0eS14bXphMGUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "90907",
+     "name": "Floni Vet Solution 500ml",
+     "pack": "500ml Bottle",
+     "price": 2790,
+     "mrp": 3100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwOTA3LzkwOTA3LUZsb25pLVZldC1Tb2x1dGlvbi01MDBtbC1lYTBndmEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Opsonin Pharma Limited (Agrovet)",
+     "rx": false
+    },
+    {
+     "id": "74074",
+     "name": "Cevac IBDL 1000d",
+     "pack": "Vaccine",
+     "price": 990,
+     "mrp": 1100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0MDc0Lzc0MDc0LUNldmFjLTEwMDBkb3Nlcy1xNHF2ODkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "95232",
+     "name": "ZincO Oral Solution 100ml",
+     "pack": "100ml Bottle",
+     "price": 189,
+     "mrp": 210,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MjMyLzk1MjMyLVppbmNPLU9yYWwtU29sdXRpb24tMTAwbWwtY29weS10YXAxd2oud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95225",
+     "name": "CR Nill Liquied 100ml",
+     "pack": "100ml Bottle",
+     "price": 243,
+     "mrp": 270,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MjI1Lzk1MjI1LUNSLU5pbGwtTGlxdWllZC0xMDBtbC1jb3B5LWViMXA1eS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "95250",
+     "name": "FC Nill Powder 100g",
+     "pack": "100g Pack",
+     "price": 243,
+     "mrp": 270,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MjUwLzk1MjUwLUZDLU5pbGwtUG93ZGVyLTEwMGctMDJndWduLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "70831",
+     "name": "Unidine Vet 100ml",
+     "pack": "100ml Bottle",
+     "price": 180,
+     "mrp": 200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwODMxLzcwODMxLVVuaWRpbmUtMTAwbWwtY29weS12c2c5NHouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "79165",
+     "name": "Eva-AD3E 100ml",
+     "pack": "100ml Bottle",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5MTY1Lzc5MTY1LUV2YS1BZDNFLTEwMG1sLWNvcHktemowNWd3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "81912",
+     "name": "SynGrow WSP Enhance Growth Performance Under Stress Condition",
+     "pack": "1's Pack",
+     "price": 999,
+     "mrp": 1110,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxOTEyLzgxOTEyLVN5bkdyb3ctV1NQLUVuaGFuY2UtR3Jvd3RoLVBlcmZvcm1hbmNlLVVuZGVyLVN0cmVzcy1Db25kaXRpb24teWs1Znl4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "84987",
+     "name": "Chelomate Vet 1kg",
+     "pack": "1's Pack",
+     "price": 283.5,
+     "mrp": 315,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0OTg3Lzg0OTg3LWNoZWxvbWF0ZS0xLWtnLWF1MDMxOC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "79163",
+     "name": "My Pet Liki 30ml",
+     "pack": "30ml Bottle",
+     "price": 58.5,
+     "mrp": 65,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5MTYzLzc5MTYzLUxpa2ktMzBtbC1jb3B5LXV2YnVlei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81136",
+     "name": "FM Boost Liquid 100ml",
+     "pack": "100ml Bottle",
+     "price": 180,
+     "mrp": 200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMTM2LzgxMTM2LWZtLWJvb3N0LWxpcXVpZC0xMDBtbC1oNWMxMGYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "79186",
+     "name": "Eva-Phytase 800 1kg",
+     "pack": "1's Pack",
+     "price": 145.8,
+     "mrp": 162,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc5MTg2Lzc5MTg2LUV2YS1QaHl0YXNlLTgwMC0xa2ctY29weS1zdDVnb3ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "92859",
+     "name": "SynRelax WSP 500gm",
+     "pack": "500gm Pack",
+     "price": 990,
+     "mrp": 1100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkyODU5LzkyODU5LVN5blJlbGF4LVdTUC01MDBnbS1jb3B5LXgxZTFwNi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "69960",
+     "name": "PB Liv Tone 20ml",
+     "pack": "20ml Bottle",
+     "price": 54,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5OTYwLzY5OTYwLVBCLUxpdi1Ub24tMjBtbC1jb3B5LWQ4bGV1My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "95228",
+     "name": "Evazinc B Plus 200ml",
+     "pack": "200ml Bottle",
+     "price": 103.5,
+     "mrp": 115,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MjI4Lzk1MjI4LUV2YXppbmMtQi1QbHVzLTIwMG1sLWNvcHktOGNhdHE0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    },
+    {
+     "id": "81357",
+     "name": "PA-Pet Gel",
+     "pack": "60gm tube",
+     "price": 810,
+     "mrp": 900,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMzU3LzgxMzU3LVBBLVBldC1HZWwtRFItdG56aHNsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACI Pharmaceuticals (Animal Health)",
+     "rx": false
+    },
+    {
+     "id": "95253",
+     "name": "Evazinc B Plus 1 Litre",
+     "pack": "1 Litre Bottle",
+     "price": 427.5,
+     "mrp": 475,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MjUzLzk1MjUzLUV2YXppbmMtQi1QbHVzLTUwMG1sLWNvcHktNWt2MWhqLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Everest Agrogenics Ltd.",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Veterinary",
+   "paragraphs": [
+    "Browse veterinary medicines for poultry, cattle, goats and pets, including vaccines, vitamins and minerals, feed additives, probiotics and anti-infective preparations.",
+    "Use veterinary products only as directed by a registered veterinarian, and follow the withdrawal period shown on the label for food-producing animals."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do I need a vet's advice to buy veterinary medicine?",
+     "a": "Some products need a veterinarian's prescription. We will ask for it at checkout where required."
+    },
+    {
+     "q": "How are vaccines delivered?",
+     "a": "Vaccines that need cold storage are packed with cooling so they stay within the safe temperature range."
+    },
+    {
+     "q": "Can I buy in bulk for my farm?",
+     "a": "Yes. Add the quantity you need; larger orders may be split across deliveries."
+    },
+    {
+     "q": "What is a withdrawal period?",
+     "a": "It is the time to wait after treatment before milk, meat or eggs from the animal can be used as food."
+    }
+   ]
+  }
+ ]
+}

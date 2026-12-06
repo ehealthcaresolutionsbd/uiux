@@ -1,0 +1,1405 @@
+{
+ "key": "sexual-wellness",
+ "title": "Sexual Wellness",
+ "banner": {
+  "headline": "Private, safe and discreet",
+  "sub": "Condoms, lubricants, tests and wellness supplements in plain packaging, delivered to your door.",
+  "tone": "lilac"
+ },
+ "catTiles": [
+  {
+   "name": "Condoms",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjY0LzQ0NjY0LVRhaXNpci04MDA4MDBweC1xMnAzazAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Lubricants & Gel",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzE5MTQvMzE5MTQtVW50aXRsZWQtZGVzaWduLTI5LW9hNWhnci5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Accessories & Others",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM4MTIzLzM4MTIzLWR1cmV4LXBsYXktMTBzLWI3dHU0Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Contraceptive & Pregnancy Test Kits",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ2OTE1LzQ2OTE1LU5vcml4LTEtY29weS1mb3BjanAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Wellness Supplements",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5MTg2LzI5MTg2LW5pc2hhdC1jb3B5LWp1cnV3My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Delay Spray",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNTM3LzMxNTM3LXd3cS1sZmxwbDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Vitality Booster",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5ODEzLzI5ODEzLUVyZWRleC01LXl6NnFlZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Combo Deals",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NTkzLzY4NTkzLWJkMmZmNWRiOTdiYWM2YzFlMDYzZTE0ZmFiYjZmNDk3LWNucnVxZi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Simple. Safe. Ready.",
+   "tint": false,
+   "products": [
+    {
+     "id": "44665",
+     "name": "U & ME Long Love Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 65,
+     "mrp": 70,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDY2NVwvNDQ2NjUtVGFpc2lyLTgwMDgwMHB4LTNjOGQwcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 112
+    },
+    {
+     "id": "71281",
+     "name": "KamaSutra Chocolate Flavoured Dotted Condom 3's Pack (Made in India)",
+     "pack": "Pack",
+     "price": 51,
+     "mrp": 60,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTI4MVwvNzEyODEtS2FtYVN1dHJhLUNob2NvbGF0ZS1GbGF2b3VyZWQtRG90dGVkLUNvbmRvbS0zLXMtUGFjay1NYWRlLWluLUluZGlhLXQzaHJ4ai53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kamasutra",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 18
+    },
+    {
+     "id": "44663",
+     "name": "Panther Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 22,
+     "mrp": 25,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDY2M1wvNDQ2NjMtUGFudGhlci1Db25kb20tanl2ZGd1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 197
+    },
+    {
+     "id": "57552",
+     "name": "Skins Bubblegum Premium Condom 4's Pack",
+     "pack": "4's Pack",
+     "price": 111,
+     "mrp": 150,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU1MlwvNTc1NTItU0tJTlMtMjMtU01DLVBhY2thZ2luZy1JbWFnZXJ5LTQtUGFjay1CdWJibGVndW0tRlJPTlQtdWJ5NmkxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "31709",
+     "name": "Hero Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 17.76,
+     "mrp": 20,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTcwOVwvMzE3MDktSGVyby0zZC1QYWNrLTIwMjAtaXF6ZW00LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 76
+    },
+    {
+     "id": "31784",
+     "name": "Coral Condom 3 Ice Cream Flavours 3's Pack",
+     "pack": "3's Pack",
+     "price": 35.2,
+     "mrp": 40,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTc4NFwvMzE3ODQtQ29yYWwtQ29uZG9tLTMtSWNlLUNyZWFtLUZsYXZvdXJzLTMtcy1QYWNrLTItM3ZoYzUxLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 29
+    },
+    {
+     "id": "60888",
+     "name": "Skore Cherry Flavored 1500+ Dotted with Extra Lubrication Condom - 3Pcs Pack New(India)",
+     "pack": "3's Pack",
+     "price": 80,
+     "mrp": 120,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwODg4LUlNRy0yMDI0MDIxNi1XQTAwMTktYmVvcml0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skore",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "60884",
+     "name": "Skore Banana 1500+Dots Condoms 3's Pack",
+     "pack": "3's Pack",
+     "price": 55.5,
+     "mrp": 100,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwODg0LVNrb3JlLUJhbmFuYS0xNTAwLURvdHMtQ29uZG9tcy0zLXMtUGFjay1CYW5hbmEtYWs5MS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skore",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Just in Case",
+   "tint": true,
+   "products": [
+    {
+     "id": "28581",
+     "name": "Himalaya Confido 60 Tablets",
+     "pack": "Box",
+     "price": 720,
+     "mrp": 789.6,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yODU4MVwvMjg1ODEtSGltYWxheWEtQ29uZmlkby02MHMtY29weS1sazRmNzUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Himalaya",
+     "rx": false,
+     "rating": 4.76,
+     "reviews": 54
+    },
+    {
+     "id": "29813",
+     "name": "Eredex Yohimbine 5.4mg",
+     "pack": "Strip",
+     "price": 163.62,
+     "mrp": 180,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTgxM1wvMjk4MTMtRXJlZGV4LTUteXo2cWVlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "30074",
+     "name": "Coral Condom Strawberry Flavoured 3's Pack",
+     "pack": "3's Pack",
+     "price": 35,
+     "mrp": 50,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDA3NFwvMzAwNzQtQ29yYWwtQ29uZG9tLVN0cmF3YmVycnktRmxhdm91cmVkLTMtcy1QYWNrLXJwd2N4OC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 67
+    },
+    {
+     "id": "30177",
+     "name": "PL Jelly",
+     "pack": "50gm tube",
+     "price": 171.7,
+     "mrp": 175,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDE3N1wvMzAxNzctUGwtSmVsbHktY29weS1zd2JjOGkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Unimed Unihealth Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 8
+    },
+    {
+     "id": "31420",
+     "name": "Skore Banana 1500+ Dots Condoms 10's Pack",
+     "pack": "10's Pack",
+     "price": 190,
+     "mrp": 285,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQyMFwvMzE0MjAtMzE0MjAtbG40djcyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skore",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 5
+    },
+    {
+     "id": "31456",
+     "name": "Xtreme Ultra Thin Premium Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 70,
+     "mrp": 90,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQ1NlwvMzE0NTYtVGFpc2lyLTgwMDgwMHB4LWgxdGE3MS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 68
+    },
+    {
+     "id": "33559",
+     "name": "Ovu Test",
+     "pack": "Strip",
+     "price": 78,
+     "mrp": 80.5,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMzU1OVwvMzM1NTktT3Z1LVRlc3QtY29weS1nMDQyd28uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Jupiter Healthcare",
+     "rx": false,
+     "rating": 5,
+     "reviews": 14
+    },
+    {
+     "id": "36680",
+     "name": "Mingliu G Small Dotted 45mm Condom 10pcs Pack",
+     "pack": "10's Pack",
+     "price": 450,
+     "mrp": 650,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNjY4MFwvMzY2ODAtMjI2OGY2MTFmMjgwZWUwZTQ2ZGQ4YjI4NDI0MWE5MDUtYmYxZjFyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Celebrity",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Spice Up",
+   "tint": false,
+   "products": [
+    {
+     "id": "41665",
+     "name": "Biomanix Male Enhancement Supplement 60 Capsules",
+     "pack": "Box",
+     "price": 1830,
+     "mrp": 2500.2,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzQxNjY1XC80MTY2NS0xLTIwMjUtMTItMTFUMTM1NjIxLXY3Y3h4NC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Biolabs",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "64105",
+     "name": "EXS Peach Natural Flavoured 50ml",
+     "pack": "50ml Bottle",
+     "price": 765,
+     "mrp": 950,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDEwNVwvNjQxMDUtZXhzLXBlYWNoLTUwbWwtd3hyd2d0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "EXS",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81766",
+     "name": "OLO Spike Studd Extra Time Condom - 10 Pcs",
+     "pack": "10pcs",
+     "price": 350,
+     "mrp": 550,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTc2NlwvODE3NjYtMDQtMjAyNS0wNy0yMVQxMTM5NDgtdm81eHRsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "olo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "31417",
+     "name": "Durex Love Easy On Condom 12's Pack",
+     "pack": "12's Pack",
+     "price": 1200,
+     "mrp": 1860,
+     "disc": 35,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQxN1wvMzE0MTctTG92ZTEtcjRodGs2LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Durex",
+     "rx": false
+    },
+    {
+     "id": "84873",
+     "name": "Romantica Surprise Kit",
+     "pack": "1's Pack",
+     "price": 1399,
+     "mrp": 1600,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDg3M1wvODQ4NzMtUm9tYW50aWNhLVN1cnByaXNlLUtpdC1raG83MGwud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Romantica",
+     "rx": false
+    },
+    {
+     "id": "57552",
+     "name": "Skins Bubblegum Premium Condom 4's Pack",
+     "pack": "4's Pack",
+     "price": 111,
+     "mrp": 150,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU1MlwvNTc1NTItU0tJTlMtMjMtU01DLVBhY2thZ2luZy1JbWFnZXJ5LTQtUGFjay1CdWJibGVndW0tRlJPTlQtdWJ5NmkxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81773",
+     "name": "OLO Dragon Tyrant Delay Condom 1 Pack - 10 Pcs",
+     "pack": "10 pcs",
+     "price": 400,
+     "mrp": 550,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTc3M1wvODE3NzMtVW50aXRsZWQtMi00MS05azBkcGsucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "olo",
+     "rx": false
+    },
+    {
+     "id": "78424",
+     "name": "Love Kiss Lubricant For Smooth Intimacy (Grape Flavor)",
+     "pack": "25ml Tube",
+     "price": 320,
+     "mrp": 550,
+     "disc": 42,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODQyNFwvNzg0MjQtbG92ZS1raXNzLWNyZWFtLTI1bWwtN3Fjd3dqLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Love Kiss",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Manforce",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NTk0LzY4NTk0LUdlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfaHN5cWphaHN5cWphaHN5cS1tMDF2Mm4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMzNzg5LzMzNzg5LW1hbmZvcmNlLXN0YXktbG9uZy1nZWwtOGdtLW14eWQxei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMzNzc3LzMzNzc3LW1hbmZvcmNlLXhvdGljLWNvbmRvbS1kb3RzLXN0cmF3YmVycnktcy1ieGt1NXIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Tiger",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjM1LzY4NjM1LVRpZ2VyLVVsdHJhLVRoaW4tUm9zZS1GbGF2b3JlZC1Db25kb20tMy1zLXBhY2stczA1MDllLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjE5LzY4NjE5LVRpZ2VyLVVsdHJhLVRoaW4tU3RyYXdiZXJyeS1GbGF2b3VyLUNvbmRvbS0zLXMtUGFjay13NjA4cGUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMjM2LzgyMjM2LVRpZ2VyLVVsdHJhLVRoaW4tT3JhbmdlLUZsYXZvdXItQ29uZG9tLTMtcy1wYWNrLTBuaGhmNC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "SMC",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjY0LzQ0NjY0LVRhaXNpci04MDA4MDBweC1xMnAzazAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjYzLzQ0NjYzLVBhbnRoZXItQ29uZG9tLWp5dmRndS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQzNDAyLzQzNDAyLVNlbnNhdGlvbi1Eb3R0ZWQtQ2xhc3NpYy1Db25kb20tMy1zLVBhY2stdTE5bmhmLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Mingliu",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM2NjgxLzM2NjgxLUltYWdlLTIwMjYtMTItMDNUMTAxNTEzLXFmNXpvMC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM3NDczLzM3NDczLTEtMjAyNi0xMi0wM1QxMTA4MjktODR3dWpvLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MTA4LzM1MTA4LTEtMjAyNi0xMi0wM1QxMjU2NDUtenRkb2t1LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Durex",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNDMzLzMxNDMzLThkbmxoOHUxMTI3bTd0bGVubG1yMjI5aXV5bGMtZGZobWJpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNDA5OTgvNDA5OTgtTGF0ZXItQWRkZWQtU0tVcy1NaXJhei0zMi1vYmNlZHMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzM3OTAvMzM3OTAtZHVyZXgtcGxheS1jbGFzc2ljLWgyby01MG1sLXcxZmNsZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Skore",
+     "tagline": "Trusted wellness brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNjA4ODMvNjA4ODMtNjA4ODMtMjRkbWpmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS82MC82MDg4Ni1Ta29yZS1DaG9jb2xhdGUtRmxhdm91cmVkLTE1MDAtRG90cy1Db25kb21zLTMtcy1QYWNrLUNob2NvbGF0ZS0zdmR4LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNjA4ODcvNjA4ODctNjA4ODctejR2NHFiLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Smooth Highway",
+   "sub": "Lubricant and Jelly For Smooth Adventure",
+   "tint": true,
+   "products": [
+    {
+     "id": "31720",
+     "name": "Vigogel Ointment",
+     "strength": "15gm",
+     "pack": "15gm tube",
+     "price": 231,
+     "mrp": 250,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTcyMFwvMzE3MjAtVm9nb2dlbC1qdGZzYTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "The Ibn Sina Pharmaceutical Ind. Ltd.",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 98
+    },
+    {
+     "id": "31914",
+     "name": "KY Jelly Personal Lubricant Gel 50g",
+     "pack": "50g tube",
+     "price": 350,
+     "mrp": 450,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzMxOTE0XC8zMTkxNC1VbnRpdGxlZC1kZXNpZ24tMjktb2E1aGdyLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "K-Y",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 115
+    },
+    {
+     "id": "25591",
+     "name": "Eazy Jelly Personal Lubricant 50g",
+     "pack": "50gm tube",
+     "price": 164,
+     "mrp": 175,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNTU5MVwvMjU1OTEtRWF6eS01MGctY29weS1yazkwa3EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Eazy",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 100
+    },
+    {
+     "id": "56070",
+     "name": "R-Y Jelly Personal Lubricant 30g",
+     "pack": "30g Tube",
+     "price": 90,
+     "mrp": 90,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NjA3MFwvNTYwNzAtUlktSmVsbHktMzBnLWNvcHktOWxnc3hoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Pharmasia Ltd.",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 139
+    },
+    {
+     "id": "28709",
+     "name": "Peniton Ointment 20g",
+     "pack": "20gm tube",
+     "price": 271,
+     "mrp": 290,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yODcwOVwvMjg3MDktUEVuaXRvbi0yMGctY29weS1hdHRycXMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Hamdard Laboratories (WAQF) Bangladesh",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 44
+    },
+    {
+     "id": "65201",
+     "name": "R-Y Jelly 10gm",
+     "pack": "10gm tube",
+     "price": 38.08,
+     "mrp": 40,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTIwMVwvNjUyMDEtUlktSmVsbHktMTBnLWNvcHktYThsNnY0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "R-Y",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 91
+    },
+    {
+     "id": "33789",
+     "name": "Manforce Stay Long Gel 8gm",
+     "pack": "8gm tube",
+     "price": 350,
+     "mrp": 450,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMzc4OVwvMzM3ODktbWFuZm9yY2Utc3RheS1sb25nLWdlbC04Z20tbXh5ZDF6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Manforce",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 39
+    },
+    {
+     "id": "33790",
+     "name": "Durex Play Classic H2O Water Based Lubricant Lube Gel -50ml (Thailand)",
+     "pack": "50ml Bottle",
+     "price": 995,
+     "mrp": 1050,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzMzNzkwXC8zMzc5MC1kdXJleC1wbGF5LWNsYXNzaWMtaDJvLTUwbWwtdzFmY2xkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Durex",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 20
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Feels Like Nothing",
+   "sub": "Only You, Nothing in Between",
+   "tint": true,
+   "products": [
+    {
+     "id": "30078",
+     "name": "Coral Condom Supper Ultrathin With Flavours 3's Pack",
+     "pack": "3's Pack",
+     "price": 31,
+     "mrp": 45,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDA3OFwvMzAwNzgtQ29yYWwtQ29uZG9tLVN1cHBlci1VbHRyYXRoaW4tV2l0aC1GbGF2b3Vycy0zLXMtUGFjay0yLXJ4ZTlleS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.45,
+     "reviews": 22
+    },
+    {
+     "id": "83979",
+     "name": "Olo 001 Ultrathin Extra Large Condom 10pcs",
+     "pack": "1's Pack",
+     "price": 399,
+     "mrp": 550,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Mzk3OVwvODM5NzktMjAyNTA1MjkxMjU5MTlfb3JpZ2luYWxfX21lZGlhXzMxNC1tb3UxbzQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "olo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "31456",
+     "name": "Xtreme Ultra Thin Premium Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 70,
+     "mrp": 90,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQ1NlwvMzE0NTYtVGFpc2lyLTgwMDgwMHB4LWgxdGE3MS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 68
+    },
+    {
+     "id": "57549",
+     "name": "Skins Ultra Thin Premium Condom 4's Pack",
+     "pack": "4's Pack",
+     "price": 130,
+     "mrp": 150,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU0OVwvNTc1NDktVGFpc2lyLTgwMDgwMHB4LXZsODM1Zi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 18
+    },
+    {
+     "id": "30076",
+     "name": "Coral-Ultra Thin Extra Time Lubricated Natural Latex Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 55,
+     "mrp": 75,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDA3NlwvMzAwNzYtY29yYWwtdWx0cmEtdGhpbi1leHRyYS10aW1lLTduaDJiYi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 10
+    },
+    {
+     "id": "68635",
+     "name": "Tiger Ultra Thin Rose Flavored Condom 3's pack",
+     "pack": "1 x 3's Pack",
+     "price": 45,
+     "mrp": 60,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODYzNVwvNjg2MzUtVGlnZXItVWx0cmEtVGhpbi1Sb3NlLUZsYXZvcmVkLUNvbmRvbS0zLXMtcGFjay1zMDUwOWUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Tiger",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 8
+    },
+    {
+     "id": "68619",
+     "name": "Tiger Ultra Thin Strawberry Flavour Condom 3's Pack",
+     "pack": "1 x 3's Pack",
+     "price": 45,
+     "mrp": 60,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODYxOVwvNjg2MTktVGlnZXItVWx0cmEtVGhpbi1TdHJhd2JlcnJ5LUZsYXZvdXItQ29uZG9tLTMtcy1QYWNrLXc2MDhwZS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Tiger",
+     "rx": false,
+     "rating": 4.17,
+     "reviews": 6
+    },
+    {
+     "id": "82236",
+     "name": "Tiger Ultra Thin Orange Flavour Condom 3's pack",
+     "pack": "3s Pack",
+     "price": 36,
+     "mrp": 60,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjIzNlwvODIyMzYtVGlnZXItVWx0cmEtVGhpbi1PcmFuZ2UtRmxhdm91ci1Db25kb20tMy1zLXBhY2stMG5oaGY0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tiger",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 6
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Bundle of Pleasure",
+   "tint": false,
+   "products": [
+    {
+     "id": "68593",
+     "name": "Amore Luxury Gold and Black Condom (3’s X 2) 6 pieces (2's Combo Pack)",
+     "pack": "2 x 3's Pack",
+     "price": 177,
+     "mrp": 200,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODU5M1wvNjg1OTMtYmQyZmY1ZGI5N2JhYzZjMWUwNjNlMTRmYWJiNmY0OTctY25ydXFmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Amore",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 15
+    },
+    {
+     "id": "81588",
+     "name": "EXS Lubricant Mix Combo Pack - Cherry, Chocolate, Strawberry & Peach Flavored Water Based Lubricant",
+     "pack": "1's Pack",
+     "price": 150,
+     "mrp": 200,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTU4OFwvODE1ODgtV2hhdHNBcHAtSW1hZ2UtMjAyNS0wNy0xMy1hdC0xNy1uZmh1eWMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "EXS",
+     "rx": false,
+     "rating": 4.25,
+     "reviews": 4
+    },
+    {
+     "id": "72680",
+     "name": "Celebrity G Spot + Celebrity Close Fit Condom Combo Pack",
+     "pack": "2 x 10's Pack",
+     "price": 650,
+     "mrp": 1560,
+     "disc": 58,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjY4MFwvNzI2ODAtRy1TUE9ULXhDTE9TRS1GSVQtQ09NQk8tdHJxMzFjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Celebrity",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 7
+    },
+    {
+     "id": "65963",
+     "name": "SKINS Flavoured Condoms 16's Pack",
+     "pack": "16's Pack",
+     "price": 399,
+     "mrp": 550,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk2M1wvNjU5NjMtU2tpbnMtU01DLTE2LVBhY2stTW9jay0yMDIzLUZsYXZvdXJzLW96YXRmZi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81589",
+     "name": "EXS Condom Combo - Glow, Comfy, Snug, Ribbed, Delay, Cola",
+     "pack": "1's Pack",
+     "price": 450,
+     "mrp": 700,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTU4OVwvODE1ODktV2hhdHNBcHAtSW1hZ2UtMjAyNS0wNy0xMy1hdC0xNy12ejJ2ZWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "EXS",
+     "rx": false
+    },
+    {
+     "id": "72679",
+     "name": "Celebrity Small Gold + Celebrity Small Fit Condom Combo Pack",
+     "pack": "2 x 10's Pack",
+     "price": 650,
+     "mrp": 1560,
+     "disc": 58,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjY3OVwvNzI2NzktU01BTEwtRklULVgtRy1TTUFMTC1DT01CTy14ZGE3bmYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Celebrity",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "65697",
+     "name": "One 5-in-1 Large Big Dotted Lubricating Magic Penis Sleeve Condom - 30Pcs Value Pack",
+     "pack": "Box",
+     "price": 1500,
+     "mrp": 3020.1,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTY5N1wvNjU2OTctOUJnNnl3Y1BpZzRMc291NzJoeHBzWFo3a1I0U1ZRN0I1QUQzUVVzVC1xZjUzZG8ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "One",
+     "rx": false
+    },
+    {
+     "id": "84873",
+     "name": "Romantica Surprise Kit",
+     "pack": "1's Pack",
+     "price": 1399,
+     "mrp": 1600,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDg3M1wvODQ4NzMtUm9tYW50aWNhLVN1cnByaXNlLUtpdC1raG83MGwud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Romantica",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Featured brands",
+   "brands": [
+    {
+     "name": "Kamasutra",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxMjgxLzcxMjgxLUthbWFTdXRyYS1DaG9jb2xhdGUtRmxhdm91cmVkLURvdHRlZC1Db25kb20tMy1zLVBhY2stTWFkZS1pbi1JbmRpYS10M2hyeGoud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxMjg0LzcxMjg0LTcxMjg0LTFvbXljai5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2Mzc5Lzg2Mzc5LWV5SmlkV05yWlhRaU9pSmhjbTluWjJFaUxDSnJaWGtpT2lKUWNtOWtkV04wTFhCZmFXMWhaMlZ6WEM4M01USTRNMXd2TnpFeU9ETXRhMkZ0WVhOMWRISmhMWE4xY0dWeUxYUm9hVzR0TTNNdGRqRnVlR3R5TG1wd1pXY2lMQ0psWkdsMGN5STZXMTE5LXl3NWwyai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Coral",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMDc0LzMwMDc0LUNvcmFsLUNvbmRvbS1TdHJhd2JlcnJ5LUZsYXZvdXJlZC0zLXMtUGFjay1ycHdjeDgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMDgwLzMwMDgwLWNvcmFsLWxvbmctbGFzdGluZy0wMTIwLTNzLW9sN3luNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNzg1LzMxNzg1LUNvcmFsLUNvbmRvbS1WYW5pbGEtRmxhdm91ci0zLXMtUGFjay0yLWxmajc2My53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "EXS",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0MDk2LzY0MDk2LVdoYXRzQXBwX0ltYWdlXzIwMjQtMDUtMDVfYXRfMTUtMnp5MWR5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjI0LzY4NjI0LUVYUy1HTE9XSU5HLUNPTkRPTVMtdXhhejY4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0NzI2LzY0NzI2LWV4cy1jb21meS1maXQtbmFuby10aGluLWl1aXZzeC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Moods",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5ODA1LzI5ODA1LTI5ODA1LXZ6bG9oei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5ODA3LzI5ODA3LW1vb2RzLWdvbGQtMTUwMC1kb3RzLXJuYWRiMy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5ODA2LzI5ODA2LTI5ODA2LTd3d3lwcC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Olo",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxODc3LzgxODc3LU9MTy1Db25kb20tMDAxLUhhLUZvci1NYW4tanU3dXBjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxNzY2LzgxNzY2LTA0LTIwMjUtMDctMjFUMTEzOTQ4LXZvNXh0bC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzOTc4LzgzOTc4LTFkM2IzYmFiZDMwMzgwZjljYmE5ODJiN2FhMmFiNzQ5LW42ZmllOS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Yommee",
+     "tagline": "Featured brand",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNzYzLzcxNzYzLVdvbGYtdG9vdGgtMTBwY3MtY29weS0xdjl2cjguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNzYwLzcxNzYwLVlvbW1lZS0yMDgwLTEwcGNzLWNvcHkteW42emVxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNzY1LzcxNzY1LVlvbW1lZS1DcmVlcC16b2E0Z2QucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Contraceptives and Birth Control",
+   "tint": false,
+   "products": [
+    {
+     "id": "46915",
+     "name": "Norix 1",
+     "pack": "Tablet",
+     "price": 62,
+     "mrp": 70,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NjkxNVwvNDY5MTUtTm9yaXgtMS1jb3B5LWZvcGNqcC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 47
+    },
+    {
+     "id": "26599",
+     "name": "Femicon",
+     "pack": "Box",
+     "price": 43.12,
+     "mrp": 45.36,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjU5OVwvMjY1OTktRmVtaWNvbi1jb3B5LXZldmFqMy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 44
+    },
+    {
+     "id": "29084",
+     "name": "Pregnancy HCG Test Midstream (Get Sure)",
+     "pack": "1's Pack",
+     "price": 79,
+     "mrp": 80,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTA4NFwvMjkwODQtZ2V0LXN1cmUtYjltaXc4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Getwell",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 71
+    },
+    {
+     "id": "67192",
+     "name": "Pregnancy HCG Test Midstream Strip (SmartCure)",
+     "pack": "1's Pack",
+     "price": 43.57,
+     "mrp": 120,
+     "disc": 64,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzE5MlwvNjcxOTItVW50aXRsZWQtZGVzaWduLTIwMjQtMDgtMjdUMTQyMTU4LTljNmh5bC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SmartCure Limited",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 63
+    },
+    {
+     "id": "41750",
+     "name": "Pregnancy HCG Test Midstream (PregNipin)",
+     "pack": "1's Pack",
+     "price": 44.4,
+     "mrp": 130,
+     "disc": 66,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTc1MFwvNDE3NTAtUHJlZ25hbmN5LUhDRy1UZXN0LU1pZHN0cmVhbS1QcmVnTmlwaW4tNWJ4aTQ2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "PregNipin",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 21
+    },
+    {
+     "id": "26601",
+     "name": "Femipil",
+     "pack": "Box",
+     "price": 22.64,
+     "mrp": 24.64,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjYwMVwvMjY2MDEtMjY2MDEtYnhwdTMyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Femipil",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "14873",
+     "name": "Peuli 30",
+     "pack": "Box",
+     "price": 187.1,
+     "mrp": 195,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNDg3M1wvMTQ4NzMtUGV1bGktMzBtZy1jb3B5LXJ1ZnVzOC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ziska Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "26636",
+     "name": "Ovostat Gold",
+     "pack": "Box",
+     "price": 69.3,
+     "mrp": 77,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjYzNlwvMjY2MzYtT3Zvc3RhdC1nb2xkLWNvcHktd3Z1YnU4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nuvista Pharma Ltd",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "tiles",
+   "title": "Shop by Pleasure",
+   "tiles": [
+    {
+     "name": "Thin & Slim",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk4OTExLzk4OTExLVdoaXRlLUJHLTIyLWxtejI5bS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Dotted Pleasure",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5ODA1LzI5ODA1LTI5ODA1LXZ6bG9oei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Lube World",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNzIwLzMxNzIwLVZvZ29nZWwtanRmc2EzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Extended Lust",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk4MjQ4Lzk4MjQ4LVVudGl0bGVkLURlc2lnbi0yMDI2LTExLTE1VDE3MjgzOS1yZWk4bmcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Only For Her",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5MDgwLzY5MDgwLTA0LTIwMjUtMDYtMDJUMTg0MDM1LTRlZnh1ay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Mutual Play",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM4MTI2LzM4MTI2LTA0LTUyLTh5YTdlMS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Smart Family Planning",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2Njk2Lzg2Njk2LVVudGl0bGVkLWRlc2lnbi0xLWxyYXg1My5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Wellness Supplement",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI4NTgxLzI4NTgxLUhpbWFsYXlhLUNvbmZpZG8tNjBzLWNvcHktbGs0Zjc1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": true,
+   "products": [
+    {
+     "id": "98688",
+     "name": "Buy 2 SKINS Flavoured Condoms 16's Pack & Get 1 Free",
+     "pack": "1's Pack",
+     "price": 1100,
+     "mrp": 1100,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODY4OFwvOTg2ODgtSW1hZ2UtMjAyNi0xMS0yNlQxNDI2MzEtcGx0OHc0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false
+    },
+    {
+     "id": "98687",
+     "name": "Buy 2 SKINS Assorted Condoms 16's Pack & Get 1 Free",
+     "pack": "1's Pack",
+     "price": 1100,
+     "mrp": 1100,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODY4N1wvOTg2ODctSW1hZ2UtMjAyNi0xMS0yNlQxNDE5MDAtNm82Y3B4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false
+    },
+    {
+     "id": "98660",
+     "name": "Boyuanshi External Use Delay Wipes 1ml × 1 Piece",
+     "pack": "1 Wipes",
+     "price": 70,
+     "mrp": 100,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODY2MFwvOTg2NjAtOTg2NjAtNnBmbWlhLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Boyuanshi",
+     "rx": false
+    },
+    {
+     "id": "98657",
+     "name": "Testosterone Boost Dietary Supplement 60 Capsules",
+     "pack": "60 Capsule",
+     "price": 3240,
+     "mrp": 3600,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODY1N1wvOTg2NTctOTg2NTctdmRraThtLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SB Derma",
+     "rx": false
+    },
+    {
+     "id": "98281",
+     "name": "Vicsuam (Tila Jadeed) 30ml",
+     "pack": "30ml",
+     "price": 525,
+     "mrp": 750,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI4MVwvOTgyODEtOTgyODEtMG16ZTR5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Al Safa Laboratories (Unani)",
+     "rx": false
+    },
+    {
+     "id": "98248",
+     "name": "Duai Delay Spray White Orange 15ml – Premium Long-Lasting Performance Spray for Men",
+     "pack": "15ml",
+     "price": 660,
+     "mrp": 1090,
+     "disc": 39,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI0OFwvOTgyNDgtVW50aXRsZWQtRGVzaWduLTIwMjYtMTEtMTVUMTcyODM5LXJlaThuZy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Duai",
+     "rx": false
+    },
+    {
+     "id": "98246",
+     "name": "Mingliu Ultra Tight Dotted Blue 800mg Lubricated 45mm Condom 10pcs Pack",
+     "pack": "10pcs",
+     "price": 396,
+     "mrp": 800,
+     "disc": 51,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI0NlwvOTgyNDYtVW50aXRsZWQtRGVzaWduLTIwMjYtMTEtMTVUMTcyMTIzLTFhbmhrMS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Mingliu",
+     "rx": false
+    },
+    {
+     "id": "98245",
+     "name": "Fun Time Orgasm Gel 30ml",
+     "pack": "30ml",
+     "price": 648,
+     "mrp": 1200,
+     "disc": 46,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI0NVwvOTgyNDUtU2Fkb2VyLTYteDgxM3FjLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Fun Time",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "44664",
+     "name": "Sensation Super Dotted Scented Strawberry Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 33,
+     "mrp": 40,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjY0LzQ0NjY0LVRhaXNpci04MDA4MDBweC1xMnAzazAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 204
+    },
+    {
+     "id": "44663",
+     "name": "Panther Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 22,
+     "mrp": 25,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjYzLzQ0NjYzLVBhbnRoZXItQ29uZG9tLWp5dmRndS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 197
+    },
+    {
+     "id": "43402",
+     "name": "Sensation Dotted Classic Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 33,
+     "mrp": 40,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQzNDAyLzQzNDAyLVNlbnNhdGlvbi1Eb3R0ZWQtQ2xhc3NpYy1Db25kb20tMy1zLVBhY2stdTE5bmhmLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 116
+    },
+    {
+     "id": "44665",
+     "name": "U & ME Long Love Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 65,
+     "mrp": 70,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjY1LzQ0NjY1LVRhaXNpci04MDA4MDBweC0zYzhkMHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 112
+    },
+    {
+     "id": "46915",
+     "name": "Norix 1",
+     "pack": "Tablet",
+     "price": 62,
+     "mrp": 70,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ2OTE1LzQ2OTE1LU5vcml4LTEtY29weS1mb3BjanAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 47
+    },
+    {
+     "id": "31914",
+     "name": "KY Jelly Personal Lubricant Gel 50g",
+     "pack": "50g tube",
+     "price": 350,
+     "mrp": 450,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzE5MTQvMzE5MTQtVW50aXRsZWQtZGVzaWduLTI5LW9hNWhnci5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "K-Y",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 115
+    },
+    {
+     "id": "31456",
+     "name": "Xtreme Ultra Thin Premium Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 70,
+     "mrp": 90,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNDU2LzMxNDU2LVRhaXNpci04MDA4MDBweC1oMXRhNzEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 68
+    },
+    {
+     "id": "65962",
+     "name": "Raja Super Condom With Rose Flavor",
+     "pack": "Strip",
+     "price": 17.76,
+     "mrp": 20,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1OTYyLzY1OTYyLVJhamEtU3VwZXItQ29uZG9tLVdpdGgtUm9zZS1GbGF2b3ItY29weS1wcGljc3gud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 163
+    },
+    {
+     "id": "26599",
+     "name": "Femicon",
+     "pack": "Box",
+     "price": 43.12,
+     "mrp": 45.36,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI2NTk5LzI2NTk5LUZlbWljb24tY29weS12ZXZhajMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 44
+    },
+    {
+     "id": "25591",
+     "name": "Eazy Jelly Personal Lubricant 50g",
+     "pack": "50gm tube",
+     "price": 164,
+     "mrp": 175,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI1NTkxLzI1NTkxLUVhenktNTBnLWNvcHktcms5MGtxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Eazy",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 100
+    },
+    {
+     "id": "29186",
+     "name": "Nishat",
+     "pack": "Strip",
+     "price": 272.7,
+     "mrp": 300,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5MTg2LzI5MTg2LW5pc2hhdC1jb3B5LWp1cnV3My5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Hamdard Laboratories (WAQF) Bangladesh",
+     "rx": false,
+     "rating": 4.69,
+     "reviews": 55
+    },
+    {
+     "id": "56070",
+     "name": "R-Y Jelly Personal Lubricant 30g",
+     "pack": "30g Tube",
+     "price": 90,
+     "mrp": 90,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU2MDcwLzU2MDcwLVJZLUplbGx5LTMwZy1jb3B5LTlsZ3N4aC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pharmasia Ltd.",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 139
+    },
+    {
+     "id": "29084",
+     "name": "Pregnancy HCG Test Midstream (Get Sure)",
+     "pack": "1's Pack",
+     "price": 79,
+     "mrp": 80,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5MDg0LzI5MDg0LWdldC1zdXJlLWI5bWl3OC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Getwell",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 71
+    },
+    {
+     "id": "30074",
+     "name": "Coral Condom Strawberry Flavoured 3's Pack",
+     "pack": "3's Pack",
+     "price": 35,
+     "mrp": 50,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMDc0LzMwMDc0LUNvcmFsLUNvbmRvbS1TdHJhd2JlcnJ5LUZsYXZvdXJlZC0zLXMtUGFjay1ycHdjeDgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 67
+    },
+    {
+     "id": "31709",
+     "name": "Hero Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 17.76,
+     "mrp": 20,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNzA5LzMxNzA5LUhlcm8tM2QtUGFjay0yMDIwLWlxemVtNC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 76
+    },
+    {
+     "id": "31708",
+     "name": "Amore Luxury Black Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNzA4LzMxNzA4LVdoYXRzQXBwLUltYWdlLTIwMjQtMDQtMTktYXQtMTAtbHBma2hhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 52
+    },
+    {
+     "id": "28709",
+     "name": "Peniton Ointment 20g",
+     "pack": "20gm tube",
+     "price": 271,
+     "mrp": 290,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI4NzA5LzI4NzA5LVBFbml0b24tMjBnLWNvcHktYXR0cnFzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Hamdard Laboratories (WAQF) Bangladesh",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 44
+    },
+    {
+     "id": "31433",
+     "name": "Durex Extra Time Condom 10's Pack",
+     "pack": "10's Pack",
+     "price": 600,
+     "mrp": 680,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNDMzLzMxNDMzLThkbmxoOHUxMTI3bTd0bGVubG1yMjI5aXV5bGMtZGZobWJpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Durex",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 54
+    },
+    {
+     "id": "67192",
+     "name": "Pregnancy HCG Test Midstream Strip (SmartCure)",
+     "pack": "1's Pack",
+     "price": 43.57,
+     "mrp": 120,
+     "disc": 64,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3MTkyLzY3MTkyLVVudGl0bGVkLWRlc2lnbi0yMDI0LTA4LTI3VDE0MjE1OC05YzZoeWwucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SmartCure Limited",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 63
+    },
+    {
+     "id": "30080",
+     "name": "Coral Condom Long Lasting Extra Time 3pcs Pack",
+     "pack": "3's Pack",
+     "price": 53,
+     "mrp": 60,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMDgwLzMwMDgwLWNvcmFsLWxvbmctbGFzdGluZy0wMTIwLTNzLW9sN3luNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.76,
+     "reviews": 38
+    },
+    {
+     "id": "31785",
+     "name": "Coral Condom Vanila Flavour 3's Pack",
+     "pack": "3's Pack",
+     "price": 35,
+     "mrp": 40,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxNzg1LzMxNzg1LUNvcmFsLUNvbmRvbS1WYW5pbGEtRmxhdm91ci0zLXMtUGFjay0yLWxmajc2My53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 31
+    },
+    {
+     "id": "68594",
+     "name": "Manforce Condom 1500 Dots Litchi Flavor Condom 3pcs Condom (Made in India)",
+     "pack": "3's Pack",
+     "price": 38,
+     "mrp": 100,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NTk0LzY4NTk0LUdlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfaHN5cWphaHN5cWphaHN5cS1tMDF2Mm4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Manforce",
+     "rx": false,
+     "rating": 4.81,
+     "reviews": 27
+    },
+    {
+     "id": "30134",
+     "name": "Coral Condom Mint Flavour 3's Pack",
+     "pack": "3's Pack",
+     "price": 35,
+     "mrp": 40,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMTM0LzMwMTM0LTEtMjAyNS0xMi0yOFQxNjIzNDctd2tmYXR5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 46
+    },
+    {
+     "id": "68297",
+     "name": "Coral Condom Chocolate Flavour 3's Pack",
+     "pack": "3's Pack",
+     "price": 39,
+     "mrp": 40,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4Mjk3LzY4Mjk3LUNvcmFsLUNvbmRvbS1DaG9jb2xhdGUtRmxhdm91ci0zLXMtUGFjay02ODI5Ny16d3lpb3Iud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Coral",
+     "rx": false,
+     "rating": 4.97,
+     "reviews": 29
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Wellness without the awkwardness",
+   "paragraphs": [
+    "Browse trusted sexual wellness products privately. Every order ships in plain, unmarked packaging.",
+    "Need advice? Our pharmacists can answer your questions confidentially."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the packaging discreet?",
+     "a": "Yes. Orders are packed in plain boxes with no product names on the outside."
+    },
+    {
+     "q": "Can I talk to someone in private?",
+     "a": "Yes. Our pharmacists answer questions confidentially by phone or chat."
+    }
+   ]
+  }
+ ]
+}

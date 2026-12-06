@@ -1,0 +1,1195 @@
+{
+ "key": "healthcare",
+ "title": "Healthcare",
+ "banner": {
+  "headline": "Healthcare devices for every home",
+  "sub": "Glucometers, BP monitors, nebulizers and supports from trusted brands, with fast delivery.",
+  "tone": "blue"
+ },
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Glucometers Diabetic Care",
+   "tint": false,
+   "products": [
+    {
+     "id": "50264",
+     "name": "Insulin Syringe 100IU (Medica)",
+     "pack": "Syringe",
+     "price": 10,
+     "mrp": 11,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDI2NFwvNTAyNjQtSW5zdWxpbi1TeXJpbmdlLTEwMElVLU1lZGljYS1jb3B5LW8wNHdjNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Medica",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 90
+    },
+    {
+     "id": "27342",
+     "name": "Novofine Pen Needle Insulin Pen Needle",
+     "pack": "Needle",
+     "price": 12,
+     "mrp": 12.15,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzM0MlwvMjczNDItTm92b0ZpbmUtMzFHLWNvcHkteWJ1Nm15LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Novo Nordisk",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 39
+    },
+    {
+     "id": "27403",
+     "name": "Blood Lancet Needles For Diabetes 1 Box (Multibrands)",
+     "pack": "100's Pack",
+     "price": 70,
+     "mrp": 80,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzQwM1wvMjc0MDMtR2VtaW5pX0dlbmVyYXRlZF9JbWFnZV9xdDc2eTVxdDc2eTVxdDc2LXl6OXYwZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 68
+    },
+    {
+     "id": "67335",
+     "name": "Zerocal Stevia 75's Sachets",
+     "pack": "75's Sachet",
+     "price": 235,
+     "mrp": 250,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzMzNVwvNjczMzUtWmVyb2NhbC1TdGV2aWEtNzUtcy1TYWNoZXRzLWNvcHktMW9vN3A0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 62
+    },
+    {
+     "id": "41576",
+     "name": "Insulin Pen Needle 32g/ 4mm",
+     "pack": "Needle",
+     "price": 10.56,
+     "mrp": 12,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTU3NlwvNDE1NzYtSW5zdWxpbi1QZW4tTmVlZGxlLTMyZy1jb3B5LXdoam10cy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.56,
+     "reviews": 34
+    },
+    {
+     "id": "31269",
+     "name": "Contour Plus Blood Glucose Test Strip 25pcs Pack",
+     "pack": "25pcs",
+     "price": 689,
+     "mrp": 695,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTI2OVwvMzEyNjktQ29udG91ci1QbHVzLUJsb29kLUdsdWNvc2UtU3RyaXAtMjUtcy1QYWNrLTItY29weS1vNnBzZTcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Contour | Square Pharmaceuticals PLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 46
+    },
+    {
+     "id": "48253",
+     "name": "Zerocal Stevia Natural Sugar 30 Sachets",
+     "pack": "30's Sachets",
+     "price": 117,
+     "mrp": 120,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80ODI1M1wvNDgyNTMtWmVyb2NhbC1TdGV2aWEtMzAtcy1QYWNrLWNvcHktZjNoZWR6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 45
+    },
+    {
+     "id": "49692",
+     "name": "Accu-Chek Instant Blood Glucose Strip 25's Pack",
+     "pack": "25's Pack",
+     "price": 736.25,
+     "mrp": 775,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80OTY5MlwvNDk2OTItQWNjdS1DaGVrLTI1cy1jb3B5LTc3NDJ5Zi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Radiant Export Import Enterprise",
+     "rx": false,
+     "rating": 5,
+     "reviews": 41
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Elderly Care",
+   "tint": true,
+   "products": [
+    {
+     "id": "29028",
+     "name": "Thai Adult Diaper Belt System-L 10's Pack",
+     "pack": "10's Pack",
+     "price": 621,
+     "mrp": 690,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTAyOFwvMjkwMjgtUGhvdG8tNS0zbGR2eWkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Thai",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 9
+    },
+    {
+     "id": "29030",
+     "name": "Thai Adult Diaper Pant System-L 10's Pack",
+     "pack": "10's Pack",
+     "price": 667,
+     "mrp": 760,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTAzMFwvMjkwMzAtVGhhaS1BZHVsdC1EaWFwZXItUGFudC1TeXN0ZW0tTC0xMC1zLVBhY2stY29weS1temV3N2UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Thai",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "29031",
+     "name": "Thai Adult Diaper Pant System – M (70–115cm / 27–45 Inches), 10’s",
+     "pack": "10's Pack",
+     "price": 667,
+     "mrp": 760,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMjlcLzI5MDMxLUhlYWx0aHdheS1UaGFpLUFkdWx0LURpYXBlci1NZWRpdW0tUGFudHMtMTAtUGNzLTg4eWc2bi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Thai",
+     "rx": false,
+     "rating": 4,
+     "reviews": 11
+    },
+    {
+     "id": "29029",
+     "name": "Thai Adult Diaper Belt System – Medium (M), 28–47 Inches, 10’s Pack",
+     "pack": "10's Pack",
+     "price": 577,
+     "mrp": 690,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTAyOVwvMjkwMjktVC1ybnk5OXouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Thai",
+     "rx": false,
+     "rating": 5,
+     "reviews": 10
+    },
+    {
+     "id": "37720",
+     "name": "Urinal Container",
+     "pack": "1000ml bot",
+     "price": 71.25,
+     "mrp": 75,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzdcLzM3NzIwLVVyaW5hbC1Db250YWluZXItMTAwMG1sLXdiYjguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Getwell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "37497",
+     "name": "Male External Urinary Condom Catheter – Large (L)",
+     "pack": "1's Pcs",
+     "price": 47.5,
+     "mrp": 50,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNzQ5N1wvMzc0OTctTWFsZS1FeHRlcm5hbC1DYXRoZXRlci1VLURyYWluLUwtY29weS1zeW00eGIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 5
+    },
+    {
+     "id": "32458",
+     "name": "Smart Care Adult Diaper Pant Style 10pcs - Large",
+     "pack": "10's Pack",
+     "price": 788.74,
+     "mrp": 970,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjQ1OFwvMzI0NTgtNTU1ZDliY2NhZGFhLXNtYXJ0LWNhcmUtYWR1bHQtZGlhcGVyLTAyLTEtMS11b3EwdHgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smart Care",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "41258",
+     "name": "Smart Care Adult Diaper Pant Style 10pcs - Medium",
+     "pack": "10's Pack",
+     "price": 960,
+     "mrp": 975,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTI1OFwvNDEyNTgtU21hcnRjYXJlLUFkdWx0LURpYXBlcnMtUHVsbC11cHMtUGFudC1NZWRpdW0tNjAtMTEwY20tMTBwY3MtVW5pc2V4LWNvcHktZ3NyaTgwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smart Care",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 6
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Relief Your Pain",
+   "tint": false,
+   "products": [
+    {
+     "id": "32628",
+     "name": "Vicks Inhaler Keychain 0.5ml",
+     "pack": "1's Pack",
+     "price": 129.95,
+     "mrp": 150,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjYyOFwvMzI2MjgtMzI2MjgtODMyMnF2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 118
+    },
+    {
+     "id": "35221",
+     "name": "Zandu Balm Ultra Power (Green)",
+     "pack": "8ml bot",
+     "price": 107.35,
+     "mrp": 120,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNTIyMVwvMzUyMjEtWmFuZHUtQmFsbS1jb3B5LTM2MTZvcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Zandu",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 43
+    },
+    {
+     "id": "37400",
+     "name": "Zandu Ultra Power Balm (Red)",
+     "pack": "8ml bot",
+     "price": 128,
+     "mrp": 130,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzdcLzM3NDAwLVphbmR1LVVsdHJhLVBvd2VyLUJhbG0tOG1sLTdjNnMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Zandu",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 36
+    },
+    {
+     "id": "83990",
+     "name": "Green Seven Sleep Balm Moisturizing Herb Lavender 50g",
+     "pack": "Jar",
+     "price": 520,
+     "mrp": 700,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Mzk5MFwvODM5OTAtVGFpc2lyLTgwMDgwMHB4LTd3aWo4ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Seven",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 15
+    },
+    {
+     "id": "51788",
+     "name": "Moov Oinment 20gm",
+     "pack": "20gm tube",
+     "price": 254,
+     "mrp": 290,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTc4OFwvNTE3ODgtTW9vdi0yMGctY29weS1kdjZvamEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Moov",
+     "rx": false,
+     "rating": 4.96,
+     "reviews": 28
+    },
+    {
+     "id": "81657",
+     "name": "Poy Sian Menthol Aromatherapy Nasal Inhaler - 1pc",
+     "pack": "1 Pc",
+     "price": 120,
+     "mrp": 220,
+     "disc": 45,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTY1N1wvODE2NTctcy1sMTIwMC0xLXR2NmM3Zi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Hong Thai",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 18
+    },
+    {
+     "id": "35995",
+     "name": "Axe Brand Universal Oil 5ml",
+     "pack": "5ml Bottle",
+     "price": 180,
+     "mrp": 278,
+     "disc": 35,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzM1OTk1XC8zNTk5NS1BWEUtQlJBTkQtMS11bDd2eDQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Axe Brand",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 25
+    },
+    {
+     "id": "34347",
+     "name": "Vicks Vaporub Cold Relief 25ml",
+     "pack": "25ml bot",
+     "price": 248.6,
+     "mrp": 300,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDM0N1wvMzQzNDctMS0yMDI1LTExLTA5VDExMTU0Mi0xYW1udWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 20
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Tynor",
+     "tagline": "Reliable health devices",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ3MTY1LzQ3MTY1LVR5bm9yLUhlYXRpbmctUGFkLU9ydGhvLVJlZ3VsYXItSS03My1jb3B5LTlqcDFrNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQzMjQ1LzQzMjQ1LVR5bm9yLUhlYXRpbmctUGFkLUV4dHJhLUxhcmdlLUktNzMtY29weS01eHJja3cuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5NDM4LzI5NDM4LUNlcnZpY2FsLVBpbGxvdy1SZWd1bGFyLUItMDgtY29weS1yaW05dWkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Omron",
+     "tagline": "Reliable health devices",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI4MTA2LzI4MTA2LVBob3RvLTQtc296M2VuLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUyNzQ4LzUyNzQ4LU9tcm9uLURpZ2l0YWwtQmx1ZXRvb3RoLUJsb29kLVByZXNzdXJlLU1vbml0b3ItV2l0aC1DdWZmLVdyYXBwaW5nLUd1aWRlLUh5cGVydGVuc2lvbi1JbmRpY2F0b3ItSW50ZWxsaXNlbnNlLVRlY2hub2xvZ3ktRm9yLU1vc3QtQWNjdXJhdGUtTWVhc3VyZW1lbnQtUHJlc3N1cmUtTW9uaXRvci1Nb2RlbC1IRU0tNzE0MC1UMS1Hb29nbGUtU2VhcmNoLWN1OGMyaC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI3NzA4LzI3NzA4LU9tcm9uLURpZ2l0YWwtQmxvb2QtUHJlc3N1cmUtTW9uaXRvci1Nb2RlbC1IRU0tNzEyMS1jb3B5LXJuNTBqai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Contour",
+     "tagline": "Reliable health devices",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxMjY5LzMxMjY5LUNvbnRvdXItUGx1cy1CbG9vZC1HbHVjb3NlLVN0cmlwLTI1LXMtUGFjay0yLWNvcHktbzZwc2U3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxMjY4LzMxMjY4LUNvbnRvdXItUGx1cy1CbG9vZC1HbHVjb3NlLU1vbml0b3JpbmctU3lzdGVtLTItY29weS1lOWFodjUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxMjcwLzMxMjcwLUNvbnRvdXItUGx1cy1TdHJpcHMtNTAtcy0yLWNvcHktcGtzbDV5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Mediron",
+     "tagline": "Reliable health devices",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzMjk1LzgzMjk1LVRhaXNpci04MDA4MDBweC14aTRmN2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzMjkwLzgzMjkwLTEyZGExODI3LTNkMWQtNDYxOS1iMjJjLWZiODhiNmZiNDEwMS1wNHc2cHQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzMjkyLzgzMjkyLTQ3NWE0ZDBiLTliZjUtNGMyZi1iZDdiLWYxMDI2YTY5ZTA4OS05cmw1NDcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Best Selling Products",
+   "tint": false,
+   "products": [
+    {
+     "id": "32866",
+     "name": "Zerocal Box 150 Sachets",
+     "pack": "150's Pack",
+     "price": 385,
+     "mrp": 400,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjg2NlwvMzI4NjYtVGFpc2lyLTgwMDgwMHB4LWx1M2Z3di5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 57
+    },
+    {
+     "id": "48253",
+     "name": "Zerocal Stevia Natural Sugar 30 Sachets",
+     "pack": "30's Sachets",
+     "price": 117,
+     "mrp": 120,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80ODI1M1wvNDgyNTMtWmVyb2NhbC1TdGV2aWEtMzAtcy1QYWNrLWNvcHktZjNoZWR6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 45
+    },
+    {
+     "id": "27712",
+     "name": "Zerocal Box 75 Sachets",
+     "pack": "75's Pack",
+     "price": 231.65,
+     "mrp": 250,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzcxMlwvMjc3MTItVGFpc2lyLTgwMDgwMHB4LTA0eWRtOC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 29
+    },
+    {
+     "id": "49692",
+     "name": "Accu-Chek Instant Blood Glucose Strip 25's Pack",
+     "pack": "25's Pack",
+     "price": 736.25,
+     "mrp": 775,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80OTY5MlwvNDk2OTItQWNjdS1DaGVrLTI1cy1jb3B5LTc3NDJ5Zi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Radiant Export Import Enterprise",
+     "rx": false,
+     "rating": 5,
+     "reviews": 41
+    },
+    {
+     "id": "30275",
+     "name": "VivaChek Ino Glucose Monitoring System",
+     "pack": "1's Pack",
+     "price": 1362,
+     "mrp": 2250,
+     "disc": 39,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDI3NVwvMzAyNzUtMzAyNzUtY29weS01ZTZ2dGsud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "VivaChek",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "48443",
+     "name": "Thumb Spica Splint (SmartCure Premium)",
+     "pack": "1's Pack",
+     "price": 192,
+     "mrp": 500,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDhcLzQ4NDQzLVRodW1iLVNwaWNhLVNwbGludC1TbWFydEN1cmUtUHJlbWl1bS1TaXplLVVuaXZlcnNhbC16MnQ2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SmartCure Limited",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 7
+    },
+    {
+     "id": "70803",
+     "name": "Nipro Premier S Glucometer with Nipro Premier 10's Test Strips",
+     "pack": "1 Set",
+     "price": 2000,
+     "mrp": 2600,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDgwM1wvNzA4MDMtbmlwcm8tNjFjZjAyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "NIPRO",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "65298",
+     "name": "Yuwell Blood Glucose Strip 50's Pack (Foil)",
+     "pack": "50's Pack",
+     "price": 971.8,
+     "mrp": 1000,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTI5OFwvNjUyOTgtWXV3ZWxsLTUwcy1jb3B5LWloNjNhZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Yuwell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Breathe & Relieve",
+   "sub": "Winter Comfort, Anytime Relief.",
+   "tint": false,
+   "products": [
+    {
+     "id": "82611",
+     "name": "IZE Jelli Balm 7g",
+     "pack": "Jar",
+     "price": 199,
+     "mrp": 220,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MjYxMVwvODI2MTEtTWFsaWhhLTMyLWJibzFhZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Hong Thai",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "40473",
+     "name": "Nebulizer AeroQ Compressor",
+     "pack": "1's Pack",
+     "price": 2000,
+     "mrp": 2600,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDQ3M1wvNDA0NzMtTWVkaS1RLU5lYnVsaXplci1jb3B5LWxla2o2bi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "AeroQ",
+     "rx": false
+    },
+    {
+     "id": "40940",
+     "name": "Nebulizer Medtech Handyneb Plus",
+     "pack": "1's Pack",
+     "price": 1830,
+     "mrp": 4500,
+     "disc": 59,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDk0MFwvNDA5NDAtTUVkdGVjaC1DQXJpbmctRm9yLWxpZmUtTkFidWl6ZXItY29weS11MXNldnMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Medtech",
+     "rx": false
+    },
+    {
+     "id": "40967",
+     "name": "Nebulizer Beurer IH-18",
+     "pack": "1's Pack",
+     "price": 3753,
+     "mrp": 4286,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDk2N1wvNDA5NjctQmV1cmVyLU1lZGljYWwtSUgtMTgtZ3BxenljLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Beurer",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "41051",
+     "name": "Nebulizer Save Life-02",
+     "pack": "1's Pack",
+     "price": 1793,
+     "mrp": 2780,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTA1MVwvNDEwNTEtU0FWRS1MSUZFLU1PREVMLU5PLTAyLTk1NmYyai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Save Life",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "32628",
+     "name": "Vicks Inhaler Keychain 0.5ml",
+     "pack": "1's Pack",
+     "price": 129.95,
+     "mrp": 150,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjYyOFwvMzI2MjgtMzI2MjgtODMyMnF2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 118
+    },
+    {
+     "id": "41157",
+     "name": "Nebulizer Nulife Plus",
+     "pack": "1's Pack",
+     "price": 1921,
+     "mrp": 2890,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTE1N1wvNDExNTctTnVMaWZlLVBsdXMtQ29tcHJlc3Nvci1OZWJ1bGl6ZXItMW51MHJrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nulife Plus",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "41211",
+     "name": "Nebulizer N-Cure",
+     "pack": "1's Pack",
+     "price": 1753,
+     "mrp": 2500,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTIxMVwvNDEyMTEtTi1DVVJFLU1PREVMLU5FODAzLTlqOTl2Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "N-Cure",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Injury & Orthopedic Supports",
+   "tint": true,
+   "products": [
+    {
+     "id": "31523",
+     "name": "Electric Hot Water Bag Heat Pillow And Pain Remover – Multicolor",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 550,
+     "disc": 55,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzFcLzMxNTIzLUVsZWN0cmljLUhvdC1XYXRlci1CYWctSGVhdC1QaWxsb3ctYW5kLVBhaW4tUmVtb3Zlci1CeS1NZVRhTC1HZUFyLWdoMmIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 147
+    },
+    {
+     "id": "31464",
+     "name": "Hot And Cold Pack Microwaveable & Reusable",
+     "pack": "1's Pack",
+     "price": 294,
+     "mrp": 350,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQ2NFwvMzE0NjQtVW50aXRsZWQtZGVzaWduLTIwMjQtMTEtMjZUMTMwMzMzLXI0djkwai5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 25
+    },
+    {
+     "id": "32626",
+     "name": "Vicks Vaporub Colds Relief 50ml",
+     "pack": "50ml bot",
+     "price": 420,
+     "mrp": 450,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzJcLzMyNjI2LVZpY2tzLVZhcG9ydWItQ29sZHMtUmVsaWVmLTUwZ20tbWFreS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.77,
+     "reviews": 13
+    },
+    {
+     "id": "36555",
+     "name": "Volini Pain Relief Spray 42gm",
+     "pack": "57ml bot",
+     "price": 300,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNjU1NVwvMzY1NTUtVm9saW5pLVBhaW4tUmVsaWVmLVNwcmF5LTQyZ20tMmxidGltLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "(India)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "48443",
+     "name": "Thumb Spica Splint (SmartCure Premium)",
+     "pack": "1's Pack",
+     "price": 192,
+     "mrp": 500,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDhcLzQ4NDQzLVRodW1iLVNwaWNhLVNwbGludC1TbWFydEN1cmUtUHJlbWl1bS1TaXplLVVuaXZlcnNhbC16MnQ2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SmartCure Limited",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 7
+    },
+    {
+     "id": "31522",
+     "name": "Portable Ice Bag",
+     "pack": "1's Pack",
+     "price": 246,
+     "mrp": 275,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzFcLzMxNTIyLVBvcnRhYmxlLUljZS1CYWctcmp2dy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 14
+    },
+    {
+     "id": "65552",
+     "name": "Deep Heat Night Relief Cream 30gm",
+     "pack": "30gm tube",
+     "price": 81.81,
+     "mrp": 90,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTU1MlwvNjU1NTItRGVlcC1IZWF0LTMwZy1jb3B5LTVhbTRmNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Pharmasia Ltd.",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 10
+    },
+    {
+     "id": "35485",
+     "name": "Back Pain Posture Corrector Shoulder Brace Back Support Belt (Free Size)",
+     "pack": "1's Pack",
+     "price": 553,
+     "mrp": 750,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNTQ4NVwvMzU0ODUtQmFjay1QYWluLVBvc3R1cmUtQ29ycmVjdG9yLVNob3VsZGVyLUJyYWNlLUJhY2stU3VwcG9ydC1CZWx0LUZyZWUtU2l6ZS1kamQyanEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Nebulizing Machine",
+   "tint": false,
+   "products": [
+    {
+     "id": "30998",
+     "name": "Nebulizer Mask (Child)",
+     "pack": "1's Pack",
+     "price": 91,
+     "mrp": 100,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzBcLzMwOTk4LU5lYnVsaXplci1NYXNrLUNoaWxkLXVrM2wuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 15
+    },
+    {
+     "id": "50825",
+     "name": "Nebulizer Mask (Adult)",
+     "pack": "1's Pack",
+     "price": 73.45,
+     "mrp": 100,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTBcLzUwODI1LU5lYnVsaXplci1NYXNrLUFkdWx0LTR0ZTUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "35058",
+     "name": "Oxygen Mask Child",
+     "pack": "1s Pack",
+     "price": 84.75,
+     "mrp": 300,
+     "disc": 72,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzVcLzM1MDU4LU94eWdlbi1NYWtzLUNoaWxkLUNoaWxkLWV5M3UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 4
+    },
+    {
+     "id": "50270",
+     "name": "Nebulizer Mask Set Smart (Medica)",
+     "pack": "1's Pack",
+     "price": 186.45,
+     "mrp": 200,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDI3MFwvNTAyNzAtTmVidWxpemVyLU1ha3MtU2V0LVNtYXJ0LU1lZGljYS1jb3B5LXF2a2F6aS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Medica",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 15
+    },
+    {
+     "id": "38988",
+     "name": "Life Care Nebulizer Compressor Machine",
+     "pack": "1's Pack",
+     "price": 1695,
+     "mrp": 2500,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzM4OTg4XC8zODk4OC1MSUZFLUNBUkUtQ09NUFJFU1NPUi1ORUJVTElaRVItMzJ6Z29nLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Life Care",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "38990",
+     "name": "Getwell Nebulizer Compressor Machine",
+     "pack": "1's Pack",
+     "price": 2533,
+     "mrp": 2800,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zODk5MFwvMzg5OTAtTmVidWxpemVyLUNvbXByZXNzb3ItTWFjaGluZS1HZXR3ZWxsLWNvcHkta2w3YWs4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Getwell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "92003",
+     "name": "Mesh Nebulizer JSL-W303",
+     "pack": "1's Pack",
+     "price": 430,
+     "mrp": 580,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjAwM1wvOTIwMDMtVW50aXRsZWQtZGVzaWduLTIwMjYtMDQtMDlUMTYwMzQ2LW9qZ2oxcy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "92005",
+     "name": "Mesh Nebulizer JSL-W302",
+     "pack": "1's Pack",
+     "price": 450,
+     "mrp": 550,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjAwNVwvOTIwMDUtMzMwTUwtNi1qa2M0YXUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    }
+   ]
+  },
+  {
+   "type": "tiles",
+   "title": "Shop by Health Conditions",
+   "tiles": [
+    {
+     "name": "Sexual Wellness",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NjY0LzQ0NjY0LVRhaXNpci04MDA4MDBweC1xMnAzazAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "sub": "Sexual Wellness"
+    },
+    {
+     "name": "Diabetes Care",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUwMjY0LzUwMjY0LUluc3VsaW4tU3lyaW5nZS0xMDBJVS1NZWRpY2EtY29weS1vMDR3YzUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "sub": "Managing Diabetes"
+    },
+    {
+     "name": "Herbal",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzkzMi1BY3VyZS1Sb3NlbWFyeS0xNWdtLWdxOGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "sub": "Grown By Nature"
+    },
+    {
+     "name": "Fitness",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ1MzE2LzQ1MzE2LVVudGl0bGVkLWRlc2lnbi0yMDI0LTExLTA0VDE3NTY1Ny1yd2s4ZjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "sub": "Be Healthy"
+    },
+    {
+     "name": "Elderly Care",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5MDI4LzI5MDI4LVBob3RvLTUtM2xkdnlpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "sub": "Blissful Care"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "28164",
+     "name": "Alcohol Pad",
+     "pack": "100's Pack",
+     "price": 74,
+     "mrp": 80,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI4MTY0LzI4MTY0LUFsY29ob2wtUGFkLW5CLWNvcHktamtyYmpqLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 187
+    },
+    {
+     "id": "31523",
+     "name": "Electric Hot Water Bag Heat Pillow And Pain Remover – Multicolor",
+     "pack": "1's Pack",
+     "price": 250,
+     "mrp": 550,
+     "disc": 55,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8zMS8zMTUyMy1FbGVjdHJpYy1Ib3QtV2F0ZXItQmFnLUhlYXQtUGlsbG93LWFuZC1QYWluLVJlbW92ZXItQnktTWVUYUwtR2VBci1naDJiLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 147
+    },
+    {
+     "id": "27619",
+     "name": "One Time Bandage Box",
+     "pack": "100's Pack",
+     "price": 94,
+     "mrp": 100,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI3NjE5LzI3NjE5LWVmMDEzOThhNDdlYjZhMWUwMDlkZTg5M2JmZjI4ZDYyLWw0MTNvYS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.77,
+     "reviews": 159
+    },
+    {
+     "id": "32628",
+     "name": "Vicks Inhaler Keychain 0.5ml",
+     "pack": "1's Pack",
+     "price": 129.95,
+     "mrp": 150,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyNjI4LzMyNjI4LTMyNjI4LTgzMjJxdi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 118
+    },
+    {
+     "id": "50264",
+     "name": "Insulin Syringe 100IU (Medica)",
+     "pack": "Syringe",
+     "price": 10,
+     "mrp": 11,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUwMjY0LzUwMjY0LUluc3VsaW4tU3lyaW5nZS0xMDBJVS1NZWRpY2EtY29weS1vMDR3YzUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Medica",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 90
+    },
+    {
+     "id": "32639",
+     "name": "Poly Hand Gloves Disposable",
+     "pack": "100's Pack",
+     "price": 66,
+     "mrp": 80,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyNjM5LzMyNjM5LVBvbHktSGFuZC1HbG92ZXMtRGlzcG9zYWJsZS1jb3B5LXRnM2Uzbi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 89
+    },
+    {
+     "id": "27342",
+     "name": "Novofine Pen Needle Insulin Pen Needle",
+     "pack": "Needle",
+     "price": 12,
+     "mrp": 12.15,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI3MzQyLzI3MzQyLU5vdm9GaW5lLTMxRy1jb3B5LXlidTZteS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Novo Nordisk",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 39
+    },
+    {
+     "id": "26231",
+     "name": "Boroline Antiseptic Ayurvedic Cream",
+     "pack": "1's Pack",
+     "price": 130,
+     "mrp": 180,
+     "disc": 28,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8yNi8yNjIzMS0xMjNlOTViZThlMTI5MTUwNzU4ZjgwYTBhYzZkM2EyYi1ka3VnejIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Boroline",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 57
+    },
+    {
+     "id": "27403",
+     "name": "Blood Lancet Needles For Diabetes 1 Box (Multibrands)",
+     "pack": "100's Pack",
+     "price": 70,
+     "mrp": 80,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI3NDAzLzI3NDAzLUdlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfcXQ3Nnk1cXQ3Nnk1cXQ3Ni15ejl2MGQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 68
+    },
+    {
+     "id": "67335",
+     "name": "Zerocal Stevia 75's Sachets",
+     "pack": "75's Sachet",
+     "price": 235,
+     "mrp": 250,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3MzM1LzY3MzM1LVplcm9jYWwtU3RldmlhLTc1LXMtU2FjaGV0cy1jb3B5LTFvbzdwNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 62
+    },
+    {
+     "id": "44575",
+     "name": "Face Mask Sepnil Black Color",
+     "pack": "50's Pack",
+     "price": 304,
+     "mrp": 320,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0NTc1LzQ0NTc1LVNlcG5pbC1GYWNlLU1hc2stQmxhY2stQ29sb3ItY29weS1mc3ByeWkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 69
+    },
+    {
+     "id": "28637",
+     "name": "Savlon Antiseptic Cream 30g",
+     "pack": "30gm tube",
+     "price": 34,
+     "mrp": 35,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8yOC8yODYzNy1TYXZsb24tMC16bm16LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Savlon",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 75
+    },
+    {
+     "id": "30133",
+     "name": "TOSHIBA Clinical Glass Thermometer (Manual & Mercury)",
+     "pack": "1's Pack",
+     "price": 152.55,
+     "mrp": 180,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMwMTMzLzMwMTMzLUNsaW5pY2FsLVRoZXJtb21ldGVyLVRPU0hJQkEtTWFudWFsLU1lcmN1cnktY29weS00YnE4dnMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Toshiba",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 67
+    },
+    {
+     "id": "41576",
+     "name": "Insulin Pen Needle 32g/ 4mm",
+     "pack": "Needle",
+     "price": 10.56,
+     "mrp": 12,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQxNTc2LzQxNTc2LUluc3VsaW4tUGVuLU5lZWRsZS0zMmctY29weS13aGptdHMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.56,
+     "reviews": 34
+    },
+    {
+     "id": "33346",
+     "name": "Savlon Multipurpose Antiseptic Cream 100g",
+     "pack": "100g Tube",
+     "price": 65,
+     "mrp": 65,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMzMzQ2LzMzMzQ2LUNyZWFtXzEwMGdtLWR6eDFlaS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Savlon",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 60
+    },
+    {
+     "id": "32633",
+     "name": "Sepnil Face Mask Blue Color 50pcs",
+     "pack": "50's Pack",
+     "price": 304,
+     "mrp": 320,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyNjMzLzMyNjMzLVVudGl0bGVkLTEtem5nOTBnLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.81,
+     "reviews": 64
+    },
+    {
+     "id": "29460",
+     "name": "Hydrogen Peroxide (Hyperoxi)",
+     "pack": "100ml bot",
+     "price": 34,
+     "mrp": 36,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5NDYwLzI5NDYwLUh5cGVyb3hpLTEwMG1sLWNvcHktZnk5MnhlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Momotaz Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 36
+    },
+    {
+     "id": "35221",
+     "name": "Zandu Balm Ultra Power (Green)",
+     "pack": "8ml bot",
+     "price": 107.35,
+     "mrp": 120,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MjIxLzM1MjIxLVphbmR1LUJhbG0tY29weS0zNjE2b3EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Zandu",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 43
+    },
+    {
+     "id": "31269",
+     "name": "Contour Plus Blood Glucose Test Strip 25pcs Pack",
+     "pack": "25pcs",
+     "price": 689,
+     "mrp": 695,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMxMjY5LzMxMjY5LUNvbnRvdXItUGx1cy1CbG9vZC1HbHVjb3NlLVN0cmlwLTI1LXMtUGFjay0yLWNvcHktbzZwc2U3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Contour | Square Pharmaceuticals PLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 46
+    },
+    {
+     "id": "48253",
+     "name": "Zerocal Stevia Natural Sugar 30 Sachets",
+     "pack": "30's Sachets",
+     "price": 117,
+     "mrp": 120,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ4MjUzLzQ4MjUzLVplcm9jYWwtU3RldmlhLTMwLXMtUGFjay1jb3B5LWYzaGVkei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 45
+    },
+    {
+     "id": "39986",
+     "name": "Sepnil Alcohol Swabs",
+     "pack": "100's Pack",
+     "price": 92.66,
+     "mrp": 100,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM5OTg2LzM5OTg2LU1hbGloYS0xLTh0MmkwMy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 52
+    },
+    {
+     "id": "49692",
+     "name": "Accu-Chek Instant Blood Glucose Strip 25's Pack",
+     "pack": "25's Pack",
+     "price": 736.25,
+     "mrp": 775,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NjkyLzQ5NjkyLUFjY3UtQ2hlay0yNXMtY29weS03NzQyeWYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Radiant Export Import Enterprise",
+     "rx": false,
+     "rating": 5,
+     "reviews": 41
+    },
+    {
+     "id": "30136",
+     "name": "Face Mask Washable Cotton",
+     "pack": "1's Pack",
+     "price": 60,
+     "mrp": 150,
+     "disc": 60,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8zMC8zMDEzNi1pbWFnZXMtMi0zcm56ZmwuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.68,
+     "reviews": 37
+    },
+    {
+     "id": "32866",
+     "name": "Zerocal Box 150 Sachets",
+     "pack": "150's Pack",
+     "price": 385,
+     "mrp": 400,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyODY2LzMyODY2LVRhaXNpci04MDA4MDBweC1sdTNmd3YuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 57
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Everyday health, covered",
+   "paragraphs": [
+    "From diabetic care to orthopedic supports, find reliable devices and supplies for the whole family in one place.",
+    "Compare brands, read reviews and get help choosing the right device from our pharmacists."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are devices covered by warranty?",
+     "a": "Most devices carry the maker's warranty. Warranty details are listed on each product page."
+    },
+    {
+     "q": "Can I get help choosing a device?",
+     "a": "Yes. Call our pharmacist line or chat with us and we will help you pick the right model."
+    }
+   ]
+  }
+ ]
+}

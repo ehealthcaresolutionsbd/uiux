@@ -1,0 +1,1441 @@
+{
+ "key": "pet-care",
+ "title": "Pet Care",
+ "banner": {
+  "headline": "Happy pets, happy homes",
+  "sub": "Food, treats, litter and grooming for cats, dogs and rabbits.",
+  "tone": "sand"
+ },
+ "catTiles": [],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Pawfect Picks",
+   "tint": true,
+   "products": [
+    {
+     "id": "96240",
+     "name": "Kaniva Stainless Steel Pet Dish",
+     "pack": "1 Bowl",
+     "price": 320,
+     "mrp": 400,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjI0MFwvOTYyNDAtMi0yLWl1cWtvei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96117",
+     "name": "Kaniva Mother Cat & Kitten with Top Chicken Canned Food (Birthday Cake) 170g",
+     "pack": "170g",
+     "price": 237,
+     "mrp": 250,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjExN1wvOTYxMTctMS0yMDI2LTA5LTA3VDE3MzgwMi1rbjUxc28ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96113",
+     "name": "Kaniva Supplement Pouch Skin & Coat with Tuna Topping Scallop & Shrimp In Gravy for All Ages (Skin Problem) 70g",
+     "pack": "70g",
+     "price": 114,
+     "mrp": 120,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjExM1wvOTYxMTMtMS0yMDI2LTA5LTA3VDE3MDAwMC0zZjV1OWsucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96112",
+     "name": "Kaniva Supplement Pouch Skin & Coat with Tuna Topping Crab Meat In Soft Jelly for All Ages (Skin Problem) 70g",
+     "pack": "70g",
+     "price": 114,
+     "mrp": 120,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjExMlwvOTYxMTItMS0yMDI2LTA5LTA3VDE2NTIwOS05cHVzangucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96043",
+     "name": "Kaniva Cat Pouch Tuna with Scallop In Gravy 70gm",
+     "pack": "70g",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjA0M1wvOTYwNDMtOTYwNDMtMjB4dDBtLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96041",
+     "name": "Kaniva Cat Pouch Tuna with Lobster In Gravy 70gm",
+     "pack": "70g",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjA0MVwvOTYwNDEtUGhvdG8tMzAtYzdweXV3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96039",
+     "name": "Kaniva Cat Pouch Tuna with Lamb In Gravy 70gm",
+     "pack": "70g",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjAzOVwvOTYwMzktUGhvdG8tMjktdGp3cW04LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "96035",
+     "name": "Kaniva Tuna Topping Squid (Soft Jelly) 70g",
+     "pack": "70g",
+     "price": 90,
+     "mrp": 100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NjAzNVwvOTYwMzUtVC15dXltNmMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Woof Bites",
+   "tint": true,
+   "products": [
+    {
+     "id": "69913",
+     "name": "Wanpy Dog Treat Oven Roasted chicken Jerky & Cod Fish Sushi 100g",
+     "pack": "1's Pack",
+     "price": 550,
+     "mrp": 600,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTkxM1wvNjk5MTMtVW50aXRsZWQtZGVzaWduLTQyLXMzOGRucy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Wanpy",
+     "rx": false
+    },
+    {
+     "id": "98284",
+     "name": "Wanpy Oven Roasted Dog Treat Chicken Sausages 100g",
+     "pack": "100g",
+     "price": 550,
+     "mrp": 600,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI4NFwvOTgyODQtQXJvZ2dhLVByb2R1Y3Qtb2R4Y2Q5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Wanpy",
+     "rx": false
+    },
+    {
+     "id": "98315",
+     "name": "Versele-Laga Happy Life Nomchies Dry Dog Treat with Beef Flavour 150g",
+     "pack": "150g",
+     "price": 650,
+     "mrp": 700,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODMxNVwvOTgzMTUtVW50aXRsZWQtRGVzaWduLTYtcGg3OHBwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Versele-Laga",
+     "rx": false
+    },
+    {
+     "id": "98458",
+     "name": "Truly All Life Stage Dry Dog Food Beef 500g",
+     "pack": "500g",
+     "price": 378,
+     "mrp": 420,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODQ1OFwvOTg0NTgtMS0yMDI2LTExLTIyVDEzMDAwNy1saXR3aGoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Truly",
+     "rx": false
+    },
+    {
+     "id": "98556",
+     "name": "Prama Delicacy Buttery Pumpkin Dog Treat 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1NlwvOTg1NTYtMS0yMDI2LTExLTI0VDEwMjUzNC1iNGxxamMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98558",
+     "name": "Prama Delicacy Chicken Pate Exotic Flavored Treats 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1OFwvOTg1NTgtQXJvZ2dhLVByb2R1Y3QtOXhmY2FlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98559",
+     "name": "Prama Delicacy Magliro Fish Flavored Treats 50g",
+     "pack": "50g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1OVwvOTg1NTktQXJvZ2dhLVByb2R1Y3QtMS14Y3Bib2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98557",
+     "name": "Prama Delicacy Hokkaido Milk 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1N1wvOTg1NTctSW1hZ2UtMjAyNi0xMS0yNFQxMDI4MzUtZHhxbm1wLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "tiles",
+   "title": "Shop For Your Pet",
+   "tiles": [
+    {
+     "name": "Cat",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1NjU5LzY1NjU5LTItMzMteWR3NjB1LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Dog",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3OTYvNTc5Ni1uby1pbWFnZS1nNHFvdnouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Rabbit",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81NS81NTI2Mi1lemdpZi14dWh6cXQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Your Pet's Best",
+   "tint": false,
+   "products": [
+    {
+     "id": "64780",
+     "name": "Smartheart Cat Pouch Adult Tuna in Jelly 85g",
+     "pack": "85gm pouch",
+     "price": 85,
+     "mrp": 100,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDc4MFwvNjQ3ODAtQXJvZ2dhLTc3LWJtdGVyMi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SmartHeart",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "62618",
+     "name": "Bengal Flea & Tick Shampoo 250ml",
+     "pack": "250ml Bottle",
+     "price": 360,
+     "mrp": 400,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjYxOFwvNjI2MTgtNjI2MTgtY29weS00cjllMTYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Bengal",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "86213",
+     "name": "Wanpy Grain Free Super Premium Dry Cat Food Kitten Chicken 500g",
+     "pack": "1's Pack",
+     "price": 400,
+     "mrp": 500,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjIxM1wvODYyMTMtTWFsaWhhLTYtMTY4ZDJ5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Wanpy",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "81648",
+     "name": "Tidycats Premimu Bentonite Cat Litter Levender 5L",
+     "pack": "1's Pack",
+     "price": 300,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTY0OFwvODE2NDgtVGlkeWNhdHMtUHJlbWltdS1CZW50b25pdGUtQ2F0LUxpdHRlci1MZXZlbmRlci01TC1xaHFxYzEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Tidycats",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "58495",
+     "name": "Cat Coller Light Reflectror (Multi Color)",
+     "pack": "1's Pack",
+     "price": 125,
+     "mrp": 200,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODQ5NVwvNTg0OTUtVW50aXRsZWQtZGVzaWduLTE1LTU4NWE2aS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "CoCo Kat",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 9
+    },
+    {
+     "id": "64777",
+     "name": "SmartHeart Kitten Pouch – Tuna in Jelly 85g",
+     "pack": "85gm pouch",
+     "price": 85,
+     "mrp": 91,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDc3N1wvNjQ3NzctMi0zMS0wanc5Z3cucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SmartHeart",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 12
+    },
+    {
+     "id": "58048",
+     "name": "Haisenpet Premium Kitten Food Chicken, Fish, Egg, Milk - 450g",
+     "pack": "450gm Pack",
+     "price": 260,
+     "mrp": 300,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODA0OFwvNTgwNDgtUGhvdG8tNS1pNWdrdGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Haisenpet",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "62668",
+     "name": "Cat Toy Mouse with Stimulating Sound",
+     "pack": "1's Pack",
+     "price": 56,
+     "mrp": 60,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjY2OFwvNjI2NjgtTW91c2Utd2l0aC1TdGltdWxhdGluZy1Tb3VuZC1hOHMxcjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 7
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Pet Deals Under 199",
+   "tint": false,
+   "products": [
+    {
+     "id": "74853",
+     "name": "Pramy Premium Goat Milk with Colostrum & Taurine for All Cats 60gm",
+     "pack": "1's Pack",
+     "price": 102,
+     "mrp": 120,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDg1M1wvNzQ4NTMtUHJlbWl1bS1TdGVyaWxpemVkLUdvYXQtTWlsay00bWcyeGguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Pramy",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "65508",
+     "name": "Simple Litter box Scoop",
+     "pack": "1's Pack",
+     "price": 61,
+     "mrp": 73.13,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTUwOFwvNjU1MDgtVW50aXRsZWQtZGVzaWduLTIwMjQtMDYtMDRUMTIyMTM1LXl1ZWpqeC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 13
+    },
+    {
+     "id": "56151",
+     "name": "Wanpy Adult Cat Food Tasty Meat Paste Fresh Duck & Pumpkin - 90g Pouch",
+     "pack": "90gm Pack",
+     "price": 120,
+     "mrp": 159,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NjE1MVwvNTYxNTEtMS0yMDI2LTA5LTA5VDEwMTcwOS1uNjh6Nm0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Wanpy",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "54616",
+     "name": "Nekko Adult Cat Food Tuna Topping Katsuoboshi In Jelly - 70g Pouch",
+     "pack": "70gm",
+     "price": 73,
+     "mrp": 90,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDYxNlwvNTQ2MTYtUGhvdG8tMTMtdTU5enh1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nekko",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "58512",
+     "name": "Cat Collar - (Multi Color) 1 Piece",
+     "pack": "1's Pack",
+     "price": 81,
+     "mrp": 118,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NTEyLU11bHRpY29sb3ItQ2F0LUNvbGxhci10eWN2LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "89661",
+     "name": "Nekko Tuna Topping Salmon In Gravy 70g",
+     "pack": "1's Pack",
+     "price": 85.5,
+     "mrp": 95,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTY2MVwvODk2NjEtV2hhdHNBcHAtSW1hZ2UtMjAyNi0wMS0xMy1hdC0zLTFpdGM4aS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nekko",
+     "rx": false,
+     "rating": 3,
+     "reviews": 1
+    },
+    {
+     "id": "62668",
+     "name": "Cat Toy Mouse with Stimulating Sound",
+     "pack": "1's Pack",
+     "price": 56,
+     "mrp": 60,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjY2OFwvNjI2NjgtTW91c2Utd2l0aC1TdGltdWxhdGluZy1Tb3VuZC1hOHMxcjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 7
+    },
+    {
+     "id": "74431",
+     "name": "Cuties Catz Pouch Adult Food Chicken Flavour 75g",
+     "pack": "1's Pack",
+     "price": 68,
+     "mrp": 90,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDQzMVwvNzQ0MzEtUENHLUN1dGllcy1DYXR6LUNoaWtlbi1BeWFtLTc1Zy1jb3B5LWNhc211YS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Cuties Catz",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Bellotta",
+     "tagline": "Tuna meals for cats",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0NTQwLzY0NTQwLVVudGl0bGVkLWRlc2lnbi02Mi1uZWwxcXIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0NTM5LzY0NTM5LVVudGl0bGVkLWRlc2lnbi02MS1nNnNjcmkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0NTQ1LzY0NTQ1LTItMjUtYjFsZ3ZkLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Nekko",
+     "tagline": "Wet food for cats",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU0NjI4LzU0NjI4LTEtNjctcGhvNWsxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTQ2MTcvNTQ2MTctMS0yMDI2LTA5LTA4VDE0MTAwOC1laDN1MmoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNTQ2MzIvNTQ2MzItMS0yMDI2LTA5LTA4VDE0MjgxMi02d2w5eGEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Kitchen Flavor",
+     "tagline": "Complete cat food",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYzMzA0LzYzMzA0LTItM3dmeWprLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg2MjIxLzg2MjIxLTEtMjgtb240c2JmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYzMzA5LzYzMzA5LVBob3RvLTIteXA4NjlpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "Lola",
+     "tagline": "Wet food for cats and kittens",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0ODQyLzc0ODQyLUxPTEEtQ08tSGVhbHRoeS1Hcm93dGgtZjkzdXd2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0NzQ4Lzc0NzQ4LUxvbGEtQ28tQ2hpY2tlbi1wYXRlLWplbGx5LTQwMGdtLXBiZGl3by5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc0ODUwLzc0ODUwLUxPTEEtQ08tSGFpcmJhbGwtbmhpMGtwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    },
+    {
+     "name": "NatureBridge",
+     "tagline": "Complete cat nutrition",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYzMzEyLzYzMzEyLU5CLUtpZG5leS0xLWtnLTQ0cjR0ci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYwMTk2LzYwMTk2LTZlNmM0NWY2LWUwM2EtNDJjOS04YWY0LWNmZDBkNTkxMThkMC1jcGI5dzkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzNzg1LzUzNzg1LTEtMjAyNi0wOS0wOFQxMzI0NDYtNzM3ejViLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Haisenpet",
+     "tagline": "Premium cat food",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4MDQ4LzU4MDQ4LVBob3RvLTUtaTVna3RlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3NTc3LzU3NTc3LVQtcjE0aHprLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81OC81ODA0Ny1IYWlzZW5wZXQtUHJlbWl1bS1DYXQtRm9vZC00NTBnbS00NTBnbS1qdm94LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": false,
+   "products": [
+    {
+     "id": "98959",
+     "name": "Dr. Petz Lyte Oral Electrolyte with Vitamins, Amino Acids, & Prebiotics for Dogs & Cats 15g",
+     "pack": "15g Sachet",
+     "price": 99,
+     "mrp": 113,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk1OVwvOTg5NTktUEhPVE8tMjAyNi0xMi0wM1QxMzI5MzEtM2Y5N3hiLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "DR. PETZ",
+     "rx": false
+    },
+    {
+     "id": "98559",
+     "name": "Prama Delicacy Magliro Fish Flavored Treats 50g",
+     "pack": "50g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1OVwvOTg1NTktQXJvZ2dhLVByb2R1Y3QtMS14Y3Bib2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98558",
+     "name": "Prama Delicacy Chicken Pate Exotic Flavored Treats 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1OFwvOTg1NTgtQXJvZ2dhLVByb2R1Y3QtOXhmY2FlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98557",
+     "name": "Prama Delicacy Hokkaido Milk 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1N1wvOTg1NTctSW1hZ2UtMjAyNi0xMS0yNFQxMDI4MzUtZHhxbm1wLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98556",
+     "name": "Prama Delicacy Buttery Pumpkin Dog Treat 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1NlwvOTg1NTYtMS0yMDI2LTExLTI0VDEwMjUzNC1iNGxxamMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98555",
+     "name": "Prama Delicacy Grilled Beef 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1NVwvOTg1NTUtSW1hZ2UtMjAyNi0xMS0yNFQxMDIyNDgtdDg1d2VyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98554",
+     "name": "Prama Delicacy Salami Exotic Flavored Treats 70g",
+     "pack": "70g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1NFwvOTg1NTQtVW50aXRsZWQtRGVzaWduLTIwMjYtMTEtMjRUMTAxNjM4LTRubTd4Zi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Prama",
+     "rx": false
+    },
+    {
+     "id": "98553",
+     "name": "Prama Delicacy Takoyaki Dog Treat 50g",
+     "pack": "50g",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODU1M1wvOTg1NTMtMS0yMDI2LTExLTI0VDEwMTQ0NS00a2VjbDkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Prama",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Best Under 499",
+   "tint": false,
+   "products": [
+    {
+     "id": "57573",
+     "name": "Smarty Cat Litter Box With Scoop All Colour",
+     "pack": "1's Pack",
+     "price": 350,
+     "mrp": 550,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU3M1wvNTc1NzMtU21hcnR5LUNhdC1MaXR0ZXItQm94LVdpdGgtU2Nvb3AtU2t5LUJsdWUtQmx1ZS1HcmVlbi1HcmV5LVBpbmstUmVkLTUwLTQyLTE1LWNtLVBpZWNlLTlsazRwNy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smarty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "62667",
+     "name": "Sunflower Shape Colorful Adjustable Collar for Pet",
+     "pack": "1's Pack",
+     "price": 183,
+     "mrp": 294.12,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjY2N1wvNjI2NjctVC1meG1idTMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "58519",
+     "name": "Pet Feeding Bowl With Stainless - Piece",
+     "pack": "1's Pack",
+     "price": 300,
+     "mrp": 352.92,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODUxOVwvNTg1MTktUGV0LUZlZWRpbmctQm93bC1XaXRoLVN0YWlubGVzcy1QaWVjZS0xNngyaXIud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false
+    },
+    {
+     "id": "54837",
+     "name": "Kat Club Cat Food Lamb Flavour - 1kg Pack",
+     "pack": "1kg Packet",
+     "price": 380,
+     "mrp": 490,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTRcLzU0ODM3LVdoYXRzQXBwLUltYWdlLTIwMjMtMTEtMjgtYXQtMTEtOHZwcGliLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kat Club",
+     "rx": false,
+     "rating": 4,
+     "reviews": 2
+    },
+    {
+     "id": "62654",
+     "name": "Grooming Brush Normal",
+     "pack": "1's Pack",
+     "price": 225,
+     "mrp": 470.59,
+     "disc": 52,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjY1NFwvNjI2NTQtMS0yMDI2LTA5LTEzVDE3MTcyNS1keTRub2oucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "58049",
+     "name": "Haisenpet Premium Cat Food Tuna, Salmon, Mackerel 450g",
+     "pack": "450gm Pack",
+     "price": 240,
+     "mrp": 300,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4MDQ5LUhhaXNlbnBldC1QcmVtaXVtLUNhdC1Gb29kLTQ1MGdtLTQ1MGdtLWd6cjMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Haisenpet",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "56749",
+     "name": "Pet Feeder Set (For Kittens & Puppies)",
+     "pack": "1's Pack",
+     "price": 180,
+     "mrp": 200,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTZcLzU2NzQ5LVBldC1GZWVkZXItU2V0LUZvci1LaXR0ZW5zLVB1cHBpZXMtb3ZvNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "68756",
+     "name": "LAMito Adult Cat Food Chicken and Fish Flavour 1kg",
+     "pack": "1's Pack",
+     "price": 460,
+     "mrp": 500,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODc1NlwvNjg3NTYtVW50aXRsZWQtZGVzaWduLTQtdjd1ZDdkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "LAMITO",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Specially for your pet",
+   "tint": false,
+   "products": [
+    {
+     "id": "81089",
+     "name": "Taipet Pouch For All Cats Chicken And Tuna In Jelly 70gm",
+     "pack": "1's Pack",
+     "price": 75,
+     "mrp": 85,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTA4OVwvODEwODktY2hja2VuLXR1bmFzLXQybjV6dS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Taipet",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "81104",
+     "name": "Taipet Creamy Treat Salmon Rpecipe (5x15g) 75gm",
+     "pack": "1's Pack",
+     "price": 140,
+     "mrp": 180,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEwNFwvODExMDQtc2FsbW9uLWlsejN6Ni5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Taipet",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "81103",
+     "name": "Taipet Creamy Treat Chicken Rpecipe (5x15g) 75gm",
+     "pack": "1's Pack",
+     "price": 140,
+     "mrp": 180,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEwM1wvODExMDMtY2hpY2tlbi1yb2ljZS01M2s0ZG0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Taipet",
+     "rx": false
+    },
+    {
+     "id": "81105",
+     "name": "Taipet Creamy Treat Chicken And Tuna Rpecipe (5x15g) 75gm",
+     "pack": "1's Pack",
+     "price": 150,
+     "mrp": 200,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEwNVwvODExMDUtY2F0LTNkYmNpcC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Taipet",
+     "rx": false
+    },
+    {
+     "id": "81087",
+     "name": "Taipet Pouch For All Cats Chicken 70gm",
+     "pack": "1's Pack",
+     "price": 65,
+     "mrp": 85,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTA4N1wvODEwODctY2hpY2tlbi1hbzN3eHouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Taipet",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "81102",
+     "name": "Taipet Creamy Treat Tuna Rpecipe (5x15g) 75gm",
+     "pack": "1's Pack",
+     "price": 140,
+     "mrp": 200,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEwMlwvODExMDItdHVuYS1yZWNpcGUteWI5dDFhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Taipet",
+     "rx": false
+    },
+    {
+     "id": "81128",
+     "name": "Taipet Can For All Cats From 2 Months Tuna And Salmon In Gravy 400gm",
+     "pack": "1's Pack",
+     "price": 160,
+     "mrp": 200,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEyOFwvODExMjgtdHVuYS1zYWxtb24tZnplNzQ0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Taipet",
+     "rx": false
+    },
+    {
+     "id": "81132",
+     "name": "Taipet Creamy Treats Chicken Recipe 25pcs Jar 375gm",
+     "pack": "1's Pack",
+     "price": 504,
+     "mrp": 750,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTEzMlwvODExMzItODExMzItcmVobHN0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Taipet",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Pet Accessories",
+   "tint": true,
+   "products": [
+    {
+     "id": "65508",
+     "name": "Simple Litter box Scoop",
+     "pack": "1's Pack",
+     "price": 61,
+     "mrp": 73.13,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTUwOFwvNjU1MDgtVW50aXRsZWQtZGVzaWduLTIwMjQtMDYtMDRUMTIyMTM1LXl1ZWpqeC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 13
+    },
+    {
+     "id": "58499",
+     "name": "Cat Feeding Plate Pink - Small Size Piece",
+     "pack": "1's Pack",
+     "price": 60,
+     "mrp": 130,
+     "disc": 54,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODQ5OVwvNTg0OTktNjI2NTAtNS1qazluYW8uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "56747",
+     "name": "Premium Pet Nail Cutter & Trimmer Set",
+     "pack": "1's Pack",
+     "price": 200,
+     "mrp": 250,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Njc0N1wvNTY3NDctQ2F0LUJlZC1TZXQtTGFyZ2UtU3F1YXJlLWlwcmlyMS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "57573",
+     "name": "Smarty Cat Litter Box With Scoop All Colour",
+     "pack": "1's Pack",
+     "price": 350,
+     "mrp": 550,
+     "disc": 36,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU3M1wvNTc1NzMtU21hcnR5LUNhdC1MaXR0ZXItQm94LVdpdGgtU2Nvb3AtU2t5LUJsdWUtQmx1ZS1HcmVlbi1HcmV5LVBpbmstUmVkLTUwLTQyLTE1LWNtLVBpZWNlLTlsazRwNy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smarty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "57365",
+     "name": "Cat & Dog Nylon I-Shape Chest Leash Traction Belt Pet Harness Straps (Pink)",
+     "pack": "1's pack",
+     "price": 95,
+     "mrp": 234,
+     "disc": 59,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3MzY1LVBldC1DYXQtRG9nLU55bG9uLUktU2hhcGUtQ2hlc3QtTGVhc2gtVHJhY3Rpb24tQmVsdC1QZXQtSGFybmVzcy1TdHJhcHMtUGluay1NZWRpdW0tOWd0cy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "57352",
+     "name": "E-Collar Elizabeth Collar For Dogs, Cats & Rabbits Surgery Recovery",
+     "pack": "1's pack",
+     "price": 184,
+     "mrp": 353,
+     "disc": 48,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3MzUyLUUtQ29sbGFyLUVsaXphYmV0aC1Db2xsYXItZm9yLURvZ3MtQ2F0cy1SYWJiaXRzLVBldHMtZS1jb2xsYXItU3VyZ2VyeS1SZWNvdmVyeS1Db2xsYXItTWVkaXVtLW1yc3kucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "57370",
+     "name": "Cat Body Belt Jacket (All Colour) - Medium Size",
+     "pack": "1's pack",
+     "price": 195.3,
+     "mrp": 447,
+     "disc": 56,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3MzcwLUNhdC1Cb2R5LWJlbHQtSmFja2V0LUJsdWUtTWVkaXVtLWV1Y3YuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "63391",
+     "name": "Pet Medicine Feeder",
+     "pack": "1's Pack",
+     "price": 97.65,
+     "mrp": 200,
+     "disc": 51,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MzM5MVwvNjMzOTEtNjI2NTAtNC1oODZzODkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "BANGZHIYOU",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Kitten Food",
+   "tint": true,
+   "products": [
+    {
+     "id": "58048",
+     "name": "Haisenpet Premium Kitten Food Chicken, Fish, Egg, Milk - 450g",
+     "pack": "450gm Pack",
+     "price": 260,
+     "mrp": 300,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODA0OFwvNTgwNDgtUGhvdG8tNS1pNWdrdGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Haisenpet",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 8
+    },
+    {
+     "id": "56959",
+     "name": "Jungle Adult Cat Food Chicken & Fish 500g",
+     "pack": "500gm's pack",
+     "price": 300,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Njk1OVwvNTY5NTktanVuZ2xlLWNoaWNrZW4tZmlzaC0xaXMwMmYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Jungle",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "69540",
+     "name": "Paw Paw Kitten Cat Food 400g Can Chicken",
+     "pack": "1's Pack",
+     "price": 170,
+     "mrp": 250,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTU0MFwvNjk1NDAtMi01MC02OHFvZW4ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Paw Paw",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "55246",
+     "name": "Whiskas Kitten Tuna in Jelly - 80g Pouch",
+     "pack": "80gm Pack",
+     "price": 90,
+     "mrp": 120,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NTI0NlwvNTUyNDYtV2hpc2thcy1LaXR0ZW4tVHVuYS1pbi1KZWxseS04MGctUG91Y2gtNHBjdm5wLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Whiskas",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "56957",
+     "name": "Jungle Kitten Cat Food Chicken - 500g",
+     "pack": "500gm's pack",
+     "price": 300,
+     "mrp": 450,
+     "disc": 33,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Njk1N1wvNTY5NTctSnVuZ2xlLUNoaWNrZW4tRmxhdm9yLUNhdC1Gb29kLWZvci1LaXR0ZW4tNTAwZ20tY29weS1yNnp1NXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Jungle",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "64740",
+     "name": "SmartHeart Kitten Cat Food Chicken, Fish, Egg & Milk 450g",
+     "pack": "450gm pack",
+     "price": 370,
+     "mrp": 406,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDc0MFwvNjQ3NDAtU21hcnRIZWFydC1DYXQtRm9vZC1LaXR0ZW4tQ2hpY2tlbi1GaXNoLUVnZy1NaWxrLXBtYWt0ay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SmartHeart",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "56202",
+     "name": "Smart Heart Kitten Food Chicken, Fish, Egg & Milk - 1.1kg",
+     "pack": "1.1Kg pack",
+     "price": 720,
+     "mrp": 850,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NjIwMlwvNTYyMDItVC1neHUwZ2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "SmartHeart",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "75079",
+     "name": "Paw Paw Kitten Can Fish 400gm",
+     "pack": "1's Pack",
+     "price": 200,
+     "mrp": 280,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTA3OVwvNzUwNzktUGF3cGF3LWJhbGlrbHktZmlzaC05cDJsMDguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Paw Paw",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Pet Grooming & Hygiene",
+   "tint": true,
+   "products": [
+    {
+     "id": "92064",
+     "name": "Spot On Flea Killer for Pet Cat and Dog 2.68 ml",
+     "pack": "2.5ml",
+     "price": 120,
+     "mrp": 150,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjA2NFwvOTIwNjQtMzMwTUwtMTgtemlpOTRrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "62618",
+     "name": "Bengal Flea & Tick Shampoo 250ml",
+     "pack": "250ml Bottle",
+     "price": 360,
+     "mrp": 400,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjYxOFwvNjI2MTgtNjI2MTgtY29weS00cjllMTYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Bengal",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "62653",
+     "name": "Nail Cutter Scissor",
+     "pack": "1's Pack",
+     "price": 141.05,
+     "mrp": 250,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjY1M1wvNjI2NTMtNTFtSkFCdkhPdEwtNzV2YmN5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Claw Clipper",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 4
+    },
+    {
+     "id": "60686",
+     "name": "Single Side Flea Comb For Cats & Dogs",
+     "pack": "1's Pack",
+     "price": 180,
+     "mrp": 180,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MDY4NlwvNjA2ODYtNjI2NTAtMi0xMXF0OHguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "58301",
+     "name": "Himalayan- Erina Ep Flea & Tick Control Shampoo For Dog & Cat - 200ml Bottle",
+     "pack": "200ml Bottle",
+     "price": 550,
+     "mrp": 700,
+     "disc": 21,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODMwMVwvNTgzMDEtMi1qYzU0NjYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "62632",
+     "name": "Bengal Antiseptic & Antifungal Medicated Shampoo 250ml",
+     "pack": "250ml Bottle",
+     "price": 460,
+     "mrp": 503.75,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjYzMlwvNjI2MzItMi1rZ3RpcTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Bengal",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "62961",
+     "name": "Silicone Massage Bath Brush",
+     "pack": "1's Pack",
+     "price": 220,
+     "mrp": 320,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Mjk2MVwvNjI5NjEtMy15YnJzcGgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "56751",
+     "name": "Long Short Cat Hair Brush Cat Claw Shape Dog Pet Wool Grooming Brush Massage Scratcher",
+     "pack": "Brush",
+     "price": 250,
+     "mrp": 353,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Njc1MVwvNTY3NTEtNTQ2NDAtMi1pZm1xbXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "95104",
+     "name": "Kaniva Cat Treats Creamy Chicken with Chicken Freeze Bits (15g X 50 Sachets)",
+     "pack": "15g X 50 Sachets",
+     "price": 475,
+     "mrp": 500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTA0Lzk1MTA0LTEtMjAyNi0wOC0xOFQxMjE1MTMtaXRmd2t5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95143",
+     "name": "Kaniva Cat Food Fit & Active Formula Chicken, Liver, Egg & Rice for All Ages 1.5kg",
+     "pack": "1.5kg",
+     "price": 475,
+     "mrp": 500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTQzLzk1MTQzLTUtMDhmcHhlLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "82232",
+     "name": "Cattie Paws Rich Tuna & Chicken in Jelly 70g",
+     "pack": "1's Pack",
+     "price": 75,
+     "mrp": 90,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMjMyLzgyMjMyLVRhaXNpci04MDA4MDBweC0waXEyOWsuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Cattie Paws",
+     "rx": false
+    },
+    {
+     "id": "94755",
+     "name": "Kitchen Flavour Special Care Dry Cat Food Hair & Skin Care for All Life Stage 1.5kg",
+     "pack": "1.5kg",
+     "price": 475,
+     "mrp": 500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0NzU1Lzk0NzU1LVBob3RvLTEteXltcjd3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kitchen Flavour",
+     "rx": false
+    },
+    {
+     "id": "94754",
+     "name": "Kitchen Flavour Special Care Dry Cat Food Digestive Care for All Life Stage 1.5kg",
+     "pack": "1.5kg",
+     "price": 475,
+     "mrp": 500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0NzU0Lzk0NzU0LVBob3RvLWxycjdyci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kitchen Flavour",
+     "rx": false
+    },
+    {
+     "id": "94757",
+     "name": "Kitchen Flavour Special Care Dry Cat Food Immunity Care for All Life Stage 1.5kg",
+     "pack": "1.5kg",
+     "price": 1200,
+     "mrp": 1400,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0NzU3Lzk0NzU3LVBob3RvLTItZ2NhbWF2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kitchen Flavour",
+     "rx": false
+    },
+    {
+     "id": "95139",
+     "name": "Kaniva Cat Food Growth & Balance Chicken, Egg & Rice 1.3kg",
+     "pack": "1.3kg",
+     "price": 926,
+     "mrp": 975,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTM5Lzk1MTM5LTItdTVzMzhmLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95129",
+     "name": "Kaniva Cat Food Chicken & Pumpkin Fusion Multi-Vitamins 1kg",
+     "pack": "1kg",
+     "price": 1185,
+     "mrp": 1250,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTI5Lzk1MTI5LVBob3RvLTMtNnh2MmhrLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95289",
+     "name": "Nature Bridge Classic Beauty Dry Cat Food for Kittens 1.5kg",
+     "pack": "1.5kg",
+     "price": 1450,
+     "mrp": 1450,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1Mjg5Lzk1Mjg5LVVudGl0bGVkLWRlc2lnbi1jNWNrNmkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nature Bridge",
+     "rx": false
+    },
+    {
+     "id": "95124",
+     "name": "Kaniva Lamb, Tuna & Rice Cat Food for All Ages 380g",
+     "pack": "380g",
+     "price": 285,
+     "mrp": 300,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTI0Lzk1MTI0LTEtMjAyNi0wOC0wM1QxMDM1NTAtYXV2b2Q3LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95137",
+     "name": "Kaniva Indoor Formula Cat Food Chicken, Salmon & Rice 8kg",
+     "pack": "8kg",
+     "price": 5130,
+     "mrp": 5400,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTM3Lzk1MTM3LTEtMjAyNi0wOC0wM1QxMTIyNTYtaHp6dGsxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95119",
+     "name": "Kaniva Grain Free Cat Food Indoor Formula 1.2kg",
+     "pack": "1.2kg",
+     "price": 1090,
+     "mrp": 1150,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTE5Lzk1MTE5LTItczQycWR6LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95106",
+     "name": "Kaniva Grain Free Cat Food Chicken & Tuna 1.3kg",
+     "pack": "1.3kg",
+     "price": 1090,
+     "mrp": 1150,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTA2Lzk1MTA2LVBob3RvLWlrY2Z0dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95105",
+     "name": "Kaniva Salmon, Tuna & Rice Cat Food for All Ages 1.4kg",
+     "pack": "1.4kg",
+     "price": 926,
+     "mrp": 975,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTA1Lzk1MTA1LTEtMjAyNi0wOC0xN1QxMjE2NTUtM3c1eXdhLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95109",
+     "name": "Kaniva Grain Free Cat Food Chicken & Tuna 8kg",
+     "pack": "8kg",
+     "price": 5415,
+     "mrp": 5700,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTA5Lzk1MTA5LVBob3RvLTEtemg5dDAxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95122",
+     "name": "Kaniva Grain Free Cat Food Indoor Formula 7kg",
+     "pack": "7kg",
+     "price": 5225,
+     "mrp": 5500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTIyLzk1MTIyLTItOGQ0bXZ6LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95110",
+     "name": "Kaniva Salmon, Tuna & Rice Cat Food for All Ages 9kg",
+     "pack": "9kg",
+     "price": 5367,
+     "mrp": 5650,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTEwLzk1MTEwLTMtcXRrMHMxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95125",
+     "name": "Kaniva Lamb, Tuna & Rice Cat Food for All Ages 1.4kg",
+     "pack": "1.4kg",
+     "price": 926,
+     "mrp": 975,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTI1Lzk1MTI1LTEtMjAyNi0wOC0wM1QxMDM1NTAtbnVheWNxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95133",
+     "name": "Kaniva Fusion Beauty Salmon and Sweet Potato 1kg",
+     "pack": "1kg",
+     "price": 1185,
+     "mrp": 1250,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTMzLzk1MTMzLVBob3RvLTUtaW55aWxjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "95116",
+     "name": "Kaniva Grain Free Cat Food Salmon & Tuna 7kg",
+     "pack": "7kg",
+     "price": 5225,
+     "mrp": 5500,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk1MTE2Lzk1MTE2LTEtMjAyNi0wOC0xOFQxNzU5NDgtYTlwdzc3LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kaniva",
+     "rx": false
+    },
+    {
+     "id": "88015",
+     "name": "CCS Chicken Flavor Pet Snacks & Cat Strips (Beef+Seaweed) 15g",
+     "pack": "15g",
+     "price": 35,
+     "mrp": 60,
+     "disc": 42,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg4MDE1Lzg4MDE1LUNDUy1DaGlja2VuLUZsYXZvci1QZXQtU25hY2tzLUNhdC1TdHJpcHMtQmVlZi1TZWF3ZWVkLTE1Zy11bDZqamwud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "C C S",
+     "rx": false
+    },
+    {
+     "id": "58495",
+     "name": "Cat Coller Light Reflectror (Multi Color)",
+     "pack": "1's Pack",
+     "price": 125,
+     "mrp": 200,
+     "disc": 38,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4NDk1LzU4NDk1LVVudGl0bGVkLWRlc2lnbi0xNS01ODVhNmkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "CoCo Kat",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 9
+    },
+    {
+     "id": "62676",
+     "name": "Rainbow Cat Teasing Toy",
+     "pack": "1's Pack",
+     "price": 120,
+     "mrp": 150,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYyNjc2LzYyNjc2LTYyOTgxLTMtZWJ5eTU3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4,
+     "reviews": 5
+    },
+    {
+     "id": "81134",
+     "name": "Taipet FURRY FEAST Chicken Flavor 15gm",
+     "pack": "1's Pack",
+     "price": 20,
+     "mrp": 40,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMTM0LzgxMTM0LWZ1cnJ5LW5mMmVzZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Taipet",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Pet Care",
+   "paragraphs": [
+    "Everything your pet needs in one place: dry and wet food, treats, litter, grooming products and accessories for cats, dogs and rabbits.",
+    "Choose food by your pet's age and size, and ask a vet before changing diets for kittens, puppies or pets with health problems."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Which food is right for my pet?",
+     "a": "Pick by species, age and size. Kitten and puppy formulas suit young pets; adult formulas suit grown pets."
+    },
+    {
+     "q": "Do you sell cat litter?",
+     "a": "Yes. Clumping and non-clumping litters are available in several pack sizes."
+    },
+    {
+     "q": "Can I return opened pet food?",
+     "a": "Opened food cannot be returned for hygiene reasons, but damaged or wrong items can be reported at delivery."
+    },
+    {
+     "q": "Do you have medicines for pets?",
+     "a": "Yes. Visit the Veterinary page for vaccines, supplements and other vet care products."
+    }
+   ]
+  }
+ ]
+}

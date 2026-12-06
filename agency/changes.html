@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live changes · Health Connect Design Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#14231B;min-height:100vh;background:#1d2a22}
+body::before{content:"";position:fixed;inset:0;background:url(img/room.jpg) center/cover;filter:blur(18px) brightness(.55) saturate(1.1);transform:scale(1.08);z-index:-1}
+a{color:inherit}
+.glass{background:rgba(255,253,248,.9);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.6);border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 28px;margin:16px 16px 0}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;color:#636F68;font-size:14px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#1F6B45;background:#E3F2E8;padding:6px 12px;border-radius:20px}
+.live i{width:8px;height:8px;border-radius:50%;background:#2E7D55;animation:p 1.6s infinite}@keyframes p{50%{opacity:.25}}
+.hr{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:12px;border:1px solid #DCE3DD;background:#fff;font:inherit;font-size:14px;font-weight:600;color:#14231B;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:#2E7D55}.btn.pri{background:#2E7D55;border-color:#2E7D55;color:#fff}
+select.btn{padding-right:8px}
+.wrap{display:grid;grid-template-columns:380px minmax(0,1fr);gap:16px;padding:16px;align-items:start}
+.list{padding:8px;max-height:calc(100vh - 130px);overflow:auto;position:sticky;top:16px}
+.list h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#636F68;margin:10px 10px 8px}
+.it{display:grid;grid-template-columns:44px minmax(0,1fr) 92px;gap:10px;align-items:center;width:100%;text-align:left;padding:10px;border:1px solid transparent;border-radius:14px;background:none;font:inherit;color:inherit;cursor:pointer}
+.it:hover{background:#F2F8F4}.it[aria-current="true"]{background:#EEF7F1;border-color:#2E7D55}
+.it.new{animation:flash 2.4s ease}@keyframes flash{0%{background:#FFF4D6}100%{background:transparent}}
+.av{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 25%;background:#DCE3DD}
+.av.none{display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;background:#9AA39D}
+.it b{display:block;font-size:14px}.it small{display:block;font-size:12px;color:#636F68;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.it img.th{width:92px;height:56px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid #E6E8E2;background:#fff}
+.empty{padding:24px;color:#636F68;font-size:14px;line-height:1.5}
+.det{padding:20px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.dh{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.dh h2{margin:0;font-size:22px}.dh .meta{color:#636F68;font-size:14px}
+.by{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;background:#F6F3EC}
+.by img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.by b{display:block}.by span{font-size:14px;color:#3F4D45}
+.cmp{position:relative;border-radius:16px;overflow:hidden;border:1px solid #E6E8E2;background:#fff;aspect-ratio:16/10;user-select:none}
+.cmp.mob{aspect-ratio:auto;max-width:420px;height:min(78vh,860px)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.cmp .aft{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:#2E7D55;transform:translateX(-1px)}
+.cmp .bar::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#2E7D55;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.cmp .lb{position:absolute;top:10px;padding:4px 10px;border-radius:8px;background:rgba(20,35,27,.75);color:#fff;font-size:12px;font-weight:700}
+.cmp .l1{left:10px}.cmp .l2{right:10px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.diff div{padding:12px 14px;border-radius:14px;background:#fff;border:1px solid #E6E8E2;font-size:14px}
+.diff h3{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.diff ul{margin:0;padding-left:18px;color:#3F4D45}.diff .add h3{color:#1F6B45}.diff .rem h3{color:#A33B3B}
+.frame{width:100%;height:80vh;border:1px solid #E6E8E2;border-radius:16px;background:#fff}
+.frame.mob{width:390px;max-width:100%}
+.tabs{display:flex;gap:8px}
+@media (max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}.list{position:static;max-height:420px}}
+@media (max-width:560px){header{margin:8px 8px 0;padding:14px}.wrap{padding:8px}.diff{grid-template-columns:1fr}.it{grid-template-columns:40px minmax(0,1fr)}.it img.th{display:none}}
+@media (prefers-reduced-motion:reduce){.live i,.it.new{animation:none}}
+:focus-visible{outline:3px solid #2E7D55;outline-offset:2px}
+</style></head><body>
+<header class="glass">
+  <div><h1>Live changes</h1><p>Every time a page's design changes, it shows up here with a before and after.</p></div>
+  <span class="live" aria-live="polite"><i></i><span id="cnt">Watching…</span></span>
+  <div class="hr">
+    <label class="sr" for="fb" style="position:absolute;left:-9999px">Filter by page</label>
+    <select id="fb" class="btn"><option value="">All pages</option></select>
+    <label for="fp" style="position:absolute;left:-9999px">Filter by person</label>
+    <select id="fp" class="btn"><option value="">Everyone</option></select>
+    <a class="btn" href="./">Back to the studio</a>
+  </div>
+</header>
+<div class="wrap">
+  <nav class="list glass" aria-label="Change timeline"><h2>Timeline (newest first)</h2><div id="list"></div></nav>
+  <main class="det glass" id="det" aria-live="polite"><div class="empty">The watcher took a "before" photo of every page. As soon as a team member changes a page, the change appears on the left. Pick one to compare before and after.</div></main>
+</div>
+<script>
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ago = t => { const s = Math.round((Date.now() - new Date(t)) / 1000); return s < 60 ? s + 's ago' : s < 3600 ? Math.round(s / 60) + ' min ago' : new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); };
+let data = [], team = {}, sel = null, seen = new Set(), view = 'cmp', firstLoad = true;
+async function load() {
+  try {
+    if (!Object.keys(team).length) { const t = await (await fetch('team.json', { cache: 'no-store' })).json(); t.members.forEach(m => team[m.id] = m); fill('fp', t.members.map(m => [m.id, m.name])); }
+    data = await (await fetch('changes.json', { cache: 'no-store' })).json();
+  } catch (e) { data = data || []; }
+  fill('fb', [...new Set(data.map(d => d.board))].sort().map(b => [b, b]));
+  render();
+}
+function fill(id, opts) { const s = document.getElementById(id), cur = s.value, have = new Set([...s.options].map(o => o.value)); opts.forEach(([v, l]) => { if (!have.has(v)) s.add(new Option(l, v)); }); s.value = cur; }
+function avatar(by, cls) { return by && team[by.id] ? `<img class="${cls || 'av'}" src="img/${esc(by.id)}.jpg" alt="${esc(team[by.id].name)}">` : `<span class="av none" aria-hidden="true">✎</span>`; }
+function render() {
+  const fb = document.getElementById('fb').value, fp = document.getElementById('fp').value;
+  const rows = data.filter(d => (!fb || d.board === fb) && (!fp || (d.by && d.by.id === fp)));
+  document.getElementById('cnt').textContent = data.length ? data.length + ' changes · last ' + ago(data[0].t) : 'Watching every page…';
+  document.getElementById('list').innerHTML = rows.length ? rows.map((d, i) => {
+    const key = d.board + d.t, isNew = !firstLoad && !seen.has(key); seen.add(key);
+    const what = d.added && d.added.length ? '+ ' + d.added.slice(0, 2).join(', ') : d.removed && d.removed.length ? '− ' + d.removed.slice(0, 2).join(', ') : (d.sizeDelta >= 0 ? 'Updated (+' : 'Updated (') + Math.round(d.sizeDelta / 1024 * 10) / 10 + ' KB)';
+    return `<button type="button" class="it${isNew ? ' new' : ''}" data-k="${esc(key)}" aria-current="${sel === key}">${avatar(d.by)}<span><b>${esc(d.board)}</b><small>${esc(d.by ? d.by.name : 'Studio')} · ${ago(d.t)}</small><small>${esc(what)}</small></span>${d.shot ? `<img class="th" src="${esc(d.shot)}" alt="" loading="lazy">` : ''}</button>`;
+  }).join('') : '<div class="empty">No changes yet. This list updates by itself.</div>';
+  firstLoad = false;
+  document.querySelectorAll('.it').forEach(b => b.onclick = () => { sel = b.dataset.k; view = 'cmp'; render(); detail(); });
+  if (!sel && rows[0]) { sel = rows[0].board + rows[0].t; detail(); }
+}
+function detail() {
+  const d = data.find(x => x.board + x.t === sel); if (!d) return;
+  const mob = /^M[A-Z]/.test(d.board), url = '../' + encodeURI(d.board) + '.dc.html';
+  const list = (arr) => arr && arr.length ? '<ul>' + arr.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<span style="color:#636F68">Nothing</span>';
+  document.getElementById('det').innerHTML = `
+  <div class="dh"><h2>${esc(d.board)}</h2><span class="meta">${new Date(d.t).toLocaleString()} · ${(d.sizeDelta >= 0 ? '+' : '') + Math.round(d.sizeDelta / 1024 * 10) / 10} KB</span>
+    <span class="tabs" style="margin-left:auto"><button type="button" class="btn${view === 'cmp' ? ' pri' : ''}" id="v1">Before / after</button><button type="button" class="btn${view === 'live' ? ' pri' : ''}" id="v2">Live page</button><a class="btn" href="${url}" target="_blank" rel="noopener">Open in new tab ↗</a></span></div>
+  ${d.by ? `<div class="by">${avatar(d.by, '')}<div><b>${esc(d.by.name)} · ${esc(team[d.by.id] ? team[d.by.id].role : '')}</b><span>${esc(d.by.note || '')}</span></div></div>` : ''}
+  ${view === 'cmp' ? (d.before && d.shot ? `<div class="cmp${mob ? ' mob' : ''}" style="--x:50%"><img src="${esc(d.before)}" alt="Before"><img class="aft" src="${esc(d.shot)}" alt="After"><span class="bar"></span><span class="lb l1">Before</span><span class="lb l2">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div>`
+      : d.shot ? `<div class="cmp${mob ? ' mob' : ''}"><img src="${esc(d.shot)}" alt="After"><span class="lb l2">After</span></div>` : '<div class="empty">Screenshot is being taken…</div>')
+    : `<iframe class="frame${mob ? ' mob' : ''}" src="${url}" title="${esc(d.board)} live"></iframe>`}
+  <div class="diff"><div class="add"><h3>Sections added</h3>${list(d.added)}</div><div class="rem"><h3>Sections removed</h3>${list(d.removed)}</div></div>`;
+  const r = document.querySelector('.cmp input'); if (r) r.oninput = () => r.parentElement.style.setProperty('--x', r.value + '%');
+  document.getElementById('v1').onclick = () => { view = 'cmp'; detail(); };
+  document.getElementById('v2').onclick = () => { view = 'live'; detail(); };
+}
+document.getElementById('fb').onchange = render; document.getElementById('fp').onchange = render;
+load(); setInterval(load, 3000);
+</script>
+</body></html>

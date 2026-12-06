@@ -1,0 +1,145 @@
+/* Health Connect design tokens · v2 calm palette · November 2026
+   Source of truth: StyleGuide.dc.html. Use only these values.
+
+   Breakpoints (CSS custom properties cannot be used in media queries, so they are listed here):
+     360px   smallest supported phone (layouts must not scroll sideways)
+     768px   tablet: category nav shows, hamburger hides, tables leave card mode
+     1024px  small desktop: multi-column layouts, sidebars beside content
+     1280px  content max width (--hc-container)
+   Mobile-first: @media (min-width: 768px) {…} / legacy boards use (max-width: 767px).
+*/
+
+:root {
+  /* ---------- Colour: text ---------- */
+  --hc-ink: #14231B;            /* headings, prices, dark buttons */
+  --hc-body: #3F4D45;           /* paragraphs, field labels */
+  --hc-muted: #636F68;          /* hints, generic names, MRP. Was #66726B; darkened one step (24 Nov 2026 audit) so muted text passes 4.5:1 on tint #EEF4EF and well #F0F1EC */
+
+  /* ---------- Colour: greens ---------- */
+  --hc-primary: #1E6B43;        /* every action, links, selected */
+  --hc-primary-hover: #17573A;  /* hover, pressed, stepper keys */
+  --hc-deep: #123A29;           /* top bar, dark bands */
+  --hc-brand: #37B34A;          /* logo ONLY, never text on white */
+  --hc-tint: #EEF4EF;           /* soft fills, selected cards, icon tiles */
+
+  /* ---------- Colour: brand red (from the logo) — cart and logo ONLY ---------- */
+  --hc-brand-red: #E3262B;      /* desktop cart button bg (white text 4.6:1), mobile cart count pill (white text) */
+  --hc-brand-red-ink: #C81E24;  /* count text on the white pill inside the red cart button (5.7:1); also cart button hover bg */
+  /* Never use red for anything else except the existing sale / error status colours. */
+
+  /* ---------- Colour: surfaces and lines ---------- */
+  --hc-page: #F7F7F4;           /* page canvas, inset areas, table header, row hover */
+  --hc-surface: #FFFFFF;        /* cards, header, inputs */
+  --hc-line: #E6E8E2;           /* card borders, dividers */
+  --hc-line-soft: #D6E2D8;      /* borders on tint, secondary buttons, disabled button fill */
+  --hc-well: #F0F1EC;           /* product photo well border, skeleton blocks */
+  --hc-scrim: rgba(20, 35, 27, 0.5); /* modal backdrop (ink at 50%) */
+
+  /* ---------- Colour: on deep band (#123A29 only) ---------- */
+  --hc-on-deep: #E6F2E8;        /* 11.0:1 on deep */
+  --hc-on-deep-muted: #CFE6D5;  /* 9.6:1 on deep */
+  --hc-accent-on-deep: #7FD38C; /* 7.0:1 on deep; outline buttons, icons, focus on deep (replaces #5FA874) */
+
+  /* ---------- Colour: status (background / text) ---------- */
+  --hc-sale-bg: #FBEEEA;     --hc-sale-fg: #A3341F;     /* discount badge, errors */
+  --hc-error: #A3341F;       --hc-error-border: #EFD3CC;
+  --hc-rx: #8E2A1E;          --hc-rx-border: #EFD3CC;   /* Rx badge text on white */
+  --hc-warning-bg: #FBF4E4;  --hc-warning-fg: #7A5300;  /* pending, low stock */
+  --hc-info-bg: #EEF2F7;     --hc-info-fg: #2E4A6B;     /* out for delivery, booked, notes */
+  --hc-neutral-bg: #F1F2EE;  --hc-neutral-fg: #4D5A52;  /* cancelled, out of stock, not available */
+  --hc-success-bg: #EEF4EF;  --hc-success-fg: #1E6B43;  /* confirmed, delivered, paid (= tint / primary) */
+
+  /* ---------- Typography ---------- */
+  --hc-font-sans: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+  --hc-font-bn: 'Hind Siliguri', 'Inter', system-ui, sans-serif;
+  --hc-font-mono: ui-monospace, Menlo, monospace;
+
+  --hc-text-h1: clamp(30px, 4.2vw, 46px);  /* 700, -0.02em, lh 1.12 */
+  --hc-text-h2: clamp(22px, 2.4vw, 28px);  /* 700, -0.02em */
+  --hc-text-h3: 18px;                      /* 700, -0.01em */
+  --hc-text-lead: 18px;                    /* hero paragraph, lh 1.55 */
+  --hc-text-body: 16px;                    /* 400, lh 1.55 (15px allowed in dense UI) */
+  --hc-text-ui: 15px;                      /* buttons, inputs, card titles */
+  --hc-text-sm-ui: 14px;                   /* compact buttons, nav, footer links */
+  --hc-text-small: 13px;                   /* meta, muted, bottom nav labels */
+  --hc-text-label: 12px;                   /* 700, 0.04em caps; badges, pills. MINIMUM size */
+  --hc-text-price: 18px;                   /* 800 */
+  --hc-text-bn-display: 28px;              /* Hind Siliguri 700 */
+
+  --hc-weight-regular: 400;
+  --hc-weight-semibold: 600;
+  --hc-weight-bold: 700;
+  --hc-weight-heavy: 800;
+  --hc-tracking-tight: -0.02em;
+  --hc-tracking-label: 0.04em;
+  --hc-text-min: 12px;                     /* never smaller; Bangla never below 13px */
+
+  /* ---------- Spacing ---------- */
+  --hc-space-1: 4px;   /* icon gap */
+  --hc-space-2: 8px;   /* chips, between touch targets */
+  --hc-space-3: 12px;  /* grid gap */
+  --hc-space-4: 16px;  /* card gap, mobile gutter */
+  --hc-space-5: 20px;  /* card padding */
+  --hc-space-6: 24px;  /* desktop gutter */
+  --hc-space-8: 32px;  /* block */
+  --hc-space-12: 48px; /* section */
+  --hc-gutter: clamp(16px, 3vw, 24px);
+  --hc-container: 1280px;
+
+  /* ---------- Radius ---------- */
+  --hc-radius-xs: 6px;    /* badges */
+  --hc-radius-sm: 12px;   /* buttons 44, inputs, icon tiles */
+  --hc-radius-md: 14px;   /* buttons 50/54, alerts, toasts, branch cards */
+  --hc-radius-lg: 18px;   /* product card */
+  --hc-radius-xl: 20px;   /* section cards, dialogs (boards also use 22 for style guide panels) */
+  --hc-radius-2xl: 24px;  /* hero, bands */
+  --hc-radius-pill: 999px;
+
+  /* ---------- Shadows (only these appear in the boards) ---------- */
+  --hc-shadow-card: 0 1px 2px rgba(20, 35, 27, 0.04);
+  --hc-shadow-popover: 0 12px 32px rgba(20, 35, 27, 0.08);   /* popover, sticky bar, dialog, toast, raised Upload Rx */
+  --hc-shadow-bottom-nav: 0 -8px 24px rgba(20, 35, 27, 0.06);
+  --hc-shadow-segment: 0 1px 2px rgba(20, 35, 27, 0.08);    /* selected segment in segmented controls (Mode, tabs) */
+  --hc-shadow-knob: 0 1px 2px rgba(20, 35, 27, 0.2);        /* switch knob */
+  --hc-shadow-input-focus: 0 0 0 4px rgba(30, 107, 67, 0.14);
+
+  /* ---------- Sizes ---------- */
+  --hc-touch-min: 44px;   /* every tappable thing on mobile */
+  --hc-btn-sm: 44px;      /* cards, rows */
+  --hc-btn-md: 50px;      /* forms, sections; also input height */
+  --hc-btn-lg: 54px;      /* hero, checkout */
+  --hc-header-mobile: 60px;
+  --hc-bottom-nav: 76px;
+
+  /* ---------- Focus ---------- */
+  --hc-focus-color: #1E6B43;
+  --hc-focus-color-on-deep: #7FD38C;
+  --hc-focus-width: 2px;
+  --hc-focus-offset: 2px;
+  --hc-field-focus-ring: 3px solid #D6E2D8;
+
+  /* ---------- Motion ---------- */
+  --hc-duration: 160ms;
+  --hc-ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ---------- Base rules ---------- */
+:focus-visible {
+  outline: var(--hc-focus-width) solid var(--hc-focus-color);
+  outline-offset: var(--hc-focus-offset);
+}
+.hc-on-deep :focus-visible { outline-color: var(--hc-focus-color-on-deep); }
+.hc-field:focus-visible {
+  border-color: var(--hc-primary);
+  outline: var(--hc-field-focus-ring);
+  outline-offset: 0;
+}
+
+@keyframes hc-pulse { 0%, 100% { opacity: 1 } 50% { opacity: .55 } }
+.hc-skel { background: var(--hc-well); animation: hc-pulse 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .hc-skel { animation: none; } }
+
+.hc-sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}

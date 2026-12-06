@@ -1,0 +1,1485 @@
+{
+ "key": "baby-mom-care",
+ "title": "Baby & Mom Care",
+ "banner": {
+  "headline": "Gentle care for baby and mom",
+  "sub": "Diapers, feeding, skincare and mother care essentials from brands parents trust.",
+  "tone": "peach"
+ },
+ "catTiles": [
+  {
+   "name": "Baby Personal Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNDQyOTAvNDQyOTAtYXZlZW5vLWJhYnktZGFpbHktY2FyZS1iYWJ5LW1vaXN0dXJpc2luZy1sb3Rpb24tMTUwbWwtNmY2d2owLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Diapering & Essentials",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NTExLzQ5NTExLWV5SmlkV05yWlhRaU9pSmhjbTluWjJFaUxDSnJaWGtpT2lKUWNtOWtkV04wTFhCZmFXMWhaMlZ6WEM4ME9UVXhNVnd2TkRrMU1URXRNVEJZVTFWRVEwc3RibmR5Y0d4NkxuZGxZbkFpTENKbFpHbDBjeUk2VzExOS1xM3M0dGcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Baby Feeding",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5NjExLzI5NjExLU5lc3RsLUNlcmVsYWMtV2hlYXQtVGhyZWUtRnJ1aXRzLUJhYnktRm9vZC1CSUItNi0yNC1Nb250aHMtU3RhZ2UtMS02aW92OHAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Kids Toys",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81NS81NTc1MC1DYWN0dXMtRGFuY2luZy1Ub3ktUmVjaGFyZ2VhYmxlLUJhdHRlcnktdGhnaC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Mother Care",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8yNy8yNzU5Ni1PdnVsYXRpb24tVGVzdC1LaXQtQnJhbmQtTm8tQnJhbmQtYzQxdi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Baby Safety",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzYwMDYvMzYwMDYtMS0yMDI2LTA3LTIxVDE3MjgzMS1kMXRuamQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Pacifiers & Accessories",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80OS80OTI3Ni1BcHBsZS1CZWFyLURyb3BwZXItRmVlZGluZy1EZXZpY2UtQmFieS1Nb2RlbC1BQi02MjgtYmgyaS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Baby Healthcare",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyNjc2LzMyNjc2LVdPT0RXQVJELVMtd283MGNpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "The Care Corner",
+   "tint": true,
+   "products": [
+    {
+     "id": "49511",
+     "name": "Sudocrem Antiseptic Healing Baby Diaper Rash Cream 125g",
+     "pack": "125gm Bottle",
+     "price": 690,
+     "mrp": 1000,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80OTUxMVwvNDk1MTEtZXlKaWRXTnJaWFFpT2lKaGNtOW5aMkVpTENKclpYa2lPaUpRY205a2RXTjBMWEJmYVcxaFoyVnpYQzgwT1RVeE1Wd3ZORGsxTVRFdE1UQllVMVZFUTBzdGJuZHljR3g2TG5kbFluQWlMQ0psWkdsMGN5STZXMTE5LXEzczR0Zy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sudocrem",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 34
+    },
+    {
+     "id": "87977",
+     "name": "Supermom Baby Pant Diaper Large (8-15) Kg Super Saver Pack 48pcs",
+     "pack": "48pcs",
+     "price": 960,
+     "mrp": 1200,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Nzk3N1wvODc5NzctRGlhcGVyLVBhbnRzLUwtU2l6ZS00OC1wY3Mtb3VkdDYyLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Toiletries Limited",
+     "rx": false
+    },
+    {
+     "id": "90650",
+     "name": "Fresh Happy Nappy Baby Wipes 20pcs",
+     "pack": "20pcs",
+     "price": 45,
+     "mrp": 50,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDY1MFwvOTA2NTAtVGFpc2lyLTgwMDgwMHB4LWFkNWNhdy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fresh (Happy Nappy)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "85511",
+     "name": "Baby Potty Ring Riduttore Soft Reducer (potty seat) – Random Color",
+     "pack": "1's Pack",
+     "price": 624,
+     "mrp": 780,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTUxMVwvODU1MTEtQmFieS1Qb3R0eS1SaW5nLVJpZHV0dG9yZS1Tb2Z0LVJlZHVjZXItMTgtTW9udGhzLVJhbmRvbS1Db2xvci1scmZtbWIud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "34275",
+     "name": "Ovulation Test Sweet Honey Strips",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 100,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDI3NVwvMzQyNzUtT3Z1bGF0aW9uLVRlc3QtU3dlZXQtSG9uZXktU3RyaXBzLTMzcWhjMC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "32676",
+     "name": "Woodward’s Gripe Water 130ml",
+     "pack": "130ml bot",
+     "price": 185,
+     "mrp": 280,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjY3NlwvMzI2NzYtV09PRFdBUkQtUy13bzcwY2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Woodwards",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 45
+    },
+    {
+     "id": "49448",
+     "name": "Bashundhara Diapant-Standard Series XL (12-17 kg) 32's Pack",
+     "pack": "32's Pack",
+     "price": 670,
+     "mrp": 890,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80OTQ0OFwvNDk0NDgtQmFzaHVuZGhhcmEtRGlhcGFudC1TdGFuZGFyZC1TZXJpZXMtWEwtMzItcy1QYWNrLWNvcHktNnJha3EwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bashundhara Diaper",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "64266",
+     "name": "Meril Baby Toothbrush (Violin)",
+     "pack": "1's Pack",
+     "price": 68,
+     "mrp": 70,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDI2NlwvNjQyNjYtbWVyaWwtYmFiYXktdG9vdGhicnVzaC1wYWNrLWM3bThhay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 8
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Baby's Personal Care",
+   "tint": true,
+   "products": [
+    {
+     "id": "52613",
+     "name": "Himalaya Baby Lotion with Almond Oil & Olive Oil 200ml",
+     "pack": "200ml Bottle",
+     "price": 315,
+     "mrp": 390,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MjYxM1wvNTI2MTMtQmFieS1Mb3Rpb24tMDEtMG1rZGd1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 50
+    },
+    {
+     "id": "30703",
+     "name": "Meril Baby Oil 100ml",
+     "pack": "100ml bot",
+     "price": 270,
+     "mrp": 280,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDcwM1wvMzA3MDMtMzA3MDMteHNlZ3UwLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 4.95,
+     "reviews": 22
+    },
+    {
+     "id": "69335",
+     "name": "Parachute Just for Baby - Baby Gel Toothpaste 45g (Orange)",
+     "pack": "45g Tube",
+     "price": 108,
+     "mrp": 110,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTMzNVwvNjkzMzUtUGFyYWNodXRlLUp1c3QtZm9yLUJhYnktQmFieS1HZWwtVG9vdGhwYXN0ZS00NWctT3JhbmdlLXpwNjllbi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 24
+    },
+    {
+     "id": "53381",
+     "name": "Jet Baby Liquid Detergent 1000ml",
+     "pack": "1000ml Bottle",
+     "price": 650,
+     "mrp": 700,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM4MVwvNTMzODEtYmFieS1pNmMxZGoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Jet",
+     "rx": false,
+     "rating": 5,
+     "reviews": 10
+    },
+    {
+     "id": "53374",
+     "name": "Fay Baby Cotton Buds 100 Pcs Zip Bag",
+     "pack": "100's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM3NFwvNTMzNzQtRmF5LUJhYnktQ290dG9uLUJ1ZHMtMTAwLVBjcy1jb3B5LXQ3ZzVxdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 59
+    },
+    {
+     "id": "44290",
+     "name": "Aveeno Baby Daily Care Moisturising Lotion for Sensitive Skin 150ml",
+     "pack": "150ml Tube",
+     "price": 1050,
+     "mrp": 1400,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzQ0MjkwXC80NDI5MC1hdmVlbm8tYmFieS1kYWlseS1jYXJlLWJhYnktbW9pc3R1cmlzaW5nLWxvdGlvbi0xNTBtbC02ZjZ3ajAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Aveeno",
+     "rx": false,
+     "rating": 4.97,
+     "reviews": 37
+    },
+    {
+     "id": "36171",
+     "name": "Johnson's 24 hours Moisture Soft Cream 200ml",
+     "pack": "200ml Jar",
+     "price": 630,
+     "mrp": 1100,
+     "disc": 43,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNjE3MVwvMzYxNzEtMzYxNzEtanYzZGt1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Johnson's",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 41
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Feeding Accessories",
+   "tint": true,
+   "products": [
+    {
+     "id": "53574",
+     "name": "Philips Avent Manual Breast Pump SCF430/01",
+     "pack": "1's Pack",
+     "price": 3450,
+     "mrp": 5750,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUzNTc0XC81MzU3NC13XzUwMF9fXzMyNTU5LWF2ZW50LW1hbnVhbC1icmVhc3QtcHVtcC1zY2Y0MzAwMS1odW5nYXJ5LTItZXhhaHliLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Philips Avent",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "44775",
+     "name": "Twinkle Baby Feeder 150ml",
+     "pack": "150ml bot",
+     "price": 120,
+     "mrp": 130,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDRcLzQ0Nzc1LVR3aW5rbGUtQmFieS1GZWVkZXItMTUwbWwtbzBtZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Twinkle",
+     "rx": false,
+     "rating": 5,
+     "reviews": 7
+    },
+    {
+     "id": "49273",
+     "name": "AppleBear Standard Caliber Glass Bottle (AB-125B)",
+     "pack": "60ml Bottle",
+     "price": 290,
+     "mrp": 300,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzQ5MjczXC80OTI3My1BcHBsZWJlYXJfQmFieV9GZWVkZXJfU3RhbmRhcmRfQ2FsaWJlcl9HLUFwcGxlYmVhci1mNDZmNy00NjEyNDctcGkwamM1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Apple Bear",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "90808",
+     "name": "Momeasy Breast Milk Storage Bag 200ml 25pcs",
+     "pack": "25pcs",
+     "price": 520,
+     "mrp": 790,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MDgwOFwvOTA4MDgtV2hhdHNBcHAtSW1hZ2UtMjAyNi0wMi0xOC1hdC02LW5kM3FzZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Momeasy",
+     "rx": false
+    },
+    {
+     "id": "93392",
+     "name": "Silicone Bati for Kids 3pcs Set (Bowl, Spoon and Fork)",
+     "pack": "3pcs",
+     "price": 590,
+     "mrp": 800,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MzM5MlwvOTMzOTItMS12amNxZHUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "54284",
+     "name": "Kodomo Cleanser for Baby Bottle & Accessories 750ml",
+     "pack": "750ml Bottle",
+     "price": 720,
+     "mrp": 800,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDI4NFwvNTQyODQtS29kb21vLUNsZWFuc2VyLWZvci1CYWJ5LUJvdHRsZS1BY2Nlc3Nvcmllcy03NTBtbC1jb3B5LXE3NDk1ei53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kodomo",
+     "rx": false
+    },
+    {
+     "id": "75064",
+     "name": "On-the-go USB Baby Bottle Warmer with Charger (Free Size) - Multicolor",
+     "pack": "1's Pack",
+     "price": 599,
+     "mrp": 950,
+     "disc": 37,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTA2NFwvNzUwNjQtNjE1RWl1Tko3WkwtY3hneHBmLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "92001",
+     "name": "Rikang Massages Manual Breast Pump RK-3600 180ml",
+     "pack": "1's Pack",
+     "price": 2250,
+     "mrp": 2503,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MjAwMVwvOTIwMDEtUmlrYW5nLU1hc3NhZ2VzLU1hbnVhbC1CcmVhc3QtUHVtcC1SSy0zNjAwLTE4MG1sLWNvcHktNjU3Z2RjLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rikang",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Baby Feeding",
+   "tint": true,
+   "products": [
+    {
+     "id": "58816",
+     "name": "Ausimex Baby Oats 500g",
+     "pack": "500gm Pack",
+     "price": 630,
+     "mrp": 645,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODgxNlwvNTg4MTYtQXJvZ2dhLUltYWdlLTEyLTgyZGF2dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Health Paradise",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "30257",
+     "name": "Nestlé Cerelac 5 Fruits & Multi Grain Baby Food BIB (18-36 Months) Stage-5",
+     "pack": "350gm Pack",
+     "price": 530,
+     "mrp": 530,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDI1N1wvMzAyNTctTmVzdGwtQ2VyZWxhYy01LUZydWl0cy1NdWx0aS1HcmFpbi1CYWJ5LUZvb2QtQklCLTE4LTM2LU1vbnRocy1TdGFnZS01LWJxczZkYi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 14
+    },
+    {
+     "id": "81856",
+     "name": "Eldobaby 1 Tin (0-6 Month) Baby Formula - 400gm",
+     "pack": "Tin",
+     "price": 840,
+     "mrp": 860,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTg1NlwvODE4NTYtQXJvZ2dhLUltYWdlLTI5LWg3ZGplNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Baby Nutrition",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "45113",
+     "name": "Standard Horlicks Health and Nutrition Drink Super Value Pack 400g",
+     "pack": "400gm Pouch",
+     "price": 343,
+     "mrp": 350,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTExM1wvNDUxMTMtMS1ua2lqam4ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Horlicks",
+     "rx": false,
+     "rating": 4.92,
+     "reviews": 25
+    },
+    {
+     "id": "29332",
+     "name": "Junior Horlicks Health and Nutrition Drink Container 500g Stage -1",
+     "pack": "500gm Jar",
+     "price": 500,
+     "mrp": 500,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTMzMlwvMjkzMzItMS03LTlzY3ByNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Horlicks",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 9
+    },
+    {
+     "id": "46045",
+     "name": "Nestlé Nan Optipro 2 Formula Milk Powder (6 M+) 350gm",
+     "pack": "350gm Pack",
+     "price": 970,
+     "mrp": 970,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDZcLzQ2MDQ1LU5lc3RsZS1OYW4tT3B0aXByby0yLUZvcm11bGEtTWlsay1Qb3dkZXItNi1NLTM1MGdtLWY3aTUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 9
+    },
+    {
+     "id": "30466",
+     "name": "Nestlé Lactogen 4 Infant Formula Milk Powder BIB (2-5 Years)",
+     "pack": "350gm Pack",
+     "price": 650,
+     "mrp": 650,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDQ2NlwvMzA0NjYtTmVzdGwtTGFjdG9nZW4tNC1JbmZhbnQtRm9ybXVsYS1NaWxrLVBvd2Rlci1CSUItMi01LVllYXJzLWNvcHktOWQ1azZtLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "67899",
+     "name": "Baby Feeding & Medicine Dropper (Tukka)",
+     "pack": "1's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Nzg5OVwvNjc4OTktVW50aXRsZWQtZGVzaWduLTY3LWR1eDRyeC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "YiWu XunYi Trading Company",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 8
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Highlighted Brands",
+   "brands": [
+    {
+     "name": "Nestlé",
+     "tagline": "Loved by parents",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80OC80ODk2OC1OZXN0bGUtTWFnZ2ktSGVhbHRoeS1Tb3VwLVRoYWktU2FjaGV0LTM1Z20tNzlkeS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80OC80ODk2Ny1OZXN0bGUtTWFnZ2ktSGVhbHRoeS1Tb3VwLUNvcm4tV2l0aC1DaGlja2VuLTI1Z20tcjJ2ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5NjExLzI5NjExLU5lc3RsLUNlcmVsYWMtV2hlYXQtVGhyZWUtRnJ1aXRzLUJhYnktRm9vZC1CSUItNi0yNC1Nb250aHMtU3RhZ2UtMS02aW92OHAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Kodomo",
+     "tagline": "Loved by parents",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5MDUxLzY5MDUxLWJhYnktY3JlYW0tMS03ZG5ua3QuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY5MDUzLzY5MDUzLVRhaXNpci04MDA4MDBweC1mMXZoeDUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0NjIzLzY0NjIzLWV5SmlkV05yWlhRaU9pSmhjbTluWjJFaUxDSnJaWGtpT2lKUWNtOWtkV04wVm1GeWFXRnVkQzF3ZGw5cGJXRm5aWE5jTHpVME1qa3lYQzgxTkRJNU1pMWxlVXBwWkZkT2NscFlVV2xQYVVwb1kyMDVibG95UldsTVEwcHlXbGhyYVU5cFNuUmFWMUp3V1RKc2RWcFdkM1pPVkZKalRIcFZNRTFxYTNsTVYwcG9XVzVyZEdKSE9UQmhWemwxVEZSSmRHRjZSalZOVnprMFRHNUNkVnA1U1hOSi00YWF6OHMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Fresh (Happy Nappy)",
+     "tagline": "Loved by parents",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwNjUwLzkwNjUwLVRhaXNpci04MDA4MDBweC1hZDVjYXcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwNjQ4LzkwNjQ4LUFyb2dnYS1JbWFnZS0xNC1iem5na2MuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwNjQ5LzkwNjQ5LUFyb2dnYS1JbWFnZS0xNS12eTVmaTguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Bashundhara Diaper",
+     "tagline": "Loved by parents",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NDU1LzQ5NDU1LUJlYXV0eS0xLWs2a2FucS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NDU0LzQ5NDU0LUJhc2h1bmRoYXJhLVdldC1XaXBlcy1Gb3ItQmFieS1zLUNhcmUtMTYwLXMtSmFyLWNvcHktcnVjYXA1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NDUyLzQ5NDUyLVQtdHc4czFyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Your Baby's Ultimate Comfort",
+   "tint": true,
+   "products": [
+    {
+     "id": "32365",
+     "name": "Neocare Baby Diaper New Born 20's Pack",
+     "pack": "20's Pack",
+     "price": 635,
+     "mrp": 640,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzMyMzY1XC8zMjM2NS1VbnRpdGxlZC1kZXNpZ24tMjAyNC0wNi0yNlQxNzEzMjctaGExMnRnLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Incepta Hygiene And Hospicare LTD",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 22
+    },
+    {
+     "id": "72624",
+     "name": "Huggies Wonder Pants Complete Comfort Bubble Bed L (9 -14 kg) 42pcs",
+     "pack": "42 Pcs",
+     "price": 1455,
+     "mrp": 1825,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjYyNFwvNzI2MjQtSHVnZ2llcy1Xb25kZXItUGFudHMtQnViYmxlLUJlZC1MLTQycy05LTE0LWtnLXk2OHNxNC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Huggies",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "91006",
+     "name": "Mumlove Ultra Thin Baby Belt Style Diaper New Born (5kg) 32pcs (Japan)",
+     "pack": "32pcs",
+     "price": 850,
+     "mrp": 1160,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTAwNlwvOTEwMDYtVGFpc2lyLTgwMDgwMHB4LWZ5emgzdS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Mumlove",
+     "rx": false
+    },
+    {
+     "id": "88115",
+     "name": "Mum Mum Baby Pant Diaper 32Pcs XL (12-17kg)",
+     "pack": "32Pcs",
+     "price": 680,
+     "mrp": 900,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODExNVwvODgxMTUtMS0yMDI1LTExLTMwVDEzNDE1Ni11NmZsaHEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Mum Mum",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "55057",
+     "name": "Avonee Pant Style Diaper L (9-14 kg) 34's Pack (Light & Dry)",
+     "pack": "34's Pack",
+     "price": 788,
+     "mrp": 890,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1MDU3LUF2b25lZS1QYW50LVN0eWxlLURpYXBlci0zNC1zLVBhY2stTC1TaXplLUwtc2liNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Avonee",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "50928",
+     "name": "Kidstar Baby Diaper S 5's Pack",
+     "pack": "5's Pack",
+     "price": 90,
+     "mrp": 120,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDkyOFwvNTA5MjgtS2lkc3Rhci1CYWJ5LURpYXBlci1TLTUtcy1QYWNrLTEtbHhxYzloLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kidstar",
+     "rx": false,
+     "rating": 4.56,
+     "reviews": 9
+    },
+    {
+     "id": "65253",
+     "name": "Smart Care Ultra Thin Baby Pant Diaper 54pcs",
+     "pack": "54's Pack",
+     "price": 2070,
+     "mrp": 2300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTI1M1wvNjUyNTMtTTU0LWNjbmlvby5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smart Care",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "74715",
+     "name": "Giggles Premium Jumbo Pack 7-18Kg Belt Style Maxi Diapers 54Pcs",
+     "pack": "54Pcs",
+     "price": 1980,
+     "mrp": 2250,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDcxNVwvNzQ3MTUtR2lnZ2xlcy1QcmVtaXVtLUp1bWJvLVBhY2stNy0xOEtnLUJlbHQtU3R5bGUtTWF4aS1EaWFwZXJzLTU0UGNzLXdpdGgtVGVldGhlci1GcmVlLThhcmN2bi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Giggles",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "For Every Mom",
+   "tint": true,
+   "products": [
+    {
+     "id": "27596",
+     "name": "Ovulation (LH) Test Strip",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 80,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMjdcLzI3NTk2LU92dWxhdGlvbi1UZXN0LUtpdC1CcmFuZC1Oby1CcmFuZC1jNDF2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 19
+    },
+    {
+     "id": "34275",
+     "name": "Ovulation Test Sweet Honey Strips",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 100,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDI3NVwvMzQyNzUtT3Z1bGF0aW9uLVRlc3QtU3dlZXQtSG9uZXktU3RyaXBzLTMzcWhjMC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "64031",
+     "name": "Bio-Oil Skincare Oil 125ml",
+     "pack": "125ml Bottle",
+     "price": 850,
+     "mrp": 1250,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDAzMVwvNjQwMzEtYmlvLW9pbC0yLXNrYm45ZC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Bio-Oil",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 17
+    },
+    {
+     "id": "29334",
+     "name": "Mother's PLUS Horlicks Health and Nutrition Drink BIB 350g",
+     "pack": "350g Packet",
+     "price": 608,
+     "mrp": 620,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTMzNFwvMjkzMzQtMS1tZWE5M2EucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Horlicks",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 17
+    },
+    {
+     "id": "31409",
+     "name": "Bio-Oil Skincare Oil 60ml",
+     "pack": "60ml bot",
+     "price": 530,
+     "mrp": 770,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMTQwOVwvMzE0MDktYmlvLW9pbDItamR4Z2N4LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bio-Oil",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "51501",
+     "name": "Palmer’s Stretch Marks Massage Cream 125g",
+     "pack": "125g Tube",
+     "price": 1050,
+     "mrp": 1300,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzUxNTAxXC81MTUwMS1VbnRpdGxlZC1kZXNpZ24tOS12eXEzYXAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Palmer's",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 6
+    },
+    {
+     "id": "50395",
+     "name": "Mederma Advance Plus Scar Gel 20gm",
+     "pack": "20gm tube",
+     "price": 1679.13,
+     "mrp": 1750,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDM5NVwvNTAzOTUtbWVkZXJtYS1BZHZhbmNlLVBsdXMtMjBnLWNvcHktbWpkYjA5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Mundipharma (BD)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "41690",
+     "name": "Vitabiotics Wellman Conception 30 Tablets",
+     "pack": "Box",
+     "price": 2150.7,
+     "mrp": 2389.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTY5MFwvNDE2OTAtUGhvdG8taGF1a2F6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vitabiotics",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Baby's Grooming Kit",
+   "tint": true,
+   "products": [
+    {
+     "id": "53374",
+     "name": "Fay Baby Cotton Buds 100 Pcs Zip Bag",
+     "pack": "100's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM3NFwvNTMzNzQtRmF5LUJhYnktQ290dG9uLUJ1ZHMtMTAwLVBjcy1jb3B5LXQ3ZzVxdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 59
+    },
+    {
+     "id": "56210",
+     "name": "Parachute Just for Baby - Baby Gift Box 450ml",
+     "pack": "450ml Box",
+     "price": 600,
+     "mrp": 750,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NjIxMFwvNTYyMTAtUGFyYWNodXRlLUp1c3QtZm9yLUJhYnktQmFieS1HaWZ0LUJveC00NTBtbC1Qb3dkZXItT2lsLUxvdGlvbi1XYXNoLUZhY2UtQ3JlYW0tbGVwZ2d5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Marico Bangladesh",
+     "rx": false,
+     "rating": 4.92,
+     "reviews": 25
+    },
+    {
+     "id": "34688",
+     "name": "LED Light Ear Cleaner Flashlight Earpick",
+     "pack": "1s Pack",
+     "price": 79,
+     "mrp": 200,
+     "disc": 61,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzM0Njg4XC8zNDY4OC0xLTIwMjYtMDctMjFUMTcyNTAyLWs5ZHBoZy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "37528",
+     "name": "Find Back Baby Nail Trimmer",
+     "pack": "1's Pack",
+     "price": 590,
+     "mrp": 1100,
+     "disc": 46,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNzUyOFwvMzc1MjgtVW50aXRsZWQtMTAwMC14LTEwMDAtcHgtMTAwMC14LTEwMDAtcHgtMjAyNS0wMy0wOFQxNTMyMzMtbWo3MWplLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Find Back",
+     "rx": false
+    },
+    {
+     "id": "75060",
+     "name": "Baby Care Kit 0m+ (BPA free) (MULTI COLOR) 10pcs Set",
+     "pack": "1's Pack",
+     "price": 445,
+     "mrp": 650,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTA2MFwvNzUwNjAtMDJjMjc1MDY0OTdlZjY2OTA4YzhlODhjZmM3YTk5MDUtZzNuMmg3LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "75054",
+     "name": "Applebear Baby Care Kit 5pcs set (AB-6038)",
+     "pack": "1's Pack",
+     "price": 290,
+     "mrp": 420,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTA1NFwvNzUwNTQtVC1tamRrajUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Apple Bear",
+     "rx": false
+    },
+    {
+     "id": "41399",
+     "name": "Baby Health Care Kit Newborn Kid Care Baby Kit Grooming Set Thermometer Clipper Scissor Brush for Newborns Baby",
+     "pack": "1's Box",
+     "price": 633,
+     "mrp": 850,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDFcLzQxMzk5LUJhYnktSGVhbHRoLUNhcmUtS2l0LU5ld2Jvcm4tS2lkLUNhcmUtQmFieS1LaXQtR3Jvb21pbmctU2V0LVRoZXJtb21ldGVyLUNsaXBwZXItU2Npc3Nvci1CcnVzaC1mb3ItTmV3Ym9ybnMtQmFieS0xMC1zLUl0ZW0tdmh2Yy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "73897",
+     "name": "Farlin Dr. J Plastic Steam Cotton Buds 190 Swab (BCB-006)",
+     "pack": "190pcs",
+     "price": 319,
+     "mrp": 400,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83Mzg5N1wvNzM4OTctRkFSTElOLURPQ1RPUi1KLTRmd2dmbi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Farlin",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": true,
+   "products": [
+    {
+     "id": "98942",
+     "name": "Boots Lollipop Chewy Gummy 3-IN-1 Shower Gel, Bubble Bath & Shampoo 500ml",
+     "pack": "500ml",
+     "price": 1500,
+     "mrp": 2050,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODk0MlwvOTg5NDItSW1hZ2UtMjAyNi0xMi0wM1QxMjM3NDMtZDQ1Zmh1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Boots",
+     "rx": false
+    },
+    {
+     "id": "98875",
+     "name": "Kidlon Baby Soap Original 70g",
+     "pack": "70g",
+     "price": 199,
+     "mrp": 210,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODg3NVwvOTg4NzUtQXJvZ2dhLVByb2R1Y3QtNC1ubDI4cmguanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kidlon",
+     "rx": false
+    },
+    {
+     "id": "98870",
+     "name": "Kidlon Baby Lotion Extra Mild 180ml",
+     "pack": "180ml",
+     "price": 840,
+     "mrp": 840,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODg3MFwvOTg4NzAtOTg4NzAtOTR2d2toLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kidlon",
+     "rx": false
+    },
+    {
+     "id": "98869",
+     "name": "kidlon baby Bottle & Accessories Cleanser 450ml",
+     "pack": "450ml",
+     "price": 415,
+     "mrp": 415,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODg2OVwvOTg4NjktMS0yMDI2LTEyLTAyVDEzNDkwNS1heGx2eXUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kidlon",
+     "rx": false
+    },
+    {
+     "id": "98868",
+     "name": "Kidlon Baby Liquid Detergent with Organic Avocado Oil for Newborns 450ml",
+     "pack": "450ml",
+     "price": 460,
+     "mrp": 460,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODg2OFwvOTg4NjgtMS0yMDI2LTEyLTAyVDEyNTcwNi1weGoydDMucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kidlon",
+     "rx": false
+    },
+    {
+     "id": "98866",
+     "name": "Thai Belt System Baby Diapers NB (0-4kg) 5 pcs",
+     "pack": "5pcs",
+     "price": 115,
+     "mrp": 115,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODg2NlwvOTg4NjYtOTg4NjYtNW41YzF2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Thai",
+     "rx": false
+    },
+    {
+     "id": "98760",
+     "name": "Beauty Glow Wellness Pink Lady Anti-Stretch Mark Cream with Ginkgo Extract 80g",
+     "pack": "80g",
+     "price": 650,
+     "mrp": 1250,
+     "disc": 48,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODc2MFwvOTg3NjAtMS0yMDI2LTExLTI5VDE1NTA0Ny1zYm5hdGIucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Beauty Glow Wellness",
+     "rx": false
+    },
+    {
+     "id": "98636",
+     "name": "KORMESIC Baby Sunscreen SPF 50+ UVA/UVB Protection for Face & Body – 40g",
+     "pack": "40g",
+     "price": 630,
+     "mrp": 700,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODYzNlwvOTg2MzYtOTg2MzYtdjJ0Zmo1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kormesic",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "It's playtime!",
+   "tint": true,
+   "products": [
+    {
+     "id": "55750",
+     "name": "Cactus Dancing Toy",
+     "pack": "1's Pack",
+     "price": 495,
+     "mrp": 550,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1NzUwLUNhY3R1cy1EYW5jaW5nLVRveS1SZWNoYXJnZWFibGUtQmF0dGVyeS10aGdoLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.63,
+     "reviews": 8
+    },
+    {
+     "id": "89646",
+     "name": "Meril Baby Gift Pack - 5 in 1 (Assorted Color) - 1 pcs",
+     "pack": "1's Pack",
+     "price": 625,
+     "mrp": 700,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTY0NlwvODk2NDYtTWVyaWwtQmFieS1HaWZ0LVBhY2stRnJvbnQtU2lkZS1JbWFnZS1Cb3RoLTJpZDAwaC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Toiletries Limited",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "69052",
+     "name": "Kidlon New Born (0m+) 13pcs Gift Set",
+     "pack": "1 Set Pack",
+     "price": 720,
+     "mrp": 867,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTA1MlwvNjkwNTIta2lkbG9uLTEtNXozbW42LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Kidlon",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "69632",
+     "name": "Buy 1 Gerber Washcloths 8 Pack Set & Get Kids Shampoo Cap (3+ Months) Free",
+     "pack": "1 Set Pack",
+     "price": 315,
+     "mrp": 350,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTYzMlwvNjk2MzItY29tYm8tcGFjay0xLWdzZHA3Yi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Gerber",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "91041",
+     "name": "Click & Catch Twin Ball Launcher Set – 4 Balls Pop & Catch Fun for Indoor & Outdoor Play",
+     "pack": "1's Pack",
+     "price": 140,
+     "mrp": 180,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85MTA0MVwvOTEwNDEtQ2xpY2stQ2F0Y2gtVHdpbi1CYWxsLUxhdW5jaGVyLVNldC00LUJhbGxzLVBvcC1DYXRjaC1GdW4tZm9yLUluZG9vci1PdXRkb29yLVBsYXktd3pyYnEyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "55742",
+     "name": "Induction Aircraft With Sensor Rechargeable Helicopter for Kids-Multicolour",
+     "pack": "1's Pack",
+     "price": 315,
+     "mrp": 350,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTVcLzU1NzQyLUluZHVjdGlvbi1BaXJjcmFmdC1XaXRoLVNlbnNvci1yZWNoYXJnZWFibGUtSGVsaWNvcHRlci1mb3ItS2lkcy1NdWx0aWNvbG91ci1nbHRwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "88129",
+     "name": "Kodomo Baby 8pcs Gift Set (Official)",
+     "pack": "1 Set",
+     "price": 2650,
+     "mrp": 3120,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84ODEyOVwvODgxMjktTWFsaWhhLTE4LTFvOGNlZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kodomo",
+     "rx": false
+    },
+    {
+     "id": "60834",
+     "name": "Kodomo Gift Set ( Baby powder + Head to Toe Wash + Lotion Powder + Baby Fabric Wash + Liquid Cleanser) (Official)",
+     "pack": "5pc Set Pack",
+     "price": 1770,
+     "mrp": 2000,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwODM0LWtvZG9tby1hbGwtMi1vb2N1ZnQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Kodomo",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Top Trending Products",
+   "tint": true,
+   "products": [
+    {
+     "id": "44290",
+     "name": "Aveeno Baby Daily Care Moisturising Lotion for Sensitive Skin 150ml",
+     "pack": "150ml Tube",
+     "price": 1050,
+     "mrp": 1400,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXNcLzQ0MjkwXC80NDI5MC1hdmVlbm8tYmFieS1kYWlseS1jYXJlLWJhYnktbW9pc3R1cmlzaW5nLWxvdGlvbi0xNTBtbC02ZjZ3ajAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Aveeno",
+     "rx": false,
+     "rating": 4.97,
+     "reviews": 37
+    },
+    {
+     "id": "53374",
+     "name": "Fay Baby Cotton Buds 100 Pcs Zip Bag",
+     "pack": "100's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM3NFwvNTMzNzQtRmF5LUJhYnktQ290dG9uLUJ1ZHMtMTAwLVBjcy1jb3B5LXQ3ZzVxdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 59
+    },
+    {
+     "id": "27596",
+     "name": "Ovulation (LH) Test Strip",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 80,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMjdcLzI3NTk2LU92dWxhdGlvbi1UZXN0LUtpdC1CcmFuZC1Oby1CcmFuZC1jNDF2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 19
+    },
+    {
+     "id": "32676",
+     "name": "Woodward’s Gripe Water 130ml",
+     "pack": "130ml bot",
+     "price": 185,
+     "mrp": 280,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMjY3NlwvMzI2NzYtV09PRFdBUkQtUy13bzcwY2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Woodwards",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 45
+    },
+    {
+     "id": "49511",
+     "name": "Sudocrem Antiseptic Healing Baby Diaper Rash Cream 125g",
+     "pack": "125gm Bottle",
+     "price": 690,
+     "mrp": 1000,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80OTUxMVwvNDk1MTEtZXlKaWRXTnJaWFFpT2lKaGNtOW5aMkVpTENKclpYa2lPaUpRY205a2RXTjBMWEJmYVcxaFoyVnpYQzgwT1RVeE1Wd3ZORGsxTVRFdE1UQllVMVZFUTBzdGJuZHljR3g2TG5kbFluQWlMQ0psWkdsMGN5STZXMTE5LXEzczR0Zy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sudocrem",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 34
+    },
+    {
+     "id": "52613",
+     "name": "Himalaya Baby Lotion with Almond Oil & Olive Oil 200ml",
+     "pack": "200ml Bottle",
+     "price": 315,
+     "mrp": 390,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MjYxM1wvNTI2MTMtQmFieS1Mb3Rpb24tMDEtMG1rZGd1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 50
+    },
+    {
+     "id": "73156",
+     "name": "Mum Mum Baby Pant Diaper 40Pcs M (7-12Kg)",
+     "pack": "40Pcs",
+     "price": 670,
+     "mrp": 900,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzE1NlwvNzMxNTYtTXVtLU11bS1CYWJ5LVBhbnQtRGlhcGVyX00tNy0xMi00MHBjc18yLXo1ZmJneC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Mum Mum",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 80
+    },
+    {
+     "id": "40050",
+     "name": "Neocare Wet Wipes 10's Pack",
+     "pack": "10's Pack",
+     "price": 34,
+     "mrp": 40,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDA1MFwvNDAwNTAtTmV1Y2FyZS1XZXQtV2lwZXMtMTBwY2UtY29weS1yZGcyNXAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Incepta Hygiene And Hospicare LTD",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 33
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "44290",
+     "name": "Aveeno Baby Daily Care Moisturising Lotion for Sensitive Skin 150ml",
+     "pack": "150ml Tube",
+     "price": 1050,
+     "mrp": 1400,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvNDQyOTAvNDQyOTAtYXZlZW5vLWJhYnktZGFpbHktY2FyZS1iYWJ5LW1vaXN0dXJpc2luZy1sb3Rpb24tMTUwbWwtNmY2d2owLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Aveeno",
+     "rx": false,
+     "rating": 4.97,
+     "reviews": 37
+    },
+    {
+     "id": "53374",
+     "name": "Fay Baby Cotton Buds 100 Pcs Zip Bag",
+     "pack": "100's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMzc0LzUzMzc0LUZheS1CYWJ5LUNvdHRvbi1CdWRzLTEwMC1QY3MtY29weS10N2c1cXQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Fay",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 59
+    },
+    {
+     "id": "52613",
+     "name": "Himalaya Baby Lotion with Almond Oil & Olive Oil 200ml",
+     "pack": "200ml Bottle",
+     "price": 315,
+     "mrp": 390,
+     "disc": 19,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUyNjEzLzUyNjEzLUJhYnktTG90aW9uLTAxLTBta2RndS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 50
+    },
+    {
+     "id": "35093",
+     "name": "Himalaya Extra Soft & Gentle Baby Cream with Olive Oil & Country Mallow 100ml",
+     "pack": "100ml tube",
+     "price": 149,
+     "mrp": 275,
+     "disc": 46,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MDkzLzM1MDkzLTM1MDkzLW9raHppeC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya Bangladesh",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 57
+    },
+    {
+     "id": "49511",
+     "name": "Sudocrem Antiseptic Healing Baby Diaper Rash Cream 125g",
+     "pack": "125gm Bottle",
+     "price": 690,
+     "mrp": 1000,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ5NTExLzQ5NTExLWV5SmlkV05yWlhRaU9pSmhjbTluWjJFaUxDSnJaWGtpT2lKUWNtOWtkV04wTFhCZmFXMWhaMlZ6WEM4ME9UVXhNVnd2TkRrMU1URXRNVEJZVTFWRVEwc3RibmR5Y0d4NkxuZGxZbkFpTENKbFpHbDBjeUk2VzExOS1xM3M0dGcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Sudocrem",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 34
+    },
+    {
+     "id": "73156",
+     "name": "Mum Mum Baby Pant Diaper 40Pcs M (7-12Kg)",
+     "pack": "40Pcs",
+     "price": 670,
+     "mrp": 900,
+     "disc": 26,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzczMTU2LzczMTU2LU11bS1NdW0tQmFieS1QYW50LURpYXBlcl9NLTctMTItNDBwY3NfMi16NWZiZ3gucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Mum Mum",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 80
+    },
+    {
+     "id": "40050",
+     "name": "Neocare Wet Wipes 10's Pack",
+     "pack": "10's Pack",
+     "price": 34,
+     "mrp": 40,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQwMDUwLzQwMDUwLU5ldWNhcmUtV2V0LVdpcGVzLTEwcGNlLWNvcHktcmRnMjVwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Incepta Hygiene And Hospicare LTD",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 33
+    },
+    {
+     "id": "32365",
+     "name": "Neocare Baby Diaper New Born 20's Pack",
+     "pack": "20's Pack",
+     "price": 635,
+     "mrp": 640,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzIzNjUvMzIzNjUtVW50aXRsZWQtZGVzaWduLTIwMjQtMDYtMjZUMTcxMzI3LWhhMTJ0Zy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Incepta Hygiene And Hospicare LTD",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 22
+    },
+    {
+     "id": "29611",
+     "name": "Nestlé Cerelac Wheat & Three Fruits Baby Food BIB (6+24 Months) Stage-1 350g",
+     "pack": "350g Pack",
+     "price": 440,
+     "mrp": 441,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5NjExLzI5NjExLU5lc3RsLUNlcmVsYWMtV2hlYXQtVGhyZWUtRnJ1aXRzLUJhYnktRm9vZC1CSUItNi0yNC1Nb250aHMtU3RhZ2UtMS02aW92OHAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 4.96,
+     "reviews": 24
+    },
+    {
+     "id": "45113",
+     "name": "Standard Horlicks Health and Nutrition Drink Super Value Pack 400g",
+     "pack": "400gm Pouch",
+     "price": 343,
+     "mrp": 350,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ1MTEzLzQ1MTEzLTEtbmtpampuLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Horlicks",
+     "rx": false,
+     "rating": 4.92,
+     "reviews": 25
+    },
+    {
+     "id": "33512",
+     "name": "Nestlé Nido 1+ Milk Powder 1-3 years 350g",
+     "pack": "350g",
+     "price": 530,
+     "mrp": 530,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMzNTEyLzMzNTEyLU5lc3RsLU5pZG8tMS1NaWxrLVBvd2Rlci0xLTMteWVhcnMtMzUwZy1jb3B5LWNtaHFsaS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nestlé Bangladesh",
+     "rx": false,
+     "rating": 4.45,
+     "reviews": 74
+    },
+    {
+     "id": "67899",
+     "name": "Baby Feeding & Medicine Dropper (Tukka)",
+     "pack": "1's Pack",
+     "price": 55,
+     "mrp": 60,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3ODk5LzY3ODk5LVVudGl0bGVkLWRlc2lnbi02Ny1kdXg0cngucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "YiWu XunYi Trading Company",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 8
+    },
+    {
+     "id": "27596",
+     "name": "Ovulation (LH) Test Strip",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 80,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS8yNy8yNzU5Ni1PdnVsYXRpb24tVGVzdC1LaXQtQnJhbmQtTm8tQnJhbmQtYzQxdi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 19
+    },
+    {
+     "id": "34275",
+     "name": "Ovulation Test Sweet Honey Strips",
+     "pack": "1's Pack",
+     "price": 70,
+     "mrp": 100,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM0Mjc1LzM0Mjc1LU92dWxhdGlvbi1UZXN0LVN3ZWV0LUhvbmV5LVN0cmlwcy0zM3FoYzAud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 12
+    },
+    {
+     "id": "64031",
+     "name": "Bio-Oil Skincare Oil 125ml",
+     "pack": "125ml Bottle",
+     "price": 850,
+     "mrp": 1250,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0MDMxLzY0MDMxLWJpby1vaWwtMi1za2JuOWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Bio-Oil",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 17
+    },
+    {
+     "id": "29334",
+     "name": "Mother's PLUS Horlicks Health and Nutrition Drink BIB 350g",
+     "pack": "350g Packet",
+     "price": 608,
+     "mrp": 620,
+     "disc": 2,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI5MzM0LzI5MzM0LTEtbWVhOTNhLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Horlicks",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 17
+    },
+    {
+     "id": "32676",
+     "name": "Woodward’s Gripe Water 130ml",
+     "pack": "130ml bot",
+     "price": 185,
+     "mrp": 280,
+     "disc": 34,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzMyNjc2LzMyNjc2LVdPT0RXQVJELVMtd283MGNpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Woodwards",
+     "rx": false,
+     "rating": 4.98,
+     "reviews": 45
+    },
+    {
+     "id": "34639",
+     "name": "Vicks Soothing Vapour Baby Rub 25ml",
+     "pack": "25ml jar",
+     "price": 308,
+     "mrp": 350,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM0NjM5LzM0NjM5LTMtMXlpOWZ1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vicks",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 18
+    },
+    {
+     "id": "81204",
+     "name": "Kids DK Drops with Vitamin D3+Vitamin K2(Mk-7)15ml",
+     "pack": "1's Pack",
+     "price": 332.5,
+     "mrp": 350,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMjA0LzgxMjA0LWtpZHMtZGstMTVtbC01OTBkOWIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kids DK",
+     "rx": false,
+     "rating": 4.83,
+     "reviews": 6
+    },
+    {
+     "id": "41167",
+     "name": "Nursing Nose Suction Device Nasal Cleaner And Baby Aspirator",
+     "pack": "1's Pack",
+     "price": 170,
+     "mrp": 299,
+     "disc": 43,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQxMTY3LzQxMTY3LU51cnNpbmctU3VjdGlvbi1Ob3NlLVN1Y3Rpb24tRGV2aWNlLU5hc2FsLVN1Y3Rpb24tQ2xlYW5lci1BbmQtQmFieS1Bc3BpcmF0b3ItZ3NrMmVrLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 10
+    },
+    {
+     "id": "36006",
+     "name": "Baby Head Protection Cap Helmet",
+     "pack": "1's Pack",
+     "price": 363,
+     "mrp": 400,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0VmFyaWFudC1wdl9pbWFnZXMvMzYwMDYvMzYwMDYtMS0yMDI2LTA3LTIxVDE3MjgzMS1kMXRuamQucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "49276",
+     "name": "AppleBear Dropper Feeding Device (Baby) Model (AB-617) 0m+",
+     "pack": "1's Pack",
+     "price": 107,
+     "mrp": 115,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80OS80OTI3Ni1BcHBsZS1CZWFyLURyb3BwZXItRmVlZGluZy1EZXZpY2UtQmFieS1Nb2RlbC1BQi02MjgtYmgyaS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Apple Bear",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 4
+    },
+    {
+     "id": "75061",
+     "name": "Digital Baby Care Urine Alarm",
+     "pack": "1's Pack",
+     "price": 195,
+     "mrp": 250,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1MDYxLzc1MDYxLTAzNTQ2MDhfYmFieS11cmluZS1hbGFybV80MDAtdnhnZHZoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "75057",
+     "name": "Applebear Baby Teether (AB-611)",
+     "pack": "1's Pack",
+     "price": 166,
+     "mrp": 185,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1MDU3Lzc1MDU3LVU4MTBkMTU1ZDdiMTk0MGVhYjdhZTViZjAzM2Q1N2MwZVAtczNiZGJjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Apple Bear",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Everything for the first years",
+   "paragraphs": [
+    "Stock up on diapers, wipes, baby food and gentle skincare without leaving home.",
+    "Moms will find maternity care, breast pumps and pregnancy essentials in the same place."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I buy diapers in bulk?",
+     "a": "Yes. Many diapers come in value packs; you can also set the quantity you need in the cart."
+    },
+    {
+     "q": "Are baby foods within date?",
+     "a": "We check expiry dates before dispatch and only ship items with a long shelf life."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1278 @@
+{
+ "key": "herbal",
+ "title": "Herbal",
+ "banner": {
+  "headline": "Herbal wellness, crafted with care",
+  "sub": "Pure honey, seeds, herbal teas and natural remedies from local and global makers.",
+  "tone": "sand"
+ },
+ "catTiles": [
+  {
+   "name": "Natural Care & Wellness",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYyNzkyLzYyNzkyLU1lbnRob2wtQ3J5c3RhbC1jb3B5LWg2dmlpdi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Health & Immunity Boosters",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMjUyLzUzMjUyLTEtdmIwc29hLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Digestive & Vitality Support",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzkzMi1BY3VyZS1Sb3NlbWFyeS0xNWdtLWdxOGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Relaxation & Aromatherapy",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMzM3LzUzMzM3LTUzMzM3LTN6MW5wdC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Pure Nature, Blessed Days",
+   "tint": true,
+   "products": [
+    {
+     "id": "53252",
+     "name": "Super Slimming Herb 30 Capsules",
+     "pack": "Box",
+     "price": 1098.9,
+     "mrp": 1250.1,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzI1MlwvNTMyNTItMS12YjBzb2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 29
+    },
+    {
+     "id": "53337",
+     "name": "Dr. H&H Tea Turmeric Ginger Green Chilli Tamarind Tea 30's Pack",
+     "pack": "30's Tea Bag",
+     "price": 157,
+     "mrp": 190,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzMzN1wvNTMzMzctNTMzMzctM3oxbnB0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 20
+    },
+    {
+     "id": "83771",
+     "name": "Bragg Apple Cider Vinegar 946ml",
+     "pack": "1's Bottle",
+     "price": 1575,
+     "mrp": 1750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Mzc3MVwvODM3NzEtQnJhZ2ctQXBwbGUtQ2lkZXItVmluZWdhci05NDZtbC1wNWlod3Aud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "BRAGG",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "60360",
+     "name": "Ashwagandha Powder 100gm",
+     "pack": "100gm",
+     "price": 152,
+     "mrp": 160,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwMzYwLUlNRy0yMDI0MDIwOC1XQTAxMTQtdzljM2J6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 55
+    },
+    {
+     "id": "58609",
+     "name": "Ashol Olive Oil - Extra Virgin 500ml",
+     "pack": "500ml Jar",
+     "price": 1150,
+     "mrp": 1200,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NjA5LU9saXZlLU9pbC1FeHRyYS1WaXJnaW4tNTAwbWwtdnR0ZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "43249",
+     "name": "Naturya Organic Maca Powder 300g",
+     "pack": "300gm Pack",
+     "price": 1520,
+     "mrp": 1790,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzI0OVwvNDMyNDktTWFjYVBvd2RlcjMwMGdGT1BfMGViYmNmNDAtN2U2MC00ZDEzLWIxOGQtMDFjYTkxMTQ4YWJjXzIwNDh4LTIzdXM4bi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Naturya",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 17
+    },
+    {
+     "id": "57690",
+     "name": "Acure Chia Seed 100g",
+     "pack": "100gm Jar",
+     "price": 127.6,
+     "mrp": 145,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjkwLUFjdXJlLUNoaWEtU2VlZC0xMDBnbS05bzZwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 51
+    },
+    {
+     "id": "43111",
+     "name": "Bragg Organic Apple Cider Vinegar 473ml",
+     "pack": "473ml bot",
+     "price": 1050,
+     "mrp": 1090,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzExMVwvNDMxMTEtQnJhZ2ctQXBwbGUtQ2lkZXItVmluZWdhci1jb3B5LWhhcDRsei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "BRAGG",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Honey & Seeds",
+   "tint": false,
+   "products": [
+    {
+     "id": "58616",
+     "name": "Ashol Mustard Flower Honey",
+     "pack": "250gm Jar",
+     "price": 180,
+     "mrp": 190,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODYxNlwvNTg2MTYtYXNob2wtNTAwLWdtLTRiNW9yMS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 42
+    },
+    {
+     "id": "64381",
+     "name": "GN Chia Seed 500gm",
+     "pack": "1's Pack",
+     "price": 432,
+     "mrp": 480,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDM4MVwvNjQzODEtR04tQ2hpYS1TZWVkLTUwMGdtLWM4M3F2ZS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Gio Naturals",
+     "rx": false,
+     "rating": 4.81,
+     "reviews": 37
+    },
+    {
+     "id": "40922",
+     "name": "Karkuma Organic Honey 400g",
+     "pack": "400g bot",
+     "price": 675,
+     "mrp": 750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDBcLzQwOTIyLTQwMGdtLTMyMHFjcC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Karkuma",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 60
+    },
+    {
+     "id": "29440",
+     "name": "Dabur Honey 250g",
+     "pack": "250gm bot",
+     "price": 280,
+     "mrp": 300,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMjlcLzI5NDQwLWRhYnVyLWhvbmV5LTI1MC1nbS1iYzhiM2suanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dabur",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "87901",
+     "name": "Naturya Gut Feel Flaxseed Blend Mixed Berry 240g",
+     "pack": "240g",
+     "price": 1100,
+     "mrp": 1290,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NzkwMVwvODc5MDEtR3V0RmVlbE1peGVkQmVycnkyNDBnRk9QXzIwNDh4LXczMGhsMS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Naturya",
+     "rx": false
+    },
+    {
+     "id": "63770",
+     "name": "Ashol Honey: Mustard Flower Honey",
+     "pack": "1's Pack",
+     "price": 342,
+     "mrp": 360,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Mzc3MFwvNjM3NzAtVW50aXRsZWQtZGVzaWduLTIwMjUtMDgtMjFUMTY0MjI0LXppZ2V0Zy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 18
+    },
+    {
+     "id": "86803",
+     "name": "Acure Tiloji - 120g",
+     "pack": "Bottle",
+     "price": 133,
+     "mrp": 140,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NjgwM1wvODY4MDMtNDQ0Ni1rbGZwM3Mud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "72322",
+     "name": "Dabur Original Honey Squeezy 400g",
+     "pack": "400g",
+     "price": 437,
+     "mrp": 460,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjMyMlwvNzIzMjItUGhvdG8tYThlYWJ6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dabur",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Heal with Herbs",
+   "tint": true,
+   "products": [
+    {
+     "id": "83771",
+     "name": "Bragg Apple Cider Vinegar 946ml",
+     "pack": "1's Bottle",
+     "price": 1575,
+     "mrp": 1750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84Mzc3MVwvODM3NzEtQnJhZ2ctQXBwbGUtQ2lkZXItVmluZWdhci05NDZtbC1wNWlod3Aud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "BRAGG",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "58616",
+     "name": "Ashol Mustard Flower Honey",
+     "pack": "250gm Jar",
+     "price": 180,
+     "mrp": 190,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODYxNlwvNTg2MTYtYXNob2wtNTAwLWdtLTRiNW9yMS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 42
+    },
+    {
+     "id": "64788",
+     "name": "Upakarma Pure Shilajit with Ashwagandha Resin 20g",
+     "pack": "20gm Resin",
+     "price": 2200,
+     "mrp": 3499,
+     "disc": 37,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDc4OFwvNjQ3ODgtNzFoMXlkWTV6UEwtYW04NjVsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Upakarma",
+     "rx": false,
+     "rating": 1,
+     "reviews": 1
+    },
+    {
+     "id": "48680",
+     "name": "Rongdhonu Licorice Powder 100g",
+     "pack": "100g Jar",
+     "price": 114.4,
+     "mrp": 130,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDhcLzQ4NjgwLXJvbmdkaG9udS1saWNvcmljZS1qb3N0aW1vZGh1LXBvd2Rlci0xMDAtZ20taTZsemh5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rongdhonu",
+     "rx": false,
+     "rating": 4.33,
+     "reviews": 3
+    },
+    {
+     "id": "43249",
+     "name": "Naturya Organic Maca Powder 300g",
+     "pack": "300gm Pack",
+     "price": 1520,
+     "mrp": 1790,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzI0OVwvNDMyNDktTWFjYVBvd2RlcjMwMGdGT1BfMGViYmNmNDAtN2U2MC00ZDEzLWIxOGQtMDFjYTkxMTQ4YWJjXzIwNDh4LTIzdXM4bi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Naturya",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 17
+    },
+    {
+     "id": "61966",
+     "name": "Neofarmers Moringa Powder 80g",
+     "pack": "80gm Jar",
+     "price": 329.18,
+     "mrp": 399,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjFcLzYxOTY2LU1vcmluZ2EtUG93ZGVyLTgwZ20tN21iMy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Neofarmers",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "85101",
+     "name": "Bliss of Earth Organic Ashwagandha Powder 200g",
+     "pack": "1's Pack",
+     "price": 891,
+     "mrp": 990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTEwMVwvODUxMDEtVW50aXRsZWQtZGVzaWduLTIwMjUtMTAtMTlUMTIxMjA1LXZsdzhpaS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bliss Of Earth",
+     "rx": false
+    },
+    {
+     "id": "55568",
+     "name": "Khaas Food Black Seed Honey 1kg",
+     "pack": "1kg Bottle",
+     "price": 1298.88,
+     "mrp": 1460,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NTU2OFwvNTU1NjgtYmxhY2stc2VlZC1ob25leS0xTC02MDB4NjAwLW1xYmt4ai53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Khaas Food",
+     "rx": false,
+     "rating": 3,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Ashol",
+     "tagline": "Natural and pure",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4NjIxLzU4NjIxLVdoYXRzQXBwLUltYWdlLTIwMjQtMTEtMTQtYXQtMS1jbGNnd2UuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4NjE2LzU4NjE2LWFzaG9sLTUwMC1nbS00YjVvcjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYzNzcwLzYzNzcwLVVudGl0bGVkLWRlc2lnbi0yMDI1LTA4LTIxVDE2NDIyNC16aWdldGcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Acure",
+     "tagline": "Natural and pure",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzkzMi1BY3VyZS1Sb3NlbWFyeS0xNWdtLWdxOGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY5MC1BY3VyZS1DaGlhLVNlZWQtMTAwZ20tOW82cC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY4Ni1BY3VyZS1GbGF4LXNlZWQtT21lZ2EtMy0xNTBnbS0yMXh2LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Neofarmers",
+     "tagline": "Natural and pure",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyMzI5LzcyMzI5LU5lb2Zhcm1lcnMtQW1sYS1Qb2Rlci05NS1jb3B5LTN0emJiaC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyMzIxLzcyMzIxLU5lb2Zhcm1lcnMtRmxheC1TZWVkLTEyMC1jb3B5LTRvcjdnZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyMzQxLzcyMzQxLU5lb2Zhcm1lcnMtQXNod2FnYW5kaGEtUG93ZGVyLTQwZy1jb3B5LTV0cTJtNi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    },
+    {
+     "name": "Bragg",
+     "tagline": "Natural and pure",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQzMTExLzQzMTExLUJyYWdnLUFwcGxlLUNpZGVyLVZpbmVnYXItY29weS1oYXA0bHouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNzcxLzgzNzcxLUJyYWdnLUFwcGxlLUNpZGVyLVZpbmVnYXItOTQ2bWwtcDVpaHdwLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkxMjM3LzkxMjM3LVVudGl0bGVkLWRlc2lnbi01LXM1YWd6dS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Antioxidants",
+   "tint": true,
+   "products": [
+    {
+     "id": "57667",
+     "name": "Acure Amlaki Powder",
+     "pack": "100gm Jar",
+     "price": 82,
+     "mrp": 90,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjY3LUFjdXJlLUFtbGFraS1Qb3dkZXItMTAwZ20td3pyMC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 8
+    },
+    {
+     "id": "57613",
+     "name": "Acure Trifala Powder",
+     "pack": "100gm Jar",
+     "price": 70.4,
+     "mrp": 80,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjEzLUFjdXJlLVRyaWZhbGEtUG93ZGVyLTEwMGdtLWg0M3IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 8
+    },
+    {
+     "id": "58704",
+     "name": "Ashol Moringa Leaf Powder",
+     "pack": "100gm Jar",
+     "price": 141,
+     "mrp": 160,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODcwNFwvNTg3MDQtNTg3MDQtNXk0NGkwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "57655",
+     "name": "Acure Tamarind Seed Powder",
+     "pack": "100gm Jar",
+     "price": 86,
+     "mrp": 90,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjU1LTEwMjMtcjU1bmE0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "60643",
+     "name": "Arjun Powder",
+     "pack": "100gm pack",
+     "price": 104.5,
+     "mrp": 110,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwNjQzLVdoYXRzQXBwLUltYWdlLTIwMjQtMDItMDgtYXQtNy0zaTh1Z2IuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "57933",
+     "name": "Acure Curry Leaf - 20gm",
+     "pack": "15gm Jar",
+     "price": 90,
+     "mrp": 95,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzkzM1wvNTc5MzMtQWN1cmUtQ3VycnktTGVhZi0yMGdtLTg2b25uMy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "57648",
+     "name": "Acure Mint Powder",
+     "pack": "80gm Jar",
+     "price": 104,
+     "mrp": 110,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjQ4LUFjdXJlLU1pbnQtUG93ZGVyLTgwZ20tYWhtay5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.57,
+     "reviews": 7
+    },
+    {
+     "id": "50325",
+     "name": "Rongdhonu Flax seed (Tishi)",
+     "pack": "100 gm Jar",
+     "price": 79,
+     "mrp": 90,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTBcLzUwMzI1LUZsYXgtc2VlZC1UaXNoaS0xMDAtZ20tMnA1aC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Rongdhonu",
+     "rx": false,
+     "rating": 4.71,
+     "reviews": 7
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Top Trending Products",
+   "tint": false,
+   "products": [
+    {
+     "id": "57932",
+     "name": "Acure Rosemary 15g",
+     "pack": "15gm Jar",
+     "price": 88,
+     "mrp": 95,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3OTMyLUFjdXJlLVJvc2VtYXJ5LTE1Z20tZ3E4aS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 52
+    },
+    {
+     "id": "62792",
+     "name": "Real & Co. Menthol Crystal",
+     "pack": "Box",
+     "price": 237.6,
+     "mrp": 540,
+     "disc": 56,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Mjc5MlwvNjI3OTItTWVudGhvbC1DcnlzdGFsLWNvcHktaDZ2aWl2LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Real & Co",
+     "rx": false,
+     "rating": 4.77,
+     "reviews": 39
+    },
+    {
+     "id": "60360",
+     "name": "Ashwagandha Powder 100gm",
+     "pack": "100gm",
+     "price": 152,
+     "mrp": 160,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwMzYwLUlNRy0yMDI0MDIwOC1XQTAxMTQtdzljM2J6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 55
+    },
+    {
+     "id": "53252",
+     "name": "Super Slimming Herb 30 Capsules",
+     "pack": "Box",
+     "price": 1098.9,
+     "mrp": 1250.1,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzI1MlwvNTMyNTItMS12YjBzb2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 29
+    },
+    {
+     "id": "57690",
+     "name": "Acure Chia Seed 100g",
+     "pack": "100gm Jar",
+     "price": 127.6,
+     "mrp": 145,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjkwLUFjdXJlLUNoaWEtU2VlZC0xMDBnbS05bzZwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 51
+    },
+    {
+     "id": "40922",
+     "name": "Karkuma Organic Honey 400g",
+     "pack": "400g bot",
+     "price": 675,
+     "mrp": 750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNDBcLzQwOTIyLTQwMGdtLTMyMHFjcC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Karkuma",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 60
+    },
+    {
+     "id": "47262",
+     "name": "Glutalight",
+     "pack": "Box",
+     "price": 1151.4,
+     "mrp": 1200,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NzI2MlwvNDcyNjItZ2x1dGFsaWdodC01MDBtZy1xZGNmMTYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Glutalight",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "43249",
+     "name": "Naturya Organic Maca Powder 300g",
+     "pack": "300gm Pack",
+     "price": 1520,
+     "mrp": 1790,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzI0OVwvNDMyNDktTWFjYVBvd2RlcjMwMGdGT1BfMGViYmNmNDAtN2U2MC00ZDEzLWIxOGQtMDFjYTkxMTQ4YWJjXzIwNDh4LTIzdXM4bi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Naturya",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 17
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Relaxation & Aromatherapy",
+   "tint": true,
+   "products": [
+    {
+     "id": "53337",
+     "name": "Dr. H&H Tea Turmeric Ginger Green Chilli Tamarind Tea 30's Pack",
+     "pack": "30's Tea Bag",
+     "price": 157,
+     "mrp": 190,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzMzN1wvNTMzMzctNTMzMzctM3oxbnB0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 20
+    },
+    {
+     "id": "58606",
+     "name": "Ashol Olive Oil - Extra Virgin 250ml",
+     "pack": "250ml Jar",
+     "price": 585,
+     "mrp": 650,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NjA2LU9saXZlLU9pbC1FeHRyYS1WaXJnaW4tMjUwbWwtcG93di5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.73,
+     "reviews": 22
+    },
+    {
+     "id": "60524",
+     "name": "Farmer's Gold Olive Oil",
+     "pack": "100ml Bottle",
+     "price": 246.4,
+     "mrp": 280,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MDUyNFwvNjA1MjQtZmFybWVyLWdvbGQtb2xpdmUtb2lsLTEwMG1sLXVtMzE3bS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 8
+    },
+    {
+     "id": "53341",
+     "name": "Dr. H&H Tea Slimming Tea 30's Pack",
+     "pack": "30's Tea Bag",
+     "price": 280,
+     "mrp": 400,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzM0MVwvNTMzNDEtNTMzNDEtNHljcnIyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 4.43,
+     "reviews": 7
+    },
+    {
+     "id": "60588",
+     "name": "Black Seed Oil",
+     "pack": "30ml bottle",
+     "price": 108,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwNTg4LVdoYXRzQXBwLUltYWdlLTIwMjQtMDItMDgtYXQtNi1oM3c2dWEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.43,
+     "reviews": 7
+    },
+    {
+     "id": "53338",
+     "name": "Dr. H&H Tea Pure Amloki Tea 40's Pack",
+     "pack": "40's Tea Bag",
+     "price": 150,
+     "mrp": 210,
+     "disc": 29,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzMzOFwvNTMzMzgtRHItMXIxdTA3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "53330",
+     "name": "Dr. H&H Tea Moringa Ginger Turmeric Tea 30's Pack",
+     "pack": "30's Tea Bag",
+     "price": 155,
+     "mrp": 200,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzMzMFwvNTMzMzAtRHItaG13NmtxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 4.17,
+     "reviews": 6
+    },
+    {
+     "id": "58609",
+     "name": "Ashol Olive Oil - Extra Virgin 500ml",
+     "pack": "500ml Jar",
+     "price": 1150,
+     "mrp": 1200,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NjA5LU9saXZlLU9pbC1FeHRyYS1WaXJnaW4tNTAwbWwtdnR0ZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Herbs for Weight Loss",
+   "tint": false,
+   "products": [
+    {
+     "id": "53252",
+     "name": "Super Slimming Herb 30 Capsules",
+     "pack": "Box",
+     "price": 1098.9,
+     "mrp": 1250.1,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MzI1MlwvNTMyNTItMS12YjBzb2EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 29
+    },
+    {
+     "id": "57690",
+     "name": "Acure Chia Seed 100g",
+     "pack": "100gm Jar",
+     "price": 127.6,
+     "mrp": 145,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjkwLUFjdXJlLUNoaWEtU2VlZC0xMDBnbS05bzZwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 51
+    },
+    {
+     "id": "57686",
+     "name": "Acure Flax seed (Omega-3) 150g",
+     "pack": "150gm Jar",
+     "price": 90,
+     "mrp": 95,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3Njg2LUFjdXJlLUZsYXgtc2VlZC1PbWVnYS0zLTE1MGdtLTIxeHYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 31
+    },
+    {
+     "id": "60385",
+     "name": "Chia Seeds",
+     "pack": "100gm Jar",
+     "price": 167,
+     "mrp": 180,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MDM4NVwvNjAzODUtZmFybWVycy1nb2xkLWNoaWEtc2VlZHMtMTAwLWdtLWNvODFwNC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 9
+    },
+    {
+     "id": "74078",
+     "name": "Acure Methi Dana - 300 Gram",
+     "pack": "300gm Jar",
+     "price": 105.6,
+     "mrp": 120,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA3OFwvNzQwNzgtQWN1cmUtTWV0aGktRGFuYS0zMDBnbS1jb3B5LTRlczRqcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "57691",
+     "name": "Acure Tokma Dana",
+     "pack": "150gm Jar",
+     "price": 108,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTdcLzU3NjkxLUFjdXJlLVRva21hLURhbmEtMTUwZ20tbXY2OC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.73,
+     "reviews": 11
+    },
+    {
+     "id": "74086",
+     "name": "Acure Beetroot Powder 80g",
+     "pack": "80gm Jar",
+     "price": 231,
+     "mrp": 250,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDA4NlwvNzQwODYtQml0LVJvb3QtODBnbS02Mm9waHUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.43,
+     "reviews": 7
+    },
+    {
+     "id": "60730",
+     "name": "Sonapatha Powder",
+     "pack": "100gm pack",
+     "price": 104.5,
+     "mrp": 110,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNjBcLzYwNzMwLVdoYXRzQXBwLUltYWdlLTIwMjQtMDItMDgtYXQtNy1wNG1waGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Newly Launched Items",
+   "tint": true,
+   "products": [
+    {
+     "id": "98809",
+     "name": "Renix Honey 250g",
+     "pack": "250g",
+     "price": 225,
+     "mrp": 250,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODgwOVwvOTg4MDktQXJvZ2dhLVByb2R1Y3QtNC1penB4YmkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Renix Laboratories (Unani) Ltd",
+     "rx": false
+    },
+    {
+     "id": "98635",
+     "name": "Sabuj Udyog Beetroot Powder 250g",
+     "pack": "250g",
+     "price": 590,
+     "mrp": 690,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODYzNVwvOTg2MzUtMS0yMDI2LTExLTI1VDE3MTg1MS03dGdsNGoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Sabuj Udyog",
+     "rx": false
+    },
+    {
+     "id": "98273",
+     "name": "Antanol Suspension (Humuzin) 200ml",
+     "pack": "200ml",
+     "price": 90,
+     "mrp": 130,
+     "disc": 31,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85ODI3M1wvOTgyNzMtOTgyNzMtY200ZWE3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Al Safa Laboratories (Unani)",
+     "rx": false
+    },
+    {
+     "id": "97942",
+     "name": "Tuktak Chia Seed 350g",
+     "pack": "350g",
+     "price": 320,
+     "mrp": 400,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85Nzk0MlwvOTc5NDItMS0yMDI2LTExLTA1VDE2MTgzOS1hNWx6ZmYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Tuktak",
+     "rx": false
+    },
+    {
+     "id": "97928",
+     "name": "Tuktak Mixed Flower Honey 250g",
+     "pack": "250g",
+     "price": 280,
+     "mrp": 300,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NzkyOFwvOTc5MjgtVW50aXRsZWQtRGVzaWduLTIwMjYtMTEtMDVUMTU1MzAwLTZpN3B5MS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Tuktak",
+     "rx": false
+    },
+    {
+     "id": "97926",
+     "name": "Banan Immuvita+ 200g",
+     "pack": "200g",
+     "price": 310,
+     "mrp": 399,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85NzkyNlwvOTc5MjYtSW1hZ2UtMjItMzZhM2w3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Banan",
+     "rx": false
+    },
+    {
+     "id": "97880",
+     "name": "Chashi Bari Black Cumin 100g",
+     "pack": "100g",
+     "price": 140,
+     "mrp": 160,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85Nzg4MFwvOTc4ODAtVW50aXRsZWQtRGVzaWduLTYtcG5ld3UzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Chashi Bari",
+     "rx": false
+    },
+    {
+     "id": "97878",
+     "name": "Chashi Bari Fenugreek Seed 250g",
+     "pack": "250g",
+     "price": 132,
+     "mrp": 150,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC85Nzg3OFwvOTc4NzgtOTc4NzgtY29weS0wdXE2dnMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Chashi Bari",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "57932",
+     "name": "Acure Rosemary 15g",
+     "pack": "15gm Jar",
+     "price": 88,
+     "mrp": 95,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzkzMi1BY3VyZS1Sb3NlbWFyeS0xNWdtLWdxOGkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 52
+    },
+    {
+     "id": "62792",
+     "name": "Real & Co. Menthol Crystal",
+     "pack": "Box",
+     "price": 237.6,
+     "mrp": 540,
+     "disc": 56,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYyNzkyLzYyNzkyLU1lbnRob2wtQ3J5c3RhbC1jb3B5LWg2dmlpdi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Real & Co",
+     "rx": false,
+     "rating": 4.77,
+     "reviews": 39
+    },
+    {
+     "id": "60360",
+     "name": "Ashwagandha Powder 100gm",
+     "pack": "100gm",
+     "price": 152,
+     "mrp": 160,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS82MC82MDM2MC1JTUctMjAyNDAyMDgtV0EwMTE0LXc5YzNiei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 55
+    },
+    {
+     "id": "53252",
+     "name": "Super Slimming Herb 30 Capsules",
+     "pack": "Box",
+     "price": 1098.9,
+     "mrp": 1250.1,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMjUyLzUzMjUyLTEtdmIwc29hLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Non Brand",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 29
+    },
+    {
+     "id": "57690",
+     "name": "Acure Chia Seed 100g",
+     "pack": "100gm Jar",
+     "price": 127.6,
+     "mrp": 145,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY5MC1BY3VyZS1DaGlhLVNlZWQtMTAwZ20tOW82cC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 51
+    },
+    {
+     "id": "40922",
+     "name": "Karkuma Organic Honey 400g",
+     "pack": "400g bot",
+     "price": 675,
+     "mrp": 750,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80MC80MDkyMi00MDBnbS0zMjBxY3AucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Karkuma",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 60
+    },
+    {
+     "id": "47262",
+     "name": "Glutalight",
+     "pack": "Box",
+     "price": 1151.4,
+     "mrp": 1200,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ3MjYyLzQ3MjYyLWdsdXRhbGlnaHQtNTAwbWctcWRjZjE2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Glutalight",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "43249",
+     "name": "Naturya Organic Maca Powder 300g",
+     "pack": "300gm Pack",
+     "price": 1520,
+     "mrp": 1790,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQzMjQ5LzQzMjQ5LU1hY2FQb3dkZXIzMDBnRk9QXzBlYmJjZjQwLTdlNjAtNGQxMy1iMThkLTAxY2E5MTE0OGFiY18yMDQ4eC0yM3VzOG4ud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Naturya",
+     "rx": false,
+     "rating": 4.94,
+     "reviews": 17
+    },
+    {
+     "id": "59858",
+     "name": "Rongdhonu Rosemary Essential Oil 10ml",
+     "pack": "10ml Jar",
+     "price": 282,
+     "mrp": 400,
+     "disc": 30,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81OS81OTg1OC1Sb3NlbWFyeS1Fc3NlbnRpYWwtT2lsLTEwbWwta211Yi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Rongdhonu",
+     "rx": false,
+     "rating": 4.91,
+     "reviews": 22
+    },
+    {
+     "id": "57681",
+     "name": "Acure Multani Soil - 120g",
+     "pack": "120gm Bottle",
+     "price": 79,
+     "mrp": 80,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY4MS1BY3VyZS1NdWx0YW5pLVNvaWwtMTIwZ20tMnFiZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Acure",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 39
+    },
+    {
+     "id": "57686",
+     "name": "Acure Flax seed (Omega-3) 150g",
+     "pack": "150gm Jar",
+     "price": 90,
+     "mrp": 95,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY4Ni1BY3VyZS1GbGF4LXNlZWQtT21lZ2EtMy0xNTBnbS0yMXh2LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 31
+    },
+    {
+     "id": "60366",
+     "name": "Farmer's Gold Pumpkin Seed",
+     "pack": "110gm Jar",
+     "price": 156.75,
+     "mrp": 190,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYwMzY2LzYwMzY2LWZhcm1lcnMtZ29sZC1zd2VldC1wdW1wa2luLXNlZWRzLTExMC1nbS1ndmMxcjYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Farmer's Gold (DREAMWAY AGRO LTD)",
+     "rx": false,
+     "rating": 4.67,
+     "reviews": 27
+    },
+    {
+     "id": "53337",
+     "name": "Dr. H&H Tea Turmeric Ginger Green Chilli Tamarind Tea 30's Pack",
+     "pack": "30's Tea Bag",
+     "price": 157,
+     "mrp": 190,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUzMzM3LzUzMzM3LTUzMzM3LTN6MW5wdC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Dr H&H",
+     "rx": false,
+     "rating": 4.75,
+     "reviews": 20
+    },
+    {
+     "id": "58616",
+     "name": "Ashol Mustard Flower Honey",
+     "pack": "250gm Jar",
+     "price": 180,
+     "mrp": 190,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4NjE2LzU4NjE2LWFzaG9sLTUwMC1nbS00YjVvcjEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.79,
+     "reviews": 42
+    },
+    {
+     "id": "83786",
+     "name": "Diatrust Qurs Ziabit 30 Capsules",
+     "pack": "Box",
+     "price": 1200,
+     "mrp": 1249.8,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzNzg2LzgzNzg2LURpYXRydXN0LVF1cnMtWmlhYml0LTMwLUNhcHN1bGVzLWNvcHktdm14ajY5LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Trust Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "57664",
+     "name": "Acure Alkushi Powder",
+     "pack": "100gm Jar",
+     "price": 210,
+     "mrp": 220,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3NjY0LzU3NjY0LTEwNDItbnQ1ZXZkLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.77,
+     "reviews": 13
+    },
+    {
+     "id": "57650",
+     "name": "Acure Shimul Mul Powder",
+     "pack": "100gm Jar",
+     "price": 86,
+     "mrp": 90,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY1MC1BY3VyZS1TaGltdWwtTXVsLVBvd2RlLTEwMGdtLXR5NnkucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 13
+    },
+    {
+     "id": "83870",
+     "name": "Urocin 30 Capsules",
+     "pack": "Box",
+     "price": 1200,
+     "mrp": 1249.8,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgzODcwLzgzODcwLVVyb2Npbi0zMC1DYXBzdWxlcy1jb3B5LW00MXg5ZC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Trust Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "78893",
+     "name": "Rosemary 50g",
+     "pack": "1's Pack",
+     "price": 149,
+     "mrp": 160,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc4ODkzLzc4ODkzLXJvc2VtZXJ5LXh4amM4YS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vesoje Agro",
+     "rx": false,
+     "rating": 4.82,
+     "reviews": 11
+    },
+    {
+     "id": "63770",
+     "name": "Ashol Honey: Mustard Flower Honey",
+     "pack": "1's Pack",
+     "price": 342,
+     "mrp": 360,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYzNzcwLzYzNzcwLVVudGl0bGVkLWRlc2lnbi0yMDI1LTA4LTIxVDE2NDIyNC16aWdldGcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.72,
+     "reviews": 18
+    },
+    {
+     "id": "57888",
+     "name": "Acure Sunflower Seeds",
+     "pack": "100gm Jar",
+     "price": 146,
+     "mrp": 165,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81Nzg4OC1BY3VyZS1TdW5mbG93ZXItc2VlZHMtMTAwZ20tYnY0eC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 19
+    },
+    {
+     "id": "58702",
+     "name": "Ashol Methi Powder",
+     "pack": "100gm Jar",
+     "price": 76,
+     "mrp": 80,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4NzAyLzU4NzAyLTU4NzAyLTQwMmc3dy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.78,
+     "reviews": 18
+    },
+    {
+     "id": "57660",
+     "name": "Acure Ashwagandha Powder",
+     "pack": "100gm Jar",
+     "price": 210,
+     "mrp": 220,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81Ny81NzY2MC1BY3VyZS1Bd3NhZ2FuZGhhLVBvd2Rlci0xMDBnbS1ldmZxLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACURE AGRO FOOD & NUTRITION",
+     "rx": false,
+     "rating": 4.88,
+     "reviews": 17
+    },
+    {
+     "id": "58699",
+     "name": "Ashol Tokma",
+     "pack": "150gm Jar",
+     "price": 85.5,
+     "mrp": 95,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4Njk5LzU4Njk5LTU4Njk5LTY3bnRycS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ashol",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 25
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Nature's goodness, every day",
+   "paragraphs": [
+    "Discover honey, seeds, powders, oils and herbal teas made from natural ingredients.",
+    "Ask a pharmacist before combining herbal products with prescription medicines."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are herbal products safe with my medicines?",
+     "a": "Some herbs interact with medicines. Please check with a doctor or pharmacist first."
+    },
+    {
+     "q": "How should I store honey and powders?",
+     "a": "Keep them sealed in a cool, dry place away from direct sunlight."
+    }
+   ]
+  }
+ ]
+}

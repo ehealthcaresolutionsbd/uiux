@@ -1,0 +1,1471 @@
+{
+ "key": "supplement",
+ "title": "Supplements",
+ "banner": {
+  "headline": "Daily wellness, made simple",
+  "sub": "Vitamins, minerals, protein and collagen from trusted brands, delivered fast.",
+  "tone": "green"
+ },
+ "catTiles": [
+  {
+   "name": "Personal Wellness",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYxNDM2LzYxNDM2LU1hbGloYS0xNy1sMXYzbXkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Vitamins and Mineral Supplements",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM4NTY0LzM4NTY0LUthcmt1bWEtVHVybWVyaWMtSW1tdW5lLUJvb3N0ZXItMS1mdXY3cWouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Multi-Biotin and Collagen",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMDkxLzgyMDkxLVVudGl0bGVkLWRlc2lnbi04OC14a245cWcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Fitness Supplements",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM4NTY3LzM4NTY3LUthcmt1bWEtSm9pbnQtR3VhcmQtbDRmenh6LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+  },
+  {
+   "name": "Digestive Probiotic",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4MzMxLzU4MzMxLU5vdy1Gb29kcy1PbWVnYS0zLTEwMC1Tb2Z0Z2Vscy05ZTA0czYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+  },
+  {
+   "name": "Gym Supplements",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MzM0LzY2MzM0LTY2MzM0LW1yY2kxZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Prepost workout",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU5NjAwLzU5NjAwLU11c2NsZVJ1bHotQ3JlYXRpbmVfN2FhZGNlMjItOTA1OS00ZjdmLWJkYzctYTY4MDAyZmVmZWY4Xzg3MHgxMTMxLW5ydHhmZC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  },
+  {
+   "name": "Mens fertility support",
+   "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MTgyLzM1MTgyLVVudGl0bGVkLWRlc2lnbi0yMDI1LTA4LTEyVDExMTU0Ny1xd2NzOWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+  }
+ ],
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Feel. Fit. Fine.",
+   "tint": false,
+   "products": [
+    {
+     "id": "67331",
+     "name": "Dorado Shilajit Pure Himalayan Capsules 10000mg, 150 Capsules",
+     "pack": "150 Capsules",
+     "price": 2450,
+     "mrp": 6490,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzMzMVwvNjczMzEtRG9yYWRvLVNoaWxhaml0LTEwMDAwLU1nLTE1MHMtY29weS1qNmRxdDEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dorado",
+     "rx": false
+    },
+    {
+     "id": "67327",
+     "name": "Carlyle Papaya Enzyme Chewable Tablets",
+     "pack": "300 Tablets",
+     "price": 1500,
+     "mrp": 3990,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzMyN1wvNjczMjctVW50aXRsZWQtZGVzaWduLTQzLWd1ZjUxZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Carlyle Nutritionals LLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "78163",
+     "name": "Nature's Truth Fenugreek Seed Capsules 2000mg 100capsules",
+     "pack": "Bottle",
+     "price": 1000,
+     "mrp": 2490,
+     "disc": 60,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODE2M1wvNzgxNjMtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjUtMDMtMTJUMTE1NTI2LXJkNDg4Yi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature's Truth",
+     "rx": false
+    },
+    {
+     "id": "72444",
+     "name": "Puritans Pride Odorless Garlic & Parsley 500 Mg / 100 Mg, 250 Count",
+     "pack": "250 Softgels",
+     "price": 1500,
+     "mrp": 2990,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQ0NFwvNzI0NDQtUHVyaXRhbnMtUHJpZGUtT2Rvcmxlc3MtR2FybGljLVBhcnNsZXktNTAwLU1nLTEwMC1NZy0yNTAtQ291bnRfYzRkNjQ4NjItN2FjYy00MDczLWI2MmYtOWZhY2ViZjgyMTk4LTU4amNnay53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Puritan's Pride",
+     "rx": false
+    },
+    {
+     "id": "65986",
+     "name": "NatureBell Digestive Enzymes with Prebiotics and Prebiotics 240 Capsules",
+     "pack": "240 Capsules",
+     "price": 3325,
+     "mrp": 6490,
+     "disc": 49,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk4NlwvNjU5ODYtRGlnZXN0aXZlLWVuenltZS1vNXptYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "NatureBell",
+     "rx": false
+    },
+    {
+     "id": "73601",
+     "name": "NatureBell Ashwagandha 12,500 mg Equivalent with Black Pepper, 240 Capsules",
+     "pack": "1's Pack",
+     "price": 2996,
+     "mrp": 5490,
+     "disc": 45,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzYwMVwvNzM2MDEtTmF0dXJlQmVsbC1Bc2h3YWdhbmRoYS0xMi01MDAtbWctRXF1aXZhbGVudC13aXRoLUJsYWNrLVBlcHBlci0yNDAtQ2Fwc3VsZXMtY29weS1jbXpva2oud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "NatureBell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "50260",
+     "name": "Cal-X",
+     "pack": "Strip",
+     "price": 82.5,
+     "mrp": 150,
+     "disc": 45,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MDI2MFwvNTAyNjAtU2hvYnVqLUNBbC1YLWNvcHktNGdvZWhqLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Shobuj Health Laboratories(Unani)",
+     "rx": false
+    },
+    {
+     "id": "75341",
+     "name": "Applied Nutrition Ashwagandha KSM-66 60 Capsules",
+     "pack": "Box",
+     "price": 2145,
+     "mrp": 3850.2,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTM0MVwvNzUzNDEtMS0zLWRub2V2Ni5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Applied Nutrition",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Women's Supplement",
+   "tint": false,
+   "products": [
+    {
+     "id": "41132",
+     "name": "Centrum Women Multivitamin Supplement 120 Tablets",
+     "pack": "Box",
+     "price": 2970,
+     "mrp": 3000,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTEzMlwvNDExMzItNDExMzItMmV6bzBhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Centrum",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 8
+    },
+    {
+     "id": "45758",
+     "name": "Centrum Silver Multivitamin For Women 100 Tablets",
+     "pack": "Box",
+     "price": 2700,
+     "mrp": 3490,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTc1OFwvNDU3NTgtNDU3NTgtYmpxcnc0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Centrum",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "33914",
+     "name": "Centrum Silver Multivitamin For Women (Women+50) 65 Tablets",
+     "pack": "Box",
+     "price": 2112.5,
+     "mrp": 2491.45,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMzNcLzMzOTE0LTcxd213b0ZzMEtMLTlib3RjYy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Centrum",
+     "rx": false
+    },
+    {
+     "id": "89225",
+     "name": "Revital H Multivitamin for Women with Natural Ginseng,Essential Vitamins & Minerals (30 Tablets)",
+     "pack": "Box",
+     "price": 1048.5,
+     "mrp": 1164.9,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84OTIyNVwvODkyMjUtUmV2aXRhbC1ILU11bHRpdml0YW1pbi1mb3ItV29tZW4td2l0aC1OYXR1cmFsLUdpbnNlbmctRXNzZW50aWFsLVZpdGFtaW5zLU1pbmVyYWxzLTMwLVRhYmxldHMtNmtkN29jLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "REVITAL",
+     "rx": false
+    },
+    {
+     "id": "45872",
+     "name": "One A Day Women's Multivitamin, 300 Tablets",
+     "pack": "Box",
+     "price": 5060,
+     "mrp": 5799,
+     "disc": 13,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTg3MlwvNDU4NzItT25lLUEtRGF5LVdvbWVuLXMtTXVsdGl2aXRhbWluLTMwMC1UYWJsZXRzX2MwNDliOGQyLTYxMjgtNDI1YS1iOWYwLTE5MzliMThlMDhjZi1ha3ptbjgud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "One A Day",
+     "rx": false,
+     "rating": 5,
+     "reviews": 3
+    },
+    {
+     "id": "68000",
+     "name": "ONE A DAY Womens Complete Daily Multivitamin with Vitamin A, B, C, D, and E, Calcium and Magnesium, 200 Count",
+     "pack": "200 Tablets",
+     "price": 4070,
+     "mrp": 4990,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODAwMFwvNjgwMDAtNjgwMDAtc2pzYnU4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "One A Day",
+     "rx": false
+    },
+    {
+     "id": "66799",
+     "name": "Naturebell Vitamin B Complex For Women 240 Capsules",
+     "pack": "240 Capsules",
+     "price": 5200,
+     "mrp": 6490,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Njc5OVwvNjY3OTktVW50aXRsZWQtZGVzaWduLTIwMjYtMDEtMDhUMTI0NDU1LXV3dzN2dy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "NatureBell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "83081",
+     "name": "Xemenry Breast capsules Advance Formula for Women 120 Capsules",
+     "pack": "120 Capsules",
+     "price": 2385,
+     "mrp": 2650,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MzA4MVwvODMwODEtVGFpc2lyLTgwMDgwMHB4LW9jNGIwbi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Xemenry",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Bedroom Boosters",
+   "tint": false,
+   "products": [
+    {
+     "id": "61436",
+     "name": "Male Extra Bigger, Harder, Longer Male Enhancement 90 Capsules",
+     "pack": "Box",
+     "price": 3089.7,
+     "mrp": 7990.2,
+     "disc": 61,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTQzNlwvNjE0MzYtTWFsaWhhLTE3LWwxdjNteS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Male Extra",
+     "rx": false,
+     "rating": 4.6,
+     "reviews": 9
+    },
+    {
+     "id": "73617",
+     "name": "Deal Supplement Irish Sea Moss 7,000mg Per Serving, 240 Veggie Capsules",
+     "pack": "1's Pack",
+     "price": 3600,
+     "mrp": 5990,
+     "disc": 40,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzYxN1wvNzM2MTctVW50aXRsZWQtZGVzaWduLTgyLXhpdXAyMy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Deal Supplement",
+     "rx": false
+    },
+    {
+     "id": "67331",
+     "name": "Dorado Shilajit Pure Himalayan Capsules 10000mg, 150 Capsules",
+     "pack": "150 Capsules",
+     "price": 2450,
+     "mrp": 6490,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzMzMVwvNjczMzEtRG9yYWRvLVNoaWxhaml0LTEwMDAwLU1nLTE1MHMtY29weS1qNmRxdDEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Dorado",
+     "rx": false
+    },
+    {
+     "id": "25012",
+     "name": "X Gold Health Maca+Panax Ginseng Ultra Concentrated 120 Capsules",
+     "pack": "Box",
+     "price": 5880,
+     "mrp": 6489.6,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNTAxMlwvMjUwMTItMTAwMDEwMTI2OC1zb3QzY2IucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "X Gold",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "54120",
+     "name": "NutraChamps Korean Red Panax Ginseng Supplement 120 Capsules",
+     "pack": "Box",
+     "price": 5689.2,
+     "mrp": 5989.2,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDEyMFwvNTQxMjAtNS1rdzdwaWYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "NutraChamps",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "57595",
+     "name": "PipingRock Shilajit 2000mg 90 Capsules",
+     "pack": "Box",
+     "price": 2915,
+     "mrp": 3490.2,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NzU5NVwvNTc1OTUtVW50aXRsZWQtZGVzaWduLW04ODhoNi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Piping Rock Health Products, LLC",
+     "rx": false
+    },
+    {
+     "id": "61438",
+     "name": "Performer 8 Enhancer Male Support Formula Dietary Supplement 90 Capsules",
+     "pack": "Box",
+     "price": 6750,
+     "mrp": 8990.1,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTQzOFwvNjE0MzgtbWFsZS1zdXBwb3J0LWZvcm11bGEtbWFxdzhkLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Performer 8",
+     "rx": false
+    },
+    {
+     "id": "71004",
+     "name": "Life Extension, Prelox Enhanced Sex, For Men, 60 Tablets",
+     "pack": "60 Tab",
+     "price": 7215,
+     "mrp": 8490,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTAwNFwvNzEwMDQtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMTAtMjFUMTgzOTE0LTM4b2h6MS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Life Extension",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Essential Health Support",
+   "tint": false,
+   "products": [
+    {
+     "id": "67327",
+     "name": "Carlyle Papaya Enzyme Chewable Tablets",
+     "pack": "300 Tablets",
+     "price": 1500,
+     "mrp": 3990,
+     "disc": 62,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzMyN1wvNjczMjctVW50aXRsZWQtZGVzaWduLTQzLWd1ZjUxZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Carlyle Nutritionals LLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "78163",
+     "name": "Nature's Truth Fenugreek Seed Capsules 2000mg 100capsules",
+     "pack": "Bottle",
+     "price": 1000,
+     "mrp": 2490,
+     "disc": 60,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODE2M1wvNzgxNjMtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjUtMDMtMTJUMTE1NTI2LXJkNDg4Yi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature's Truth",
+     "rx": false
+    },
+    {
+     "id": "80357",
+     "name": "21st Century, Herbal Slimming Tea, Cranraspberry, Caffeine Free, 24 Tea Bags, 1.7oz (48g)",
+     "pack": "24 Tea Bags",
+     "price": 700,
+     "mrp": 1490,
+     "disc": 53,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MDM1N1wvODAzNTctMjMtbjJxNWRjLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "21st Century",
+     "rx": false
+    },
+    {
+     "id": "72444",
+     "name": "Puritans Pride Odorless Garlic & Parsley 500 Mg / 100 Mg, 250 Count",
+     "pack": "250 Softgels",
+     "price": 1500,
+     "mrp": 2990,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjQ0NFwvNzI0NDQtUHVyaXRhbnMtUHJpZGUtT2Rvcmxlc3MtR2FybGljLVBhcnNsZXktNTAwLU1nLTEwMC1NZy0yNTAtQ291bnRfYzRkNjQ4NjItN2FjYy00MDczLWI2MmYtOWZhY2ViZjgyMTk4LTU4amNnay53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Puritan's Pride",
+     "rx": false
+    },
+    {
+     "id": "65986",
+     "name": "NatureBell Digestive Enzymes with Prebiotics and Prebiotics 240 Capsules",
+     "pack": "240 Capsules",
+     "price": 3325,
+     "mrp": 6490,
+     "disc": 49,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NTk4NlwvNjU5ODYtRGlnZXN0aXZlLWVuenltZS1vNXptYzgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "NatureBell",
+     "rx": false
+    },
+    {
+     "id": "68701",
+     "name": "Piping Rock Mushroom Complex Capsules | 2750 mg | 150 Pills",
+     "pack": "150 Capsules",
+     "price": 2200,
+     "mrp": 3990,
+     "disc": 45,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODcwMVwvNjg3MDEtSEFWQVNVLU5VVFJJVElPTi0xLTU2LXppbGtmMi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Piping Rock Health Products, LLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "81486",
+     "name": "Puritan's Pride Chelated Calcium Magnesium Zinc - 100 Coated Caplets",
+     "pack": "100 Coated Caplets",
+     "price": 1400,
+     "mrp": 2490,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTQ4NlwvODE0ODYtc3MtbjVhaXppLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Puritan's Pride",
+     "rx": false
+    },
+    {
+     "id": "71515",
+     "name": "NOW Supplements, GABA (Gamma-Aminobutyric Acid) 750mg, Neurotransmitter Support*, 100 Veg Capsules",
+     "pack": "Bottle",
+     "price": 2000,
+     "mrp": 3490,
+     "disc": 43,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTUxNVwvNzE1MTUtTk9XLVN1cHBsZW1lbnRzLUdBQkEtR2FtbWEtQW1pbm9idXR5cmljLUFjaWQtNzUwbWctTmV1cm90cmFuc21pdHRlci1TdXBwb3J0LTEwMC1WZWctQ2Fwc3VsZXNfMWY0YjA1OTgtMDRiYy00YmQzLTg1NjQtNzFhNTU0OWRhNDJkLXpuZW95dy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Now Foods",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Optimal Health Solutions",
+   "tint": true,
+   "products": [
+    {
+     "id": "72359",
+     "name": "Himalaya Shilajit 100% Pure Himalayan Shilajit 60 Capsules",
+     "pack": "1's Pack",
+     "price": 2080.5,
+     "mrp": 2190,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjM1OVwvNzIzNTktSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMTEtMTFUMTUyOTQ2LXFuamt2dy5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Himalaya",
+     "rx": false,
+     "rating": 4.4,
+     "reviews": 5
+    },
+    {
+     "id": "74854",
+     "name": "X Gold Health Organic Maca Root Powder Capsules 1500mg with Black | Red & Yellow Peruvian Maca Root 150 Caps",
+     "pack": "150 Capsule",
+     "price": 5399,
+     "mrp": 5990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDg1NFwvNzQ4NTQtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjUtMDEtMDZUMTMwNzUwLXEzcTJlcC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "X Gold",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "66348",
+     "name": "X Gold Strongest Health Maca Ashwagandha 120 Capsules",
+     "pack": "Jar",
+     "price": 5760,
+     "mrp": 6890.4,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjM0OFwvNjYzNDgtVW50aXRsZWQtZGVzaWduLTIwMjQtMDYtMjhUMjIyNjM3LXRxMG01dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "X Gold",
+     "rx": false
+    },
+    {
+     "id": "53890",
+     "name": "Now Foods Maca, 500mg, Maca Root, Lepidium meyenii, 100 Vegan Capsules, Lab Tested, Soy Free, Vegetarian, Gluten Free, Non GMO",
+     "pack": "Box",
+     "price": 2023,
+     "mrp": 2450,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNTNcLzUzODkwLU5vdy1Gb29kcy1NYWNhLTUwMG1nLU1hY2EtUm9vdC1MZXBpZGl1bS1tZXllbmlpLTEwMC1WZWdhbi1DYXBzdWxlcy1MYWItVGVzdGVkLVNveS1GcmVlLVZlZ2V0YXJpYW4tR2x1dGVuLUZyZWUtTm9uLUdNTy01MDBtZy16c3BsLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Now Foods",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "73621",
+     "name": "Nutravita Black Maca Root Complex 180 Caps",
+     "pack": "1's Pack",
+     "price": 4245,
+     "mrp": 4290,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MzYyMVwvNzM2MjEtQjA4OUMxRkw1Mi0zaWkzcncud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nutravita",
+     "rx": false
+    },
+    {
+     "id": "66798",
+     "name": "Force Factor Black Maca Root 1000mg 90 Capsules",
+     "pack": "90 Capsules",
+     "price": 4100,
+     "mrp": 5990,
+     "disc": 32,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82Njc5OFwvNjY3OTgtMS16cXdxYWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Force Factor",
+     "rx": false
+    },
+    {
+     "id": "85627",
+     "name": "X Gold Tongkat Ali Fadogia Black Maca - 1,700mg - 120 Capsules",
+     "pack": "120 Capsules",
+     "price": 5841,
+     "mrp": 6490,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NTYyN1wvODU2MjctTWFsaWhhLTUxLTBpNWl3aC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "X Gold",
+     "rx": false
+    },
+    {
+     "id": "69395",
+     "name": "NOW Foods Supplements, Maca 750 mg Raw, Reproductive Health*, 90 Veg Capsules",
+     "pack": "90 Capsules",
+     "price": 3448,
+     "mrp": 3490,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTM5NVwvNjkzOTUtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMDktMTJUMTIyODQ5LXQxN2Yybi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Now Foods",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Forever Glow with Collagen",
+   "tint": false,
+   "products": [
+    {
+     "id": "71090",
+     "name": "Manee Gluta Collagen Juice 1 packet 30 pcs (Made In Thailand)",
+     "pack": "30's Pack",
+     "price": 1530,
+     "mrp": 1590,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTA5MFwvNzEwOTAtTWFuZWUtR2x1dGEtQ29sbGFnZW4tSnVpY2UtMS1wYWNrZXQtMzAtcGNzLU1hZGUtSW4tVGhhaWxhbmQtczIxOTV1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Manee",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 13
+    },
+    {
+     "id": "84669",
+     "name": "Neocell Collagen Bio-Peptides Grassfed, 10 oz (283 g) Powder",
+     "pack": "1's Jar",
+     "price": 6705,
+     "mrp": 7450,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDY2OVwvODQ2NjktVW50aXRsZWQtZGVzaWduLTIwMjUtMDktMjFUMTIyNzA1LWQ4Mnc2ai5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Neocell",
+     "rx": false
+    },
+    {
+     "id": "51983",
+     "name": "NeoCell Super Collagen Peptides with Vitamin C & Biotin 180 Tablets",
+     "pack": "Box",
+     "price": 3259.8,
+     "mrp": 3650.4,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTk4M1wvNTE5ODMtTWFsaWhhLTM4LWN5NWw0dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Neocell",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "61109",
+     "name": "NeoCell Marine Collagen Peptides with Hyaluronic Acid 120 Capsules",
+     "pack": "Box",
+     "price": 3720,
+     "mrp": 4389.6,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTEwOVwvNjExMDktTmVvQ2VsbC1NYXJpbmUtQ29sbGFnZW4tUGVwdGlkZXMtd2l0aC1IeWFsdXJvbmljLUFjaWQtMTIwLUNhcHN1bGVzLTItcXBwdm1mLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Neocell",
+     "rx": false
+    },
+    {
+     "id": "51669",
+     "name": "NeoCell Super Collagen 270 Tablet",
+     "pack": "Box",
+     "price": 4400,
+     "mrp": 4989.6,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTY2OVwvNTE2NjktTmVvQ2VsbC1TdXBlci1Db2xsYWdlbi0yNzAtVGFibGV0LTItdzI0YzBsLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Neocell",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "58890",
+     "name": "Gluta Berry 200000mg Juice 15gm",
+     "pack": "10's Pack",
+     "price": 726,
+     "mrp": 850,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81ODg5MFwvNTg4OTAtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMTEtMjZUMTYxNTQ4LXp4NjJ0bi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "61114",
+     "name": "Neocell Collagen Beauty Bulider 150 Tablets",
+     "pack": "Box",
+     "price": 4099.5,
+     "mrp": 4500,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTExNFwvNjExMTQtTmVvY2VsbC1Db2xsYWdlbi1CZWF1dHktQnVsaWRlci0xNTAtVGFibGV0cy1jb3B5LXB0Y3R4Yi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Neocell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "78020",
+     "name": "Carlyle Collagen Peptides 6000mg Type 1&3 120 Caplets",
+     "pack": "Box",
+     "price": 3140.4,
+     "mrp": 3489.6,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83ODAyMFwvNzgwMjAtQ29sbGFnZW4tUGVwdGlkZXMtNjAwMC1tZy0xMjAtQ2FwbGV0cy1UeXBlLTEtYW5kLTMtYnktQ2FybHlsZV9iNjZkZTRlMi01NDM0LTQ1NmItYWFjNy1iMDQzMTliMTA4ZjgtbWc4N3ZuLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Carlyle Nutritionals LLC",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Applied Nutrition",
+     "tagline": "Sports and gym nutrition",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MzM0LzY2MzM0LTY2MzM0LW1yY2kxZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY2MzI3LzY2MzI3LU1hbGloYS0zMS11anBmcWQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMzMzLzgxMzMzLTMtcmdyMWVhLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Whey Labs",
+     "tagline": "Protein for daily training",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg1MTIyLzg1MTIyLVRhaXNpci04MDA4MDBweC0zcmpkcGMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "NatureBell",
+     "tagline": "Herbal and beauty supplements",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzUxOTg0LzUxOTg0LTItNTFuYXk4LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY4NjUyLzY4NjUyLU5hdHVyZWJlbGwtTWFnbmVzaXVtLUdseWNpbmF0ZS00MDBtZy1FbGVtZW50YWwtMjcwLUNhcHN1bGVzLXNsc3MwYi53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1MDgzLzY1MDgzLUFyb2dnYS1JbWFnZS0xNC15aW5tOWYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Nature's Bounty",
+     "tagline": "Everyday vitamins",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS80MS80MTY5NS0yOS1tZzdoamYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1NzY5LzM1NzY5LU1hbGloYS0yMi1mOGgyeXUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNzgzLzcxNzgzLTEtMjAyNi0xMS0yOVQxNjExNDgtdDB0Y2c5LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Now Foods",
+     "tagline": "Natural vitamins and minerals",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU4MzMxLzU4MzMxLU5vdy1Gb29kcy1PbWVnYS0zLTEwMC1Tb2Z0Z2Vscy05ZTA0czYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI1NTEwLzI1NTEwLU1hbGloYS04LWh0NTdjcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMTU0LzgyMTU0LVRhaXNpci04MDA4MDBweC0wZG0wYWMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Piping Rock Health Products",
+     "tagline": "Value wellness essentials",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY1MTQ2LzY1MTQ2LVBpcGluZy1Sb2NrLUwtVGhlYW5pbmUtMjAwbWctMS1qZG5wbmouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY0MTE0LzY0MTE0LU1lbGF0b25pbi0xMG1nLTEyMC1UYWJsZXRzLVNsZWVwLVN1cHBsZW1lbnQtTm9uLUdNTy1HbHV0ZW4tRnJlZS1CeS1QaXBpbmctUm9ja180ZmE2ZGQ0Yi02OTk2LTQ2OTAtYmIyNS02MGFmYmJlNTdhYzEtNXF2NGgzLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3NTk1LzU3NTk1LVVudGl0bGVkLWRlc2lnbi1tODg4aDYucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+     ]
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Healthy Weight Journey",
+   "tint": false,
+   "products": [
+    {
+     "id": "36282",
+     "name": "Max Slim 7Days Weight Loss for Male & Female 30 Capsules",
+     "pack": "Box",
+     "price": 840,
+     "mrp": 849.9,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNjI4MlwvMzYyODItTWF4LVNsaW0tNy1EYXlzLVdlaWdodC1Mb3NzLU1hbGUtRmVtYWxlLW16c2k5di53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Jp Natural Cosmetic Co Ltd",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 31
+    },
+    {
+     "id": "84781",
+     "name": "MIKEO Fiber XS Dietary Supplement Probiotic (30 Sachets)",
+     "pack": "1's Pack",
+     "price": 1364,
+     "mrp": 1550,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDc4MVwvODQ3ODEtMS0yMDI1LTExLTI2VDEyMDk1MC00a28yN3EuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "MIKEO",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "77793",
+     "name": "Natural Herbal Abdomen Slim Belly Slimming Weight Loss Diet Pills 30 Capsules 100 % Natural Extracts",
+     "pack": "Box",
+     "price": 960,
+     "mrp": 960,
+     "disc": 0,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83Nzc5M1wvNzc3OTMtNXR1cmFsLUhlcmJhbC1BYmRvbWVuLVNsaW0tQmVsbHktU2xpbW1pbmctV2VpZ2h0LUxvc3MtRGlldC1QaWxscy0zMC1DYXBzdWxlcy0xMDAtTmF0dXJhbC1FeHRyYWN0cy1sZ3Z2aGcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "52739",
+     "name": "Detoxi Slim Fast Slimming 30 Capsules",
+     "pack": "Box",
+     "price": 759,
+     "mrp": 950.1,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MjczOVwvNTI3MzktRGV0b3hpLVNsaW0tY29weS1jZ3h1MG0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "No Brand",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 4
+    },
+    {
+     "id": "52995",
+     "name": "Maxi Doomz Anti-Aging & Whitening Active",
+     "pack": "Box",
+     "price": 792,
+     "mrp": 950.1,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Mjk5NVwvNTI5OTUtTUF4aS1Eb29tei1jb3B5LWEzNWpxbS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "59607",
+     "name": "Nutrex Research Lipo6 Black Intense Ultra Concentrate Thermogenic Belly Fat Burner for Men and Women 60 Diet Pills",
+     "pack": "Box",
+     "price": 2580,
+     "mrp": 2989.8,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81OTYwN1wvNTk2MDctTnV0cmV4LVJlc2VhcmNoLUxpcG82LUJsYWNrLUludGVuc2UtVWx0cmEtQ29uY2VudHJhdGUtVGhlcm1vZ2VuaWMtQmVsbHktRmF0LUJ1cm5lci1mb3ItTWVuLWFuZC1Xb21lbi02MC1EaWV0LVBpbGxzLWNvcHktcXI1bW5qLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nutrex Research Inc.",
+     "rx": false
+    },
+    {
+     "id": "69319",
+     "name": "Force Factor ProbioSlim + Prebiotic Fiber Weight Loss Supplement for Women and Men 120 Count",
+     "pack": "120 Capsules",
+     "price": 3080,
+     "mrp": 3990,
+     "disc": 23,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTMxOVwvNjkzMTktSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMDktMTFUMTA0MjA3LWYwNG1jYS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Force Factor",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "75409",
+     "name": "Salix",
+     "pack": "Box",
+     "price": 427.5,
+     "mrp": 450,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTQwOVwvNzU0MDktc2FsaXgtZzV0ZWUzLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Genial Unani Laboratories",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "title": "Highlighted Categories",
+   "items": [
+    "Biotin",
+    "Men's Fertility Support",
+    "Minarel",
+    "Vitamin",
+    "Food Supplement"
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Minarel",
+   "tint": false,
+   "products": [
+    {
+     "id": "51984",
+     "name": "Naturebell Magnesium Glycinate 500mg 240 Capsules",
+     "pack": "Box",
+     "price": 4888.8,
+     "mrp": 5491.2,
+     "disc": 11,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTk4NFwvNTE5ODQtMi01MW5heTgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "NatureBell",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 3
+    },
+    {
+     "id": "71581",
+     "name": "Doctor’s Best High Absorption Magnesium Glycinate Lysinate 120 Tablets",
+     "pack": "Bottle",
+     "price": 3450,
+     "mrp": 3990,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MTU4MVwvNzE1ODEtSEFWQVNVLU5VVFJJVElPTi0xLTIwMjQtMTAtMjlUMTc1OTM0LW54eGFqdS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Doctor's Best",
+     "rx": false,
+     "rating": 5,
+     "reviews": 11
+    },
+    {
+     "id": "54998",
+     "name": "Nature's Bounty Magnesium Glycinate 240mg 180 Capsules",
+     "pack": "Box",
+     "price": 4226.4,
+     "mrp": 4449.6,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDk5OFwvNTQ5OTgtNTQ5OTgtbWtrazdpLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature's Bounty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "54403",
+     "name": "Holland & Barrett Calcium + Magnesium, Zinc & Vitamin D 120 Tablets",
+     "pack": "Box",
+     "price": 1870,
+     "mrp": 2040,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDQwM1wvNTQ0MDMtMDQ2OTY0X0Etb3Z5ZjZwLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Holland & Barrett",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "61419",
+     "name": "Vitabiotics Osteocare Calcium 800mg with Vitamin D3,Magnesium and Zinc 90 Tablets",
+     "pack": "Box",
+     "price": 2310,
+     "mrp": 2549.7,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTQxOVwvNjE0MTktTWFsaWhhLTEtMWU2dTR0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vitabiotics",
+     "rx": false,
+     "rating": 5,
+     "reviews": 4
+    },
+    {
+     "id": "68652",
+     "name": "Naturebell Magnesium Glycinate 400mg (Elemental) 270 Capsules",
+     "pack": "270 Capsules",
+     "price": 4600,
+     "mrp": 5490,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODY1MlwvNjg2NTItTmF0dXJlYmVsbC1NYWduZXNpdW0tR2x5Y2luYXRlLTQwMG1nLUVsZW1lbnRhbC0yNzAtQ2Fwc3VsZXMtc2xzczBiLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "NatureBell",
+     "rx": false,
+     "rating": 4.3,
+     "reviews": 4
+    },
+    {
+     "id": "61421",
+     "name": "Nature's Bounty Gentle Iron 28gm 90 Capsules",
+     "pack": "Box",
+     "price": 1584,
+     "mrp": 1759.5,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTQyMVwvNjE0MjEtTmF0dXJlLXMtQm91bnR5LUdlbnRsZS1Jcm9uLTI4LW1nLUlyb24tR2x5Y2luYXRlLTkwY3RfMDJlODUwMzMtZjlkMi00ZWE1LWJiNmUtY2I0Y2RhOTkxYTBlLWN1Zzh0eC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nature's Bounty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "35829",
+     "name": "Nature's Bounty Zinc 50mg 100 Tablets",
+     "pack": "Box",
+     "price": 1658,
+     "mrp": 1950,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNTgyOVwvMzU4MjktTmF0dXJlLXMtQm91bnR5LVppbmMtNTBtZy0xMDAtVGFibGV0cy1jb3B5LWptcjdveS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nature's Bounty",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Immunity Supplements",
+   "tint": false,
+   "products": [
+    {
+     "id": "74902",
+     "name": "Neurotone",
+     "pack": "Box",
+     "price": 1567.5,
+     "mrp": 1650,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NDkwMlwvNzQ5MDItTmV1cm9Ub25lLWdzNjRzaC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "No Brand",
+     "rx": false
+    },
+    {
+     "id": "58634",
+     "name": "Now MK-7 Vitamin K-2 100mcg 60 Capsules",
+     "pack": "Box",
+     "price": 2880,
+     "mrp": 3090,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvNThcLzU4NjM0LU5vdy1NSy03LVZpdGFtaW4tSy0yLTEwMG1jZy02MC1DYXBzdWxlcy0xMDBtY2ctdGEwdC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Now Foods",
+     "rx": false
+    },
+    {
+     "id": "69376",
+     "name": "NOW L-Tyrosine 500mg Neurotransmitter Support 120 Capsules",
+     "pack": "Box",
+     "price": 2750,
+     "mrp": 3648,
+     "disc": 25,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82OTM3NlwvNjkzNzYtTWFsaWhhLTIyLW4zcGNobS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Now Foods",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "64192",
+     "name": "NOW Supplements, Zinc (Zinc Gluconate) 50 mg, Supports Enzyme Functions*, Immune Support*, 100 Tablets",
+     "pack": "1's Pack",
+     "price": 1790,
+     "mrp": 1990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDE5MlwvNjQxOTItNjQxOTItY29weS1nMjN5Y2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Now Foods",
+     "rx": false
+    },
+    {
+     "id": "29181",
+     "name": "Goli Nutrition Ashwagandha Gummies, Mixed Berry Flavor, 60 Count, Stress Supplement",
+     "pack": "Box",
+     "price": 3840,
+     "mrp": 3999.6,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yOTE4MVwvMjkxODEtR29saS1OdXRyaXRpb24tQXNod2FnYW5kaGEtR3VtbWllcy1jb3B5LWUydjc5dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Goli Nutrition",
+     "rx": false,
+     "rating": 4.5,
+     "reviews": 2
+    },
+    {
+     "id": "75341",
+     "name": "Applied Nutrition Ashwagandha KSM-66 60 Capsules",
+     "pack": "Box",
+     "price": 2145,
+     "mrp": 3850.2,
+     "disc": 44,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTM0MVwvNzUzNDEtMS0zLWRub2V2Ni5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Applied Nutrition",
+     "rx": false
+    },
+    {
+     "id": "66329",
+     "name": "Warrior Omega 1000mg (2 Month Supply)",
+     "pack": "Box",
+     "price": 1430,
+     "mrp": 1950,
+     "disc": 27,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NjMyOVwvNjYzMjktVW50aXRsZWQtZGVzaWduLTc4LXZieDloZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Warrior",
+     "rx": false
+    },
+    {
+     "id": "72244",
+     "name": "Nature Made Vitamin-C 500mg Dietary Supplement for Immune Support 100 Tablets",
+     "pack": "Bottle",
+     "price": 1931,
+     "mrp": 1950,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MjI0NFwvNzIyNDQtTmF0dXJlLU1hZGUtVml0YW1pbi1DLTUwMC1tZy1EaWV0YXJ5LVN1cHBsZW1lbnQtZm9yLUltbXVuZS1TdXBwb3J0LTEwMC1UYWJsZXRzLTEwMC1EYXktU3VwcGx5X2JjMzNjNDM5LTBjZTgtNDI1Yi1iMzJjLWU1NzE1Yzc4NjMxOC1mZ3VrZjIud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Nature Made",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Biotin",
+   "tint": false,
+   "products": [
+    {
+     "id": "34226",
+     "name": "Bio plus",
+     "pack": "Box",
+     "price": 810,
+     "mrp": 870,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNDIyNlwvMzQyMjYtQmlvLVBsdXMtY29weS13dWJ0MWcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Jupiter Healthcare",
+     "rx": false,
+     "rating": 5,
+     "reviews": 10
+    },
+    {
+     "id": "35769",
+     "name": "Nature's Bounty Biotin Supports Healthy Hair Skin Nails 10000mcg 120 Capsules",
+     "pack": "Box",
+     "price": 2090,
+     "mrp": 2550,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNTc2OVwvMzU3NjktTWFsaWhhLTIyLWY4aDJ5dS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nature's Bounty",
+     "rx": false,
+     "rating": 4.7,
+     "reviews": 9
+    },
+    {
+     "id": "53769",
+     "name": "Nature's Bounty Biotin 1000mcg 100 Capsules",
+     "pack": "Box",
+     "price": 1600,
+     "mrp": 1900,
+     "disc": 16,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Mzc2OVwvNTM3NjktVGFpc2lyLTgwMDgwMHB4LTNkN2RwaS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Nature's Bounty",
+     "rx": false,
+     "rating": 4.1,
+     "reviews": 8
+    },
+    {
+     "id": "53763",
+     "name": "Nature's Bounty Biotin 5000mcg 150 Capsules Supports Healthy Hair Skin Nails",
+     "pack": "Box",
+     "price": 2430,
+     "mrp": 2589,
+     "disc": 6,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Mzc2M1wvNTM3NjMtNzFZZzlMZC1PaUwtcmxlN2lhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature's Bounty",
+     "rx": false,
+     "rating": 5,
+     "reviews": 5
+    },
+    {
+     "id": "54993",
+     "name": "Puritan's Pride Biotin 5000mcg 60 Capsules",
+     "pack": "Box",
+     "price": 1260,
+     "mrp": 1399.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDk5M1wvNTQ5OTMtSEFWQVNVLU5VVFJJVElPTi0xLTUtbHIwNTVkLnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Puritan's Pride",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "53762",
+     "name": "Nature's Bounty Biotin 5000mcg 72 Capsules Supports Healthy Hair Skin Nails",
+     "pack": "Box",
+     "price": 1485,
+     "mrp": 1789.92,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81Mzc2MlwvNTM3NjItNzEwMC1EaXZESEwteWs3emxoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature's Bounty",
+     "rx": false
+    },
+    {
+     "id": "40031",
+     "name": "Biomax Tablet 30's",
+     "pack": "Box",
+     "price": 2204.7,
+     "mrp": 2449.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MDAzMVwvNDAwMzEtQmlvbWF4LWNvcHktejBseTE4LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Bio-Aid International",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "35825",
+     "name": "Spring Valley Biotin 5000mcg 120 Capsules",
+     "pack": "Box",
+     "price": 1540,
+     "mrp": 1800,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNTgyNVwvMzU4MjUtU3ByaW5nLVZhbGxleS1CaW90aW4tNTAwMG1jZy0xMjAtQ2Fwc3VsZXMtY29weS01MnA5YmMud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Spring Valley",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "94419",
+     "name": "Carlyle Citicoline CDP Choline 500mg 120 Capsules",
+     "pack": "120 Capsules",
+     "price": 3450,
+     "mrp": 3990,
+     "disc": 14,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk0NDE5Lzk0NDE5LTktenQ3b2d2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Carlyle Nutritionals LLC",
+     "rx": false
+    },
+    {
+     "id": "67423",
+     "name": "Piping Rock Authentic Korean Panax Ginseng 1500mg – 90 Capsules",
+     "pack": "Box",
+     "price": 3240,
+     "mrp": 3549.6,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzY3NDIzLzY3NDIzLVBpcGluZy1Sb2NrLUtvcmVhbi1QYW5heC1HaW5zZW5nLTE1MDBtZy05MC1DYXBzdWxlcy1jb3B5LTdheTZvay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Piping Rock Health Products, LLC",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "97969",
+     "name": "Earth Collagen C Jelly Acai Berry Flavour 70g (10g × 7 Sachets)",
+     "pack": "70g",
+     "price": 425,
+     "mrp": 500,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzk3OTY5Lzk3OTY5LVNhZG9lci00Ny1ubGI3czUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "EARTH",
+     "rx": false
+    },
+    {
+     "id": "72359",
+     "name": "Himalaya Shilajit 100% Pure Himalayan Shilajit 60 Capsules",
+     "pack": "1's Pack",
+     "price": 2080.5,
+     "mrp": 2190,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyMzU5LzcyMzU5LUhBVkFTVS1OVVRSSVRJT04tMS0yMDI0LTExLTExVDE1Mjk0Ni1xbmprdncucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya",
+     "rx": false,
+     "rating": 4.4,
+     "reviews": 5
+    },
+    {
+     "id": "90170",
+     "name": "NOW Foods B-2 Riboflavin Energy Production 100mg 100 Capsules",
+     "pack": "100 Capsules",
+     "price": 1890.5,
+     "mrp": 1990,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkwMTcwLzkwMTcwLTUtc3Z6MW1vLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Now Foods",
+     "rx": false
+    },
+    {
+     "id": "84675",
+     "name": "Himalaya Shilajit Gold 20 Capsules",
+     "pack": "1's Bottle",
+     "price": 1890,
+     "mrp": 2100,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg0Njc1Lzg0Njc1LVVudGl0bGVkLWRlc2lnbi0yMDI1LTA5LTIxVDEzMTg0OS1qbGpoZW0ucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya",
+     "rx": false
+    },
+    {
+     "id": "35182",
+     "name": "Himalaya Ashwagandha 60 Tablets",
+     "pack": "Box",
+     "price": 720,
+     "mrp": 790.2,
+     "disc": 9,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM1MTgyLzM1MTgyLVVudGl0bGVkLWRlc2lnbi0yMDI1LTA4LTEyVDExMTU0Ny1xd2NzOWUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Himalaya",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 27
+    },
+    {
+     "id": "80324",
+     "name": "NOW Double Strength Taurine 1000mg 100 Capsules",
+     "pack": "100 Capsules",
+     "price": 3591,
+     "mrp": 3990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgwMzI0LzgwMzI0LTcxRFJSdlhFZjdMLTNtYjJ5cy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Now Foods",
+     "rx": false
+    },
+    {
+     "id": "70688",
+     "name": "NatureBell CoQ10 400mg with Omega-3 Fatty Acids, 240 Capsules",
+     "pack": "240 Capsules",
+     "price": 8065,
+     "mrp": 8490,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwNjg4LzcwNjg4LUhBVkFTVS1OVVRSSVRJT04tMS0yMDI0LTEwLTE0VDEyNDcwNi04MnpiMmgucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "NatureBell",
+     "rx": false
+    },
+    {
+     "id": "82091",
+     "name": "APLB Glutathione Niacinamide Beauty Tablet 500mg 30 Tablets",
+     "pack": "1's Bottle",
+     "price": 930,
+     "mrp": 1100,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMDkxLzgyMDkxLVVudGl0bGVkLWRlc2lnbi04OC14a245cWcucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "APLB",
+     "rx": false,
+     "rating": 4.9,
+     "reviews": 20
+    },
+    {
+     "id": "82090",
+     "name": "APLB Retinol Vitamin C Vitamin E Beauty 30 Tablets",
+     "pack": "1's Bottle",
+     "price": 930,
+     "mrp": 1100,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMDkwLzgyMDkwLVVudGl0bGVkLWRlc2lnbi04Ny12ZnljNWoucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "APLB",
+     "rx": false,
+     "rating": 4,
+     "reviews": 2
+    },
+    {
+     "id": "38404",
+     "name": "Applied Nutrition Sex Bomb for Him 120 Capsules",
+     "pack": "Box",
+     "price": 2899.2,
+     "mrp": 3489.6,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM4NDA0LzM4NDA0LUFwcGxpZWQtTnV0cml0aW9uLVNleC1Cb21iLWZvci1IaW0tMTIwLUNhcHN1bGVzLWNvcHktcHczZXZwLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Applied Nutrition",
+     "rx": false
+    },
+    {
+     "id": "82087",
+     "name": "APLB Collagen Peptide Beauty Tablet 500mg 30 tablets",
+     "pack": "1's Bottle",
+     "price": 930,
+     "mrp": 1100,
+     "disc": 15,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgyMDg3LzgyMDg3LU1hbGloYS00LTFjZW9rdS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "APLB",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "81646",
+     "name": "Vip Biomanix 60 Capsules",
+     "pack": "1's Bottle",
+     "price": 2250,
+     "mrp": 2500,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxNjQ2LzgxNjQ2LVZpcC1CaW9tYW5peC02MC1DYXBzdWxlcy1wM2RnYXQud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Biolabs",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "92351",
+     "name": "NOW Foods Supplements Slippery Elm 400mg 100 Capsules",
+     "pack": "400mg",
+     "price": 2700,
+     "mrp": 3000,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzkyMzUxLzkyMzUxLTEtNjctb2FuMnZxLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Now Foods",
+     "rx": false
+    },
+    {
+     "id": "44850",
+     "name": "Puritan’s Pride Vitamin D3 50 mcg (2000 IU) 100 Capsules",
+     "pack": "Box",
+     "price": 2241,
+     "mrp": 2490,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ0ODUwLzQ0ODUwLTcxSHFZOVVpN0tMLXFyNmdjZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Puritan's Pride",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "25510",
+     "name": "NOW Vitamin D3 & K2 120 Capsules",
+     "pack": "Box",
+     "price": 2640,
+     "mrp": 2989.2,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI1NTEwLzI1NTEwLU1hbGloYS04LWh0NTdjcS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Now Foods",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "54933",
+     "name": "HERBS Mushroom Moringa",
+     "pack": "Box",
+     "price": 660,
+     "mrp": 799.8,
+     "disc": 17,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZS81NC81NDkzMy1NdXNocm9vbS1Nb3JpbmdhLXM1c21iZy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Herbs",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "89225",
+     "name": "Revital H Multivitamin for Women with Natural Ginseng,Essential Vitamins & Minerals (30 Tablets)",
+     "pack": "Box",
+     "price": 1048.5,
+     "mrp": 1164.9,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg5MjI1Lzg5MjI1LVJldml0YWwtSC1NdWx0aXZpdGFtaW4tZm9yLVdvbWVuLXdpdGgtTmF0dXJhbC1HaW5zZW5nLUVzc2VudGlhbC1WaXRhbWlucy1NaW5lcmFscy0zMC1UYWJsZXRzLTZrZDdvYy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "REVITAL",
+     "rx": false
+    },
+    {
+     "id": "41714",
+     "name": "Vitabiotics Wellman Original 30 Tablets",
+     "pack": "Box",
+     "price": 1710,
+     "mrp": 1899.9,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQxNzE0LzQxNzE0LVZpdGFiaW90aWNzLVdlbGxtYW4tT3JpZ2luYWwtMzAtVGFibGV0cy1jb3B5LWVuamoyNy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Vitabiotics",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 5
+    },
+    {
+     "id": "85615",
+     "name": "Youtheory Marine Collagen 2500mg - 160 Tablets",
+     "pack": "160 Tablets",
+     "price": 4041,
+     "mrp": 4490,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzg1NjE1Lzg1NjE1LVlvdXRoZW9yeS1NYXJpbmUtQ29sbGFnZW4tMi01MDAtbWctMTYwLVRhYmxldHMtNXRjOWJ1LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Youtheory",
+     "rx": false
+    },
+    {
+     "id": "70997",
+     "name": "Active White L-Glutathione Skin Whitener 60 Capsules",
+     "pack": "60 Capsules",
+     "price": 2590,
+     "mrp": 3400,
+     "disc": 24,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwOTk3LzcwOTk3LUFjdGl2ZS1XaGl0ZS1MLUdsdXRhdGhpb25lLVNraW4tV2hpdGVuZXItNjAtQ2Fwc3VsZXMtMTBxZmU3LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Active",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 6
+    },
+    {
+     "id": "70373",
+     "name": "21st Century Magnesium 250mg 110 Tablets",
+     "pack": "110 Tablets",
+     "price": 1791,
+     "mrp": 1990,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcwMzczLzcwMzczLTIyNzEzX2xibF9tYWduZXNpdW1fMjUwbWdfdGJfMTEwXzA1MjRfZi10cjZjN3YucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "21st Century",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "72244",
+     "name": "Nature Made Vitamin-C 500mg Dietary Supplement for Immune Support 100 Tablets",
+     "pack": "Bottle",
+     "price": 1931,
+     "mrp": 1950,
+     "disc": 1,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcyMjQ0LzcyMjQ0LU5hdHVyZS1NYWRlLVZpdGFtaW4tQy01MDAtbWctRGlldGFyeS1TdXBwbGVtZW50LWZvci1JbW11bmUtU3VwcG9ydC0xMDAtVGFibGV0cy0xMDAtRGF5LVN1cHBseV9iYzMzYzQzOS0wY2U4LTQyNWItYjMyYy1lNTcxNWM3ODYzMTgtZmd1a2YyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Nature Made",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "About Supplements",
+   "paragraphs": [
+    "Find vitamins, minerals, protein, collagen, probiotics and herbal supplements for every stage of life, all in one place.",
+    "Supplements support a balanced diet; they do not replace it. Check the label for dosage and talk to a doctor if you are pregnant, nursing or taking other medicines."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the supplements genuine?",
+     "a": "We source from authorised importers and distributors, and every product shows its brand and pack size."
+    },
+    {
+     "q": "Do I need a prescription for supplements?",
+     "a": "Most supplements do not need one. Products that do are marked Rx and ask for a prescription at checkout."
+    },
+    {
+     "q": "How do I choose the right supplement?",
+     "a": "Start with your goal, read the label, and ask our doctors through the Doctor tab if you are unsure."
+    },
+    {
+     "q": "How should I store supplements?",
+     "a": "Keep them in a cool, dry place away from sunlight, with the lid tightly closed and out of reach of children."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1109 @@
+{
+ "key": "medicine",
+ "title": "Medicines",
+ "banner": {
+  "headline": "Save up to 10% on every medicine",
+  "sub": "Genuine medicines from licensed pharmacies, delivered to your door. Upload a prescription and we handle the rest.",
+  "tone": "green"
+ },
+ "sections": [
+  {
+   "type": "shelf",
+   "title": "Doctor Guided Medicine",
+   "tint": false,
+   "products": [
+    {
+     "id": "24403",
+     "name": "Ketozol Shampoo",
+     "strength": "2%",
+     "pack": "100ml bot",
+     "price": 207,
+     "mrp": 230,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNDQwM1wvMjQ0MDMta2V0b3pvbC0xMDBtbC1jb3B5LXFmd3h0dS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Aristopharma Limited",
+     "rx": true
+    },
+    {
+     "id": "75653",
+     "name": "Dancel Shampoo 120ml",
+     "pack": "120ml bot",
+     "price": 285,
+     "mrp": 300,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTY1M1wvNzU2NTMtZGFuY2VsLTEyMG1sLW1qMWpvOS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Incepta Pharmaceuticals Ltd.",
+     "rx": true,
+     "rating": 5,
+     "reviews": 17
+    },
+    {
+     "id": "17335",
+     "name": "Sergel 20",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 72,
+     "mrp": 80,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNzMzNVwvMTczMzUtU2VyZ2VsLWRwMmR1Ni5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Healthcare Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "6208",
+     "name": "Ecosprin 75",
+     "strength": "75mg",
+     "pack": "Strip",
+     "price": 10.08,
+     "mrp": 11.2,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjA4XC82MjA4LUVjb3NwcmluLTc1LXhoM3hlNy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The ACME Laboratories Ltd.",
+     "rx": true
+    },
+    {
+     "id": "12014",
+     "name": "Monas 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 237.45,
+     "mrp": 262.5,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjAxNFwvMTIwMTQtbW9uYXMtMTBtZy0xZnoydTAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "The ACME Laboratories Ltd.",
+     "rx": true
+    },
+    {
+     "id": "7546",
+     "name": "Fexo 120",
+     "strength": "120mg",
+     "pack": "Strip",
+     "price": 81.4,
+     "mrp": 90,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTQ2XC83NTQ2LUZleG8tMTIwLTg3cTZsdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "11265",
+     "name": "Maxpro 20 Capsule",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 91,
+     "mrp": 98,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTI2NVwvMTEyNjUtTWF4cHJvLTF1NmlnZS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Renata Limited",
+     "rx": true
+    },
+    {
+     "id": "1800",
+     "name": "Atova 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 162.75,
+     "mrp": 180,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xODAwXC8xODAwLUF0b3ZhLTEwLXp1Y296ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Dengue Prevention & Care",
+   "tint": false,
+   "products": [
+    {
+     "id": "12474",
+     "name": "Napa 500",
+     "strength": "500mg",
+     "pack": "Strip",
+     "price": 10.8,
+     "mrp": 12,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjQ3NFwvMTI0NzQtTmFwYS05am5kNnQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "81494",
+     "name": "Ace 500 Suppository",
+     "strength": "500mg",
+     "pack": "Strip",
+     "price": 45,
+     "mrp": 50,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTQ5NFwvODE0OTQtQWNlLTUwMC1TdXBwb3NpdG9yeS1kYXJ2YTUud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": false
+    },
+    {
+     "id": "16235",
+     "name": "Renova XR",
+     "strength": "665mg",
+     "pack": "Strip",
+     "price": 18,
+     "mrp": 20,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNjIzNVwvMTYyMzUtUmVub3ZhLVhSLTY2NS1jb3B5LTNwZWVvOS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Opsonin Pharma Limited",
+     "rx": false
+    },
+    {
+     "id": "84363",
+     "name": "Emistat",
+     "strength": "8mg/4ml",
+     "pack": "Strip",
+     "price": 144,
+     "mrp": 160,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NDM2M1wvODQzNjMtRW1pc3RhdC0xMzV4eG8ud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Healthcare Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "6437",
+     "name": "Emistat",
+     "strength": "4mg/5ml",
+     "pack": "50ml bot",
+     "price": 45,
+     "mrp": 50,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NDM3XC82NDM3LWVtaXN0YXQtNTBtbC1jb3B5LWNqNGgyNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Healthcare Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "18265",
+     "name": "Tamen Turbo",
+     "strength": "65mg+500mg",
+     "pack": "Strip",
+     "price": 27,
+     "mrp": 30,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xODI2NVwvMTgyNjUtVGFtZW4tVHVyYm8tY29weS1pYnIzYnAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Eskayef",
+     "rx": false
+    },
+    {
+     "id": "12759",
+     "name": "Neosaline",
+     "strength": "10.25gm",
+     "pack": "Sachet",
+     "price": 5.7,
+     "mrp": 6,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjc1OVwvMTI3NTktTmVvc2FsaW5lLWNvcHktc251NW1lLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Eskayef",
+     "rx": false
+    },
+    {
+     "id": "87518",
+     "name": "Flamex Duo 200/500",
+     "strength": "500mg + 200mg",
+     "pack": "Strip",
+     "price": 18.7,
+     "mrp": 20.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84NzUxOFwvODc1MTgtRmxhbWV4LUR1by0yMDAtNTAwLXlkNDczdC53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "ACI Limited",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Care for Her",
+   "tint": false,
+   "products": [
+    {
+     "id": "67192",
+     "name": "Pregnancy HCG Test Midstream Strip (SmartCure)",
+     "pack": "1's Pack",
+     "price": 43.57,
+     "mrp": 120,
+     "disc": 64,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82NzE5MlwvNjcxOTItVW50aXRsZWQtZGVzaWduLTIwMjQtMDgtMjdUMTQyMTU4LTljNmh5bC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "SmartCure Limited",
+     "rx": false,
+     "rating": 4.84,
+     "reviews": 63
+    },
+    {
+     "id": "26601",
+     "name": "Femipil",
+     "pack": "Box",
+     "price": 22.64,
+     "mrp": 24.64,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjYwMVwvMjY2MDEtMjY2MDEtYnhwdTMyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Femipil",
+     "rx": false,
+     "rating": 5,
+     "reviews": 8
+    },
+    {
+     "id": "26599",
+     "name": "Femicon",
+     "pack": "Box",
+     "price": 43.12,
+     "mrp": 45.36,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjU5OVwvMjY1OTktRmVtaWNvbi1jb3B5LXZldmFqMy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SMC Enterprise Limited",
+     "rx": false,
+     "rating": 4.93,
+     "reviews": 44
+    },
+    {
+     "id": "14873",
+     "name": "Peuli 30",
+     "pack": "Box",
+     "price": 187.1,
+     "mrp": 195,
+     "disc": 4,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNDg3M1wvMTQ4NzMtUGV1bGktMzBtZy1jb3B5LXJ1ZnVzOC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Ziska Pharmaceuticals Ltd.",
+     "rx": false,
+     "rating": 5,
+     "reviews": 6
+    },
+    {
+     "id": "41690",
+     "name": "Vitabiotics Wellman Conception 30 Tablets",
+     "pack": "Box",
+     "price": 2150.7,
+     "mrp": 2389.8,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MTY5MFwvNDE2OTAtUGhvdG8taGF1a2F6LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Vitabiotics",
+     "rx": false,
+     "rating": 5,
+     "reviews": 2
+    },
+    {
+     "id": "54742",
+     "name": "Vitabiotics Pregnacare Breast-Feeding for After Pregnancy - 84 Tablets",
+     "pack": "Box",
+     "price": 3360,
+     "mrp": 4200,
+     "disc": 20,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81NDc0MlwvNTQ3NDItVml0YWJpb3RpY3MtUHJlZ25hY2FyZS1CcmVhc3QtRmVlZGluZy1mb3ItQWZ0ZXItUHJlZ25hbmN5LTg0LVRhYmxldHMtY29weS15MW93b2sud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Vitabiotics",
+     "rx": false,
+     "rating": 4,
+     "reviews": 1
+    },
+    {
+     "id": "68660",
+     "name": "NatureBell DHEA 50mg, 300 Capsules",
+     "pack": "300 Capsules",
+     "price": 4300,
+     "mrp": 5490,
+     "disc": 22,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82ODY2MFwvNjg2NjAtSEFWQVNVLU5VVFJJVElPTi0xLTQxLXh1c3pudS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "NatureBell",
+     "rx": false,
+     "rating": 5,
+     "reviews": 1
+    },
+    {
+     "id": "28809",
+     "name": "Progest 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 540,
+     "mrp": 600,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yODgwOVwvMjg4MDktUHJvZ2VzdC0xMC0xOTN0anYud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Popular Pharmaceuticals Ltd.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Diabetes Care Essentials",
+   "tint": false,
+   "products": [
+    {
+     "id": "11951",
+     "name": "Mixtard 30 Vial",
+     "strength": "100IU/ml",
+     "pack": "10ml Vial",
+     "price": 402.55,
+     "mrp": 415,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTk1MVwvMTE5NTEtbWl4dGFyZC0zMC12YWlsLWNvcHktdGludjIyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Novo Nordisk",
+     "rx": true
+    },
+    {
+     "id": "11279",
+     "name": "Maxsulin 30/70",
+     "strength": "100IU/ml",
+     "pack": "10ml Vial",
+     "price": 373.5,
+     "mrp": 415,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTI3OVwvMTEyNzktTUF4c3VsaW4tMzAtNzAtMTBtbC1jb3B5LWI4NndxOC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Incepta Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "27794",
+     "name": "Actrapid Vial",
+     "strength": "100IU/ml",
+     "pack": "10ml Vial",
+     "price": 402.55,
+     "mrp": 415,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzc5NFwvMjc3OTQtQWN0cmFwaWQtVmFpbC0xMDBpdS1jb3B5LTByMjhpNy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Novo Nordisk",
+     "rx": true
+    },
+    {
+     "id": "11954",
+     "name": "Mixtard 30 Penfill",
+     "strength": "100IU/ml",
+     "pack": "3ml Cartridge",
+     "price": 495,
+     "mrp": 510,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTk1NFwvMTE5NTQtTUF4dGFyZC0zMC1jb3B5LWNtdGc5ay5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Novo Nordisk",
+     "rx": true
+    },
+    {
+     "id": "27062",
+     "name": "Lantus Cartidge",
+     "strength": "100IU/ml",
+     "pack": "3ml Cartidge",
+     "price": 900,
+     "mrp": 982,
+     "disc": 8,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzA2MlwvMjcwNjItTEFudHVzLWNvcHktY3ljeXNoLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Synovia Pharma PLC.",
+     "rx": true
+    },
+    {
+     "id": "13283",
+     "name": "NovoMix 30 Penfill",
+     "strength": "100IU/ml",
+     "pack": "3ml Cartridge",
+     "price": 698,
+     "mrp": 720,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMzI4M1wvMTMyODMtTm92b21peC0zMC1wZW5maWxsLWNvcHktdDFzdnk5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Novo Nordisk",
+     "rx": true
+    },
+    {
+     "id": "24726",
+     "name": "NovoRapid Penfill",
+     "strength": "100IU/ml",
+     "pack": "Cartridge",
+     "price": 698,
+     "mrp": 720,
+     "disc": 3,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNDcyNlwvMjQ3MjYtTm92b1JhcGlkLXBlbi1jb3B5LTc3bXNodC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Novo Nordisk",
+     "rx": true
+    },
+    {
+     "id": "11281",
+     "name": "Maxsulin 30/70 Penset",
+     "strength": "100IU/ml",
+     "pack": "3ml Cartidge",
+     "price": 199.8,
+     "mrp": 222,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTI4MVwvMTEyODEtTUF4c3VsaW4tMzAtNzBtZy1jb3B5LTR6OXptNS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Incepta Pharmaceuticals Ltd.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Heart Health",
+   "tint": false,
+   "products": [
+    {
+     "id": "2693",
+     "name": "Bizoran 5/20",
+     "strength": "5mg+20mg",
+     "pack": "Strip",
+     "price": 181.35,
+     "mrp": 195,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjkzXC8yNjkzLTI2OTMtY29weS1rNmdxdGEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "2655",
+     "name": "Bislol 2.5",
+     "strength": "2.5mg",
+     "pack": "Strip",
+     "price": 88.62,
+     "mrp": 98,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjU1XC8yNjU1LUJpc2xvbDItcjhueHF2LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Opsonin Pharma Limited",
+     "rx": true
+    },
+    {
+     "id": "16714",
+     "name": "Rosuva 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 198,
+     "mrp": 220,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNjcxNFwvMTY3MTQtUm9zdXZhLTEwLTAtY29weS05cjA4bmIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "1800",
+     "name": "Atova 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 162.75,
+     "mrp": 180,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xODAwXC8xODAwLUF0b3ZhLTEwLXp1Y296ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "13685",
+     "name": "OMG-3",
+     "strength": "1gm",
+     "pack": "Strip",
+     "price": 99,
+     "mrp": 110,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMzY4NVwvMTM2ODUtT21nLTMtY29weS0wa3d5NG0uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Drug International Ltd.",
+     "rx": true
+    },
+    {
+     "id": "16716",
+     "name": "Rosuva 5",
+     "strength": "5mg",
+     "pack": "Strip",
+     "price": 108.5,
+     "mrp": 120,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNjcxNlwvMTY3MTYtUm9zdXZhLTUtMC1jb3B5LWc5Nzk3ZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "2656",
+     "name": "Bislol 5",
+     "strength": "5mg",
+     "pack": "Strip",
+     "price": 145.6,
+     "mrp": 161,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjU2XC8yNjU2LUJpc2xvbC01LWNvcHktZmtmeGk0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Opsonin Pharma Limited",
+     "rx": true
+    },
+    {
+     "id": "26205",
+     "name": "Amdocal 5",
+     "strength": "5mg",
+     "pack": "Strip",
+     "price": 74.12,
+     "mrp": 82.35,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjIwNVwvMjYyMDUtYW1kb2NhbC01LWNvcHktdXllNmp3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "Bone & Joint",
+   "tint": false,
+   "products": [
+    {
+     "id": "3013",
+     "name": "Calbo D",
+     "strength": "500mg+200IU",
+     "pack": "Box",
+     "price": 216.9,
+     "mrp": 240,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMDEzXC8zMDEzLUNBbGJvLUQtdGFiLWNvcHktODZucXhwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": false
+    },
+    {
+     "id": "45578",
+     "name": "Neuro B (30)",
+     "pack": "Box",
+     "price": 270,
+     "mrp": 300,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NTU3OFwvNDU1NzgtTkV1cm8tQi1jb3B5LXBtM2h5dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "20511",
+     "name": "Xinc 20",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 31.5,
+     "mrp": 35,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMDUxMVwvMjA1MTEtWGluYy0yMC1keDB1cWouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Eskayef",
+     "rx": true
+    },
+    {
+     "id": "2559",
+     "name": "Bextram GOLD (30)",
+     "pack": "Box",
+     "price": 351,
+     "mrp": 390,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJtZWRpY2luZVwvMlwvMjU1OS1CZXh0cmFtLUdPTEQtcDNqdy5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "4628",
+     "name": "Coralcal-DX",
+     "strength": "600mg+400IU",
+     "pack": "Strip",
+     "price": 190,
+     "mrp": 200,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NjI4XC80NjI4LUNvcmFsY2FsLURYLTAtY29weS02dmpmOGUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Radiant Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "12875",
+     "name": "Neurocare",
+     "pack": "Box",
+     "price": 285,
+     "mrp": 300,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjg3NVwvMTI4NzUtTmV1cm9jYXJlLWNvcHkta2QwcWd0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "20513",
+     "name": "Xinc B Tablet",
+     "pack": "Box",
+     "price": 94.5,
+     "mrp": 105,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMDUxM1wvMjA1MTMtWGluYy1CLXBvdC1jb3B5LTFleGc1eC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Eskayef",
+     "rx": true
+    },
+    {
+     "id": "33040",
+     "name": "Dicaltrol Plus",
+     "strength": "0.25mcg+252mg",
+     "pack": "Strip",
+     "price": 58.5,
+     "mrp": 65,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zMzA0MFwvMzMwNDAtZGljYWx0cm9sLVBsdXMtY29weS1vbzh2aDkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Drug International Ltd.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "shelf",
+   "title": "ENT Vital (Nose, Ear & Throat)",
+   "tint": false,
+   "products": [
+    {
+     "id": "23195",
+     "name": "Antazol 0.1%",
+     "strength": "0.10%",
+     "pack": "15ml bot",
+     "price": 18,
+     "mrp": 20,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMzE5NVwvMjMxOTUtQW50YXpvbC0wLWFiMnVldC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "1861",
+     "name": "Avaspray Nasal Spray",
+     "strength": "27.5mcg/Spray",
+     "pack": "120 Metered Sprays",
+     "price": 247.5,
+     "mrp": 275,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xODYxXC8xODYxLUF2YXNwcmF5LWNvcHktNGJ4NzcyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "437",
+     "name": "Afrin 0.05%",
+     "strength": "0.05%",
+     "pack": "10ml drop",
+     "price": 63,
+     "mrp": 70,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80MzdcLzQzNy1BZnJpbi1qeXhiZjkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Aristopharma Limited",
+     "rx": false
+    },
+    {
+     "id": "44165",
+     "name": "Norsol Drop 10ml",
+     "strength": "0.90%",
+     "pack": "10ml drop",
+     "price": 20.7,
+     "mrp": 23,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDE2NVwvNDQxNjUtbm9yc29sLXYzbWg5ci5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "OSL Pharma Limited",
+     "rx": false
+    },
+    {
+     "id": "25564",
+     "name": "Micoral Gel 15gm",
+     "strength": "2%",
+     "pack": "15gm tube",
+     "price": 81,
+     "mrp": 90,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNTU2NFwvMjU1NjQtTWljb3JhbC0xNWctY29weS1saTUyZnYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "ACI Limited",
+     "rx": true
+    },
+    {
+     "id": "12780",
+     "name": "Neotison Nasal Spray",
+     "strength": "27.5mcg/Spray",
+     "pack": "120 Metered Sprays",
+     "price": 247.5,
+     "mrp": 275,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjc4MFwvMTI3ODAtbmVvdGlzb24tY29weS1odWNmbXcuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Incepta Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "44130",
+     "name": "Bantovet-N Cream",
+     "strength": "0.1%+0.5% w/w",
+     "pack": "15gm tube",
+     "price": 31.5,
+     "mrp": 35,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDEzMFwvNDQxMzAtQmFudG92ZXQtTi1DcmVhbS1jb3B5LWlyaThvOS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "DBL Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "23563",
+     "name": "Orostar Plus 250ml",
+     "strength": "250ml",
+     "pack": "250ml bot",
+     "price": 135.41,
+     "mrp": 150.45,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMzU2M1wvMjM1NjMtT3Jvc3Rhci1QbHVzLTI1MG1sLWNvcHktZjA4OWZjLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": false
+    }
+   ]
+  },
+  {
+   "type": "brands",
+   "title": "Top Brands",
+   "brands": [
+    {
+     "name": "Incepta Pharmaceuticals Ltd.",
+     "tagline": "Trusted pharma maker",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE0MTE1LzE0MTE1LU9zYXJ0aWwtNTAtN2huaHB3LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI1OTYzLzI1OTYzLU1vbnRhaXItMTAtY29weS14cmZ2bXYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3NDIvNTc0Mi1kaXNvcGFuLTItY29weS10NzBzczMuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Beximco Pharmaceuticals Ltd.",
+     "tagline": "Trusted pharma maker",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzEyNDc0LzEyNDc0LU5hcGEtOWpuZDZ0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzM2NzM5LzM2NzM5LU5hcGEtRXh0ZW5kLTItNWJ2d2Y0LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE4MDAvMTgwMC1BdG92YS0xMC16dWNvenouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Radiant Pharmaceuticals Ltd.",
+     "tagline": "Trusted pharma maker",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ2MjgvNDYyOC1Db3JhbGNhbC1EWC0wLWNvcHktNnZqZjhlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ2MjcvNDYyNy1jb3JhbGNhbC1kLTUwMG1nLTIwMGl1LWFzcnd2dC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ==",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzcxNTIvNzE1Mi1FeGl1bS1NdXBzLTIwLTAtY29weS1lNHp5azAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+     ]
+    },
+    {
+     "name": "Square Pharmaceuticals PLC.",
+     "tagline": "Trusted pharma maker",
+     "imgs": [
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1NDYvNzU0Ni1GZXhvLTEyMC04N3E2bHQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE3MTYwLzE3MTYwLVNlY2xvLTIwLTAtY29weS04anZ6b2ouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0=",
+      "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE2NzE0LzE2NzE0LVJvc3V2YS0xMC0wLWNvcHktOXIwOG5iLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tiles",
+   "title": "General Conditions",
+   "tiles": [
+    {
+     "name": "Vitamin, Mineral & Nutritional Deficiency",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzYxMjMvNjEyMy1FLWNhcC00MDAtazkwcGwyLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Gastrointestinal System",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE3MzM1LzE3MzM1LVNlcmdlbC1kcDJkdTYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Respiratory System",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzEyMDE0LzEyMDE0LW1vbmFzLTEwbWctMWZ6MnUwLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Dermatological Preparations",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE5MjU5LzE5MjU5LVRydWdhaW4tNjBtbC1jb3B5LWN1MTFhYS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "E.N.T Preparations",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzIzMTk1LzIzMTk1LUFudGF6b2wtMC1hYjJ1ZXQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Allergy & Immune System",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzc1NDYvNzU0Ni1GZXhvLTEyMC04N3E2bHQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Endocrine & Metabolic System",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzQ1NDAvNDU0MC1Db21ldC01MDAtMC1jb3B5LWZyYnYyei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozMDAsImhlaWdodCI6MzAwLCJmaXQiOiJvdXRzaWRlIn19fQ=="
+    },
+    {
+     "name": "Asthma & Prophylaxis",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzI2MDgzLzI2MDgzLU1vbnRlbGEtMTAtZzVpeXl6LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    },
+    {
+     "name": "Anemia & Other Blood Disorders",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzgxMzIvODEzMi1mb2xpc29uLTUtY29weS0xcmp1cW4uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Cardiovascular System",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzE4MDAvMTgwMC1BdG92YS0xMC16dWNvenouanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Nephrology & Urology",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzU3MTUxLzU3MTUxLUdlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfM2Fram85M2Fram85M2Frai1ydmxkemEuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzAwLCJoZWlnaHQiOjMwMCwiZml0Ijoib3V0c2lkZSJ9fX0="
+    },
+    {
+     "name": "Anesthetics & Neuromuscular Blocking",
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzLzEyNDc0LzEyNDc0LU5hcGEtOWpuZDZ0LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjMwMCwiaGVpZ2h0IjozMDAsImZpdCI6Im91dHNpZGUifX19"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "All products",
+   "products": [
+    {
+     "id": "12474",
+     "name": "Napa 500",
+     "strength": "500mg",
+     "pack": "Strip",
+     "price": 10.8,
+     "mrp": 12,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjQ3NFwvMTI0NzQtTmFwYS05am5kNnQuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "17335",
+     "name": "Sergel 20",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 72,
+     "mrp": 80,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNzMzNVwvMTczMzUtU2VyZ2VsLWRwMmR1Ni5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Healthcare Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "6208",
+     "name": "Ecosprin 75",
+     "strength": "75mg",
+     "pack": "Strip",
+     "price": 10.08,
+     "mrp": 11.2,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MjA4XC82MjA4LUVjb3NwcmluLTc1LXhoM3hlNy53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "The ACME Laboratories Ltd.",
+     "rx": true
+    },
+    {
+     "id": "12014",
+     "name": "Monas 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 237.45,
+     "mrp": 262.5,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMjAxNFwvMTIwMTQtbW9uYXMtMTBtZy0xZnoydTAuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "The ACME Laboratories Ltd.",
+     "rx": true
+    },
+    {
+     "id": "81386",
+     "name": "Buy 1 Skin'O Lavender Soothing Shower Gel 220ml & Get 1 Free",
+     "pack": "Bottle",
+     "price": 250,
+     "mrp": 500,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC84MTM4NlwvODEzODYtV2hhdHNBcHAtSW1hZ2UtMjAyNS0wNy0wOS1hdC0xMi05dTI1Y2kuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.85,
+     "reviews": 463
+    },
+    {
+     "id": "6123",
+     "name": "E-Cap 400",
+     "strength": "400mg",
+     "pack": "Strip",
+     "price": 94.95,
+     "mrp": 105,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC82MTIzXC82MTIzLUUtY2FwLTQwMC1rOTBwbDIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Drug International Ltd.",
+     "rx": false
+    },
+    {
+     "id": "27204",
+     "name": "Orsaline (SMC)",
+     "strength": "10.5gm",
+     "pack": "Sachet",
+     "price": 5.42,
+     "mrp": 6,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNzIwNFwvMjcyMDQtc21jLW9yc2FsaW5lLTBvZHExOS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "SMC Enterprise Limited",
+     "rx": false
+    },
+    {
+     "id": "36739",
+     "name": "Napa Extend",
+     "strength": "665mg",
+     "pack": "Strip",
+     "price": 22.8,
+     "mrp": 24,
+     "disc": 5,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8zNjczOVwvMzY3MzktTmFwYS1FeHRlbmQtMi01YnZ3ZjQud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": false
+    },
+    {
+     "id": "70416",
+     "name": "Innsaei low pH Daily Gel Cleanser 5.5 150ml (Buy 1 Get 1 Free)",
+     "pack": "150ml",
+     "price": 360,
+     "mrp": 720,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83MDQxNlwvNzA0MTYtOC1yd3YyZTAucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Innsaei",
+     "rx": false,
+     "rating": 4.89,
+     "reviews": 672
+    },
+    {
+     "id": "7546",
+     "name": "Fexo 120",
+     "strength": "120mg",
+     "pack": "Strip",
+     "price": 81.4,
+     "mrp": 90,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTQ2XC83NTQ2LUZleG8tMTIwLTg3cTZsdC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "51787",
+     "name": "Kirkland 5% Minoxidil Extra Strength Hair Loss & Hair Regrowth Treatment for Men 60ml",
+     "pack": "60ml Bottle",
+     "price": 799,
+     "mrp": 1490,
+     "disc": 46,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC81MTc4N1wvNTE3ODcta2lya2xhbmQtbWlub3hpZGlsLTEtMS1tN3d6NWUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Kirkland",
+     "rx": false,
+     "rating": 4.8,
+     "reviews": 204
+    },
+    {
+     "id": "44664",
+     "name": "Sensation Super Dotted Scented Strawberry Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 33,
+     "mrp": 40,
+     "disc": 18,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDY2NFwvNDQ2NjQtVGFpc2lyLTgwMDgwMHB4LXEycDNrMC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 204
+    },
+    {
+     "id": "11265",
+     "name": "Maxpro 20 Capsule",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 91,
+     "mrp": 98,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xMTI2NVwvMTEyNjUtTWF4cHJvLTF1NmlnZS53ZWJwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Renata Limited",
+     "rx": true
+    },
+    {
+     "id": "44663",
+     "name": "Panther Condom 3's Pack",
+     "pack": "3's Pack",
+     "price": 22,
+     "mrp": 25,
+     "disc": 12,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC80NDY2M1wvNDQ2NjMtUGFudGhlci1Db25kb20tanl2ZGd1LndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Smc wellness",
+     "rx": false,
+     "rating": 4.87,
+     "reviews": 197
+    },
+    {
+     "id": "1800",
+     "name": "Atova 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 162.75,
+     "mrp": 180,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xODAwXC8xODAwLUF0b3ZhLTEwLXp1Y296ei5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "2693",
+     "name": "Bizoran 5/20",
+     "strength": "5mg+20mg",
+     "pack": "Strip",
+     "price": 181.35,
+     "mrp": 195,
+     "disc": 7,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yNjkzXC8yNjkzLTI2OTMtY29weS1rNmdxdGEud2VicCIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Beximco Pharmaceuticals Ltd.",
+     "rx": true
+    },
+    {
+     "id": "75271",
+     "name": "Buy 1 Skin'O Keratin Smooth Repair Shampoo 220ml & Get 1 Free",
+     "pack": "Bottle",
+     "price": 350,
+     "mrp": 700,
+     "disc": 50,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC83NTI3MVwvNzUyNzEtU2tpbi1PLUtlcmF0aW4tU21vb3RoLVJlcGFpci1TaGFtcG9vLTIwMG1sLUJ1eS0xLUdldC0xLUZyZWUtc25pemNyLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIxNiwiaGVpZ2h0IjoyMTYsImZpdCI6Im91dHNpZGUifX19",
+     "brand": "Skin'O",
+     "rx": false,
+     "rating": 4.86,
+     "reviews": 346
+    },
+    {
+     "id": "17160",
+     "name": "Seclo 20",
+     "strength": "20mg",
+     "pack": "Strip",
+     "price": 54.2,
+     "mrp": 60,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNzE2MFwvMTcxNjAtU2VjbG8tMjAtMC1jb3B5LThqdnpvai5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": false
+    },
+    {
+     "id": "16714",
+     "name": "Rosuva 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 198,
+     "mrp": 220,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8xNjcxNFwvMTY3MTQtUm9zdXZhLTEwLTAtY29weS05cjA4bmIuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjE2LCJoZWlnaHQiOjIxNiwiZml0Ijoib3V0c2lkZSJ9fX0=",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    },
+    {
+     "id": "23040",
+     "name": "Alatrol 10",
+     "strength": "10mg",
+     "pack": "Strip",
+     "price": 27,
+     "mrp": 30,
+     "disc": 10,
+     "img": "https://cdn2.arogga.com/eyJidWNrZXQiOiJhcm9nZ2EiLCJrZXkiOiJQcm9kdWN0LXBfaW1hZ2VzXC8yMzA0MFwvMjMwNDAtQWxhdHJvbC0xMC1jb3B5LXltem5uZi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoyMTYsImhlaWdodCI6MjE2LCJmaXQiOiJvdXRzaWRlIn19fQ==",
+     "brand": "Square Pharmaceuticals PLC.",
+     "rx": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Buy medicines online with confidence",
+   "paragraphs": [
+    "Order prescription and over-the-counter medicines from home. Every item comes from licensed sources and is checked before dispatch.",
+    "Upload a valid prescription for Rx items, choose a delivery address and track your order until it reaches you."
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do I need a prescription?",
+     "a": "Only for medicines marked Rx. Upload a clear photo of a valid prescription at checkout or from your account."
+    },
+    {
+     "q": "How fast is delivery?",
+     "a": "Most orders inside Dhaka arrive the same or next day; other districts usually take 2 to 4 days."
+    },
+    {
+     "q": "Can I return a medicine?",
+     "a": "Unopened items in original packaging can be returned within 7 days, except cold-chain and Rx items."
+    }
+   ]
+  }
+ ]
+}

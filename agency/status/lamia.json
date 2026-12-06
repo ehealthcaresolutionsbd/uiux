@@ -1,0 +1,38 @@
+{
+ "id": "lamia",
+ "log": [
+  {
+   "t": "2026-12-05T07:06:49.216Z",
+   "msg": "Joined to speed up delivery before the 3 PM meeting"
+  },
+  {
+   "t": "2026-12-05T07:07:37.430Z",
+   "msg": "Starting: reading Account/MOrders boards and frames f057-f059"
+  },
+  {
+   "t": "2026-12-05T07:09:39.804Z",
+   "msg": "Plan: new Orders.dc.html (Store/Lab/Doctor tabs, type+status filters, skeleton, empty), Account menu relabel to Arogga list"
+  },
+  {
+   "t": "2026-12-05T07:12:16.251Z",
+   "msg": "Orders.dc.html created (tabs, filters, cards, skeleton, empty); Account + MAccount menus now follow the Arogga list; MAccount Profile form added"
+  },
+  {
+   "t": "2026-12-05T07:13:14.444Z",
+   "msg": "MOrders rebuilt on the same view (Store/Lab/Doctor, filters, skeleton, empty); removed Farazy-first lab branches from mobile orders. Building now"
+  },
+  {
+   "t": "2026-12-05T07:19:47.362Z",
+   "msg": "Paused: client wants only category + product pages this round"
+  }
+ ],
+ "deliverables": [
+  "Orders.dc.html",
+  "MOrders.dc.html"
+ ],
+ "state": "paused",
+ "progress": 60,
+ "task": "Orders view - paused",
+ "updated": "2026-12-05T07:19:47.362Z",
+ "started": "2026-12-05T07:07:37.430Z"
+}
